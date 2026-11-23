@@ -1,0 +1,1546 @@
+﻿Order ID,Order Date,Customer Age,Gender,City,Category,Unit Price,Quantity,Discount %,Payment Method,Delivery Days,Rating,Order Status,Total Amount
+ORD100718,2025-06-17,24.0,Erkek,Antalya,Oyuncak,607.0,3.0,15.0,Kredi Kartı,2.0,4.0,Teslim Edildi,1547.85
+ORD101149,2025-04-04,,Kadın,Trabzon,Kozmetik,409.0,1.0,10.0,Kredi Kartı,2.0,2.0,Teslim Edildi,368.1
+ORD101246,2025-06-02,34.0,Kadın,Bursa,Giyim,406.0,3.0,15.0,Kredi Kartı,2.0,5.0,Teslim Edildi,1035.3
+ORD100445,2025-03-31,,Kadın,,Oyuncak,291.0,1.0,5.0,Havale/EFT,,,Kargoda,276.45
+ORD100415,2025-03-02,29.0,Erkek,İstanbul,Giyim,898.0,1.0,5.0,Kapıda Ödeme,3.0,5.0,Teslim Edildi,853.1
+ORD100513,2025-12-28,32.0,Erkek,Ankara,Ev&Yaşam,1194.0,1.0,0.0,Havale/EFT,4.0,,Kargoda,1194.0
+ORD100562,18.11.2025,37.0,Erkek,Gaziantep,Ev & Yaşam,1499.0,3.0,15.0,Kapıda Ödeme,2.0,,Kargoda,3822.45
+ORD100935,2025-10-10,42.0,Erkek,İstanbul,Oyuncak,628.0,4.0,0.0,Kredi Kartı,1.0,4.0,Teslim Edildi,2512.0
+ORD100127,21/07/2025,31.0,Kadın,İstanbul,Elektronik,13081.0,1.0,5.0,Kredi Kartı,4.0,,İptal,12426.95
+ORD101476,2025-07-12,,,Ankara,Kitap,40.0,2.0,15.0,Dijital Cüzdan,3.0,,Kargoda,68.0
+ORD100748,2025-05-25,,Erkek,Adana,Giyim,910.0,1.0,5.0,Kredi Kartı,13.0,1.0,Teslim Edildi,864.5
+ORD100043,2025-10-22,18.0,Kadın,Ankara,Elektronik,4029.0,2.0,5.0,Kredi Kartı,4.0,4.0,Teslim Edildi,7655.1
+ORD100179,2025-03-31,18.0,Erkek,Konya,Ev & Yaşam,4054.0,1.0,10.0,Kredi Kartı,9.0,,Kargoda,3648.6
+ORD100565,2025-08-08,36.0,Kadın,Antalya,Oyuncak,453.0,,,Havale/EFT,1.0,4.0,Teslim Edildi,362.4
+ORD100361,2025-09-11,50.0,Kadın,İstanbul,Oyuncak,367.0,3.0,,Kredi Kartı,4.0,4.0,Teslim Edildi,1101.0
+ORD100643,2025-07-05,45.0,Kadın,ISTANBUL,Kozmetik,478 TL,2.0,10.0,Kredi Kartı,3.0,,İptal,860.4
+ORD100367,2025-06-12,23.0,Kadın,Antalya,Giyim,904.0,2.0,10.0,Havale/EFT,4.0,3.0,Teslim Edildi,1627.2
+ORD101237,2025-05-18,36.0,Kadın,Ankara,Ev & Yaşam,2907.0,1.0,,Kredi Kartı,4.0,,İptal,2616.3
+ORD100141,2025-02-17,43.0,Erkek,İzmir,Elektronik,13800.0,,20.0,Havale/EFT,5.0,5.0,Teslim Edildi,11040.0
+ORD101075,2025-06-08,42.0,Erkek,Ankara,Kitap,67.0,1.0,5.0,Havale/EFT,1.0,,Kargoda,63.65
+ORD101082,2025-06-01,32.0,Erkek,Eskişehir,Elektronik,6027.0,1.0,0.0,Havale/EFT,2.0,5.0,Teslim Edildi,6027.0
+ORD100858,2025-05-11,36.0,Kadın,Ankara,Oyuncak,1317.0,1.0,10.0,Dijital Cüzdan,7.0,1.0,Teslim Edildi,1185.3
+ORD100925,2025-08-03,20.0,Kadın,İstanbul,Spor,1018.0,1.0,0.0,Kapıda Ödeme,3.0,4.0,Teslim Edildi,1018.0
+ORD100984,2025-03-26,34.0,Kadın,İstanbul,Kozmetik,264.0,1.0,10.0,Dijital Cüzdan,1.0,4.0,Teslim Edildi,237.6
+ORD100951,2025-03-07,18.0,Erkek,İstanbul,Spor,826.0,1.0,15.0,Kapıda Ödeme,6.0,3.0,Teslim Edildi,702.1
+ORD100845,2025-09-18,35.0,Erkek,Kayseri,Elektronik,6180.0,2.0,0.0,Kredi Kartı,3.0,4.0,Teslim Edildi,12360.0
+ORD100972,2025-11-26,45.0,Kadın,İstanbul,Spor,5000.0,1.0,15.0,Kredi Kartı,3.0,4.0,Teslim Edildi,4250.0
+ORD100967,20/12/2025,41.0,Kadın,İstanbul,Kitap,162.0,3.0,10.0,Havale/EFT,4.0,5.0,Teslim Edildi,437.4
+ORD100397,2025-01-28,49.0,Kadın, Ankara,Giyim,657.0,2.0,0.0,Dijital Cüzdan,4.0,3.0,Teslim Edildi,1314.0
+ORD101210,2025-08-05,30.0,Erkek,Adana,oyuncak,414 TL,4.0,10.0,Kredi Kartı,3.0,5.0,Teslim Edildi,1490.4
+ORD100488,2025-09-12,37.0,Kadın,Bursa,Oyuncak,485.0,2.0,0.0,Kredi Kartı,4.0,4.0,Teslim Edildi,970.0
+ORD100907,2025-04-06,29.0,Erkek,İstanbul,Giyim,284.0,,15.0,Dijital Cüzdan,2.0,,İptal,1207.0
+ORD100568,2025-03-29,41.0,Kadın, Ankara,Giyim,1437.0,1.0,20.0,Dijital Cüzdan,6.0,5.0,Teslim Edildi,1149.6
+ORD101313,2025-10-26,,Kadın,İstanbul,Elektronik,7340.0,5.0,0.0,Kredi Kartı,3.0,1.0,Teslim Edildi,36700.0
+ORD100961,2025-08-26,45.0,Kadın,Ankara,Kitap,160.0,1.0,0.0,Dijital Cüzdan,7.0,,İptal,160.0
+ORD101193,2025-07-31,24.0,Kadın,Samsun,Oyuncak,"953,00",1.0,15.0,Havale/EFT,2.0,2.0,Teslim Edildi,810.05
+ORD100947,2025-10-15,27.0,Kadın,Kayseri,Giyim,485 TL,3.0,15.0,Kredi Kartı,3.0,4.0,Teslim Edildi,1236.75
+ORD100263,07.05.2025,42.0,Erkek,ISTANBUL,Elektronik,2954.0,1.0,0.0,Kapıda Ödeme,3.0,4.0,Teslim Edildi,2954.0
+ORD100769,12.07.2025,20.0,Kadın,Bursa,Kozmetik,250.0,5.0,20.0,Kapıda Ödeme,2.0,5.0,Teslim Edildi,1000.0
+ORD100835,2025-09-01,31.0,Erkek,Bursa,Kitap,192 TL,1.0,0.0,Kredi Kartı,3.0,4.0,Teslim Edildi,192.0
+ORD100963,2025-03-18,41.0,Kadın,İstanbul,Kitap,48.0,1.0,0.0,Kredi Kartı,6.0,5.0,Teslim Edildi,48.0
+ORD100241,2025-01-16,34.0,Kadın,Adana,Giyim,1036.0,1.0,5.0,Kapıda Ödeme,3.0,3.0,Teslim Edildi,984.2
+ORD100095,2025-02-04,24.0,Kadın,Antalya,Kitap,66.0,1.0,0.0,Kredi Kartı,2.0,,Kargoda,66.0
+ORD100262,2025-12-20,32.0,Erkek,Ankara,Giyim,1227.0,2.0,15.0,Dijital Cüzdan,6.0,1.0,Teslim Edildi,2085.9
+ORD100071,05/01/2025,32.0,Erkek,Ankara,Ev & Yaşam,1311.0,1.0,0.0,Kredi Kartı,4.0,4.0,Teslim Edildi,1311.0
+ORD100037,2025-01-14,30.0,Kadın,İzmir,spor,2409.0,3.0,20.0,Kredi Kartı,4.0,,İade,5781.6
+ORD100111,2025-08-13,43.0,Erkek,İstanbul,Spor,1466.0,1.0,10.0,Dijital Cüzdan,2.0,4.0,Teslim Edildi,1319.4
+ORD100953,2025-10-02,28.0,Erkek,İstanbu,Spor,722.0,1.0,,Kredi Kartı,1.0,,Kargoda,649.8
+ORD100602,2025-06-17,33.0,Kadın,Trabzon,Kozmetik,175.0,3.0,5.0,Kapıda Ödeme,3.0,5.0,Teslim Edildi,498.75
+ORD101302,2025-05-10,45.0,Kadın,Adana,elektronik,9243.0,1.0,0.0,Kapıda Ödeme,3.0,1.0,Teslim Edildi,9243.0
+ORD101025,2025-04-13,39.0,,Ankara,Elektronik,4423.0,1.0,0.0,Dijital Cüzdan,5.0,5.0,Teslim Edildi,4423.0
+ORD100101,30/03/2025,49.0,Kadın,Antalya,Elektronik,12417.0,1.0,15.0,Kredi Kartı,5.0,3.0,Teslim Edildi,10554.45
+ORD101303,2025-07-23,,,İstanbul,Kitap,124.0,1.0,5.0,Kredi Kartı,2.0,2.0,Teslim Edildi,117.8
+ORD101145,2025-01-04,48.0,Erkek,Ankara,Kozmetik,308.0,1.0,20.0,Havale/EFT,5.0,5.0,Teslim Edildi,246.4
+ORD100737,2025-09-22,35.0,,Ankara,Giyim,871.0,1.0,10.0,Kredi Kartı,1.0,5.0,Teslim Edildi,783.9
+ORD100747,2025-01-07,30.0,Kadın,Ankara,Kitap,75 TL,1.0,10.0,Kredi Kartı,,,İptal,67.5
+ORD100060,17.10.2025,52.0,Kadın,Antalya,Oyuncak,2000.0,1.0,0.0,Kredi Kartı,4.0,4.0,Teslim Edildi,2000.0
+ORD100452,2025-06-14,44.0,,Konya,Spor,"1679,00",1.0,0.0,Havale/EFT,,4.0,Teslim Edildi ,1679.0
+ORD100813,2025-10-24,48.0,Erkek,Bursa,Elektronik,2373.0,4.0,10.0,Kredi Kartı,7.0,4.0,Teslim Edildi,
+ORD101138,2025-08-11,36.0,,İstanbul,Kozmetik,355.0,4.0,10.0,havale/eft,5.0,3.0,Teslim Edildi,1278.0
+ORD100982,2025-01-05,19.0,Erkek,Konya,Elektronik,5571.0,1.0,0.0,Kredi Kartı,8.0,1.0,Teslim Edildi,5571.0
+ORD100210,2025-10-13,20.0,Kadın,Antalya,Spor,1515.0,2.0,10.0,Kredi Kartı,3.0,5.0,Teslim Edildi,2727.0
+ORD100286,2025-01-09,42.0,Erkek,,giyim,1186.0,2.0,25.0,Kredi Kartı,3.0,4.0,Teslim Edildi,1779.0
+ORD101349,2025-11-09,26.0,Kadın,İstanbul,Giyim,1049.0,1.0,20.0,Havale/EFT,1.0,,İptal,839.2
+ORD100506,02.07.2025,,Erkek,Ankara,Ev & Yaşam,4880.0,1.0,15.0,Kredi Kartı,1.0,4.0,Teslim Edildi,4148.0
+ORD100541,06.11.2025,33.0,Erkek,İzmir,Spor,593.0,1.0,0.0,Kredi Kartı,,5.0,Teslim Edildi,593.0
+ORD100308,20.03.2025,32.0,Erkek,İstanbul,Giyim,390.0,1.0,0.0,Dijital Cüzdan,10.0,3.0,Teslim Edildi,390.0
+ORD100997,2025-03-04,47.0,Erkek,İstanbul,Giyim,345.0,3.0,0.0,Kredi Kartı,2.0,4.0,Teslim Edildi,1035.0
+ORD100116,2025-09-22,41.0,Kadın,Adana,elektronik,15153.0,1.0,10.0,Kredi Kartı,2.0,5.0,Teslim Edildi,13637.7
+ORD101183,2025-03-15,33.0,Kadın,İstanbul,Kitap,216.0,2.0,15.0,Kapıda Ödeme,6.0,5.0,Teslim Edildi,367.2
+ORD100781,2025-05-25,36.0,Kadın,Trabzon,Elektronik,4035.0,,0.0,Dijital Cüzdan,,3.0,Teslim Edildi,4035.0
+ORD101037,2025-05-20,23.0,Erkek,Ankara,Giyim,"254,00",1.0,5.0,Kapıda Ödeme,3.0,4.0,Teslim Edildi,241.3
+ORD100285,2025-06-07,26.0,K,Ankara,Kozmetik,1490.0,2.0,0.0,Kredi Kartı,6.0,5.0,Teslim Edildi,2980.0
+ORD100761,2025-03-16,33.0,Kadın,İstanbul,Oyuncak,1123.0,1.0,10.0,Kapıda Ödeme,3.0,5.0,Teslim Edildi,1010.7
+ORD100685,2025-06-18,34.0,Kadın,Ankara,Elektronik,7949.0,1.0,10.0,Kredi Kartı,3.0,4.0,Teslim Edildi,7154.1
+ORD100680,2025-09-03,35.0,Erkek,İstanbul,Spor,984.0,1.0,5.0,Dijital Cüzdan,3.0,,İptal,934.8
+ORD100409,2025-03-06,31.0,Kadın,Samsun,Kozmetik,1073.0,1.0,10.0,Kredi Kartı,8.0,4.0,Teslim Edildi,965.7
+ORD101165,2025-04-08,23.0,Erkek,Kayseri,Kozmetik,507.0,1.0,15.0,Kredi Kartı,3.0,5.0,Teslim Edildi,430.95
+ORD101229,28.12.2025,19.0,Erkek,İstanbul,Kozmetik,537.0,1.0,0.0,Dijital Cüzdan,6.0,4.0,Teslim Edildi,537.0
+ORD101454,2025-08-29,36.0,Kadın,Ankara,Ev & Yaşam,2218.0,2.0,,Dijital Cüzdan,3.0,,İptal,3770.6
+ORD100204,2025-03-01,45.0,Kadın,İstanbul,ev & yaşam,2914.0,1.0,0.0,Kredi Kartı,,4.0,Teslim Edildi,2914.0
+ORD100830,04.12.2025,34.0,Erkek,Bursa,kitap,157 TL,2.0,0.0,Dijital Cüzdan,5.0,5.0,Teslim Edildi,314.0
+ORD100432,2025-04-25,,Erkek,Antalya,Spor,602.0,2.0,10.0,Kapıda Ödeme,2.0,4.0,Teslim Edildi,1083.6
+ORD101002,2025-01-13,31.0,Kadın,İstanbul,Oyuncak,589.0,1.0,10.0,Kapıda Ödeme,5.0,5.0,Teslim Edildi,530.1
+ORD101267,2025-05-15,28.0,Kadın,Samsun,kitap,68.0,1.0,15.0,Dijital Cüzdan,4.0,4.0,Teslim Edildi,57.8
+ORD101098,2025-07-26,45.0,Kadın,Kayseri,Oyuncak,"394,00",2.0,0.0,Dijital Cüzdan,2.0,5.0,Teslim Edildi,788.0
+ORD100313,2025-06-27,35.0,Kadın,ANKARA,Giyim,392.0,1.0,15.0,Havale/EFT,3.0,,İptal,333.2
+ORD100063,2025-04-16,20.0,Erkek,Adana,Kozmetik,189.0,2.0,0.0,Dijital Cüzdan,5.0,4.0,Teslim Edildi,378.0
+ORD100344,2025-02-23,39.0,Erkek,Adana,Elektronik,1819.0,1.0,20.0,Kapıda Ödeme,2.0,5.0,Teslim Edildi,1455.2
+ORD101474,2025-01-20,35.0,Erkek,İzmir,Ev & Yaşam,1781.0,2.0,0.0,Kredi Kartı,1.0,5.0,Teslim Edildi,3562.0
+ORD100058,2025-04-23,30.0,Kadın,ISTANBUL,Kitap,292.0,5.0,10.0,Kredi Kartı,8.0,4.0,Teslim Edildi,1314.0
+ORD101038,2025-06-09,30.0,Erkek,İzmr,Elektronik,7358.0,1.0,0.0,Kredi Kartı,2.0,5.0,Teslim Edildi,7358.0
+ORD100791,09.02.2025,42.0,Kadın,Ankara,Spor,1224.0,1.0,0.0,Havale/EFT,10.0,,İptal,1224.0
+ORD100140,2025-01-01,49.0,Erkek,izmir,spor,2064 TL,1.0,5.0,Havale/EFT,3.0,5.0,Teslim Edildi,1960.8
+ORD100430,2025-06-19,44.0,Kadın,Eskişehir,Kitap,63.0,1.0,0.0,Dijital Cüzdan,3.0,3.0,Teslim Edildi,63.0
+ORD100503,2025-05-03,18.0,Erkek,İzmir,Kitap,74.0,1.0,,Havale,5.0,4.0,Teslim Edildi,66.6
+ORD100809,29/11/2025,32.0,Erkek,Samsun,Kozmetik,140.0,2.0,0.0,Kredi Kartı,4.0,3.0,Teslim Edildi,280.0
+ORD101493,2025-01-23,29.0,Erkek,Adana,Ev & Yaşam,1703.0,1.0,15.0,Kredi Kartı,2.0,5.0,Teslim Edildi,1447.55
+ORD100206,10.09.2025,46.0,E,İstanbul,Elektronik,21060.0,1.0,5.0,Havale/EFT,1.0,,Kargoda,20007.0
+ORD101319,06.05.2025,40.0,Erkek,Kayseri,Oyuncak,695.0,1.0,5.0,Kredi Kartı,2.0,3.0,Teslim Edildi,660.25
+ORD100905,2025-12-28,29.0,Erkek,antalya,Giyim,537.0,3.0,25.0,Havale/EFT,3.0,4.0,Teslim Edildi,1208.25
+ORD101403,2025-10-17,41.0,Kadın,Ankara,Oyuncak,570.0,2.0,20.0,Kredi Kartı,6.0,5.0,Teslim Edildi,912.0
+ORD101238,2025-02-18,,Erkek,İstanbul,Spor,1871.0,1.0,20.0,Havale/EFT,2.0,,İptal,1496.8
+ORD100810,2025-08-17,44.0,Erkek,İstanbul,oyuncak,760.0,2.0,0.0,Kapıda Ödeme,5.0,4.0,Teslim Edildi,1520.0
+ORD100511,2025-11-28,34.0,Erkek,Gaziantep,Giyim,1262.0,1.0,10.0,Kapıda Ödeme,3.0,5.0,Teslim Edildi,1135.8
+ORD100783,20.06.2025,19.0,Erkek,Bursa,Spor,2062.0,1.0,20.0,Kapıda Ödeme,4.0,4.0,Teslim Edildi,1649.6
+ORD101340,08/06/2025,32.0,Kadın,İstanbul,Spor,3931.0,1.0,15.0,Dijital Cüzdan,,,Kargoda,3341.35
+ORD100589,2025-12-16,27.0,Kadın,İstanbul,Ev & Yaşam,1275.0,1.0,20.0,Dijital Cüzdan,5.0,5.0,Teslim Edildi,1020.0
+ORD100525,2025-12-19,32.0,Kadın,Ankara,Giyim,567.0,1.0,10.0,,1.0,,İade,510.3
+ORD100027,07/06/2025,26.0,Kadın,İstanbul,Ev & Yaşam,718.0,1.0,10.0,Kredi Kartı,2.0,4.0,Teslim Edildi,646.2
+ORD100117,17.05.2025,52.0,Erkek,Konya,Ev & Yaşam,2795.0,1.0,10.0,Kapıda Ödeme,2.0,5.0,Teslim Edildi,2515.5
+ORD100009,2025-01-03,29.0,Erkek,Izmir,spor,"1319,00",5.0,5.0,Kredi Kartı,1.0,1.0,Teslim Edildi,6265.25
+ORD101475,2025-07-08,21.0,Erkek,İzmir,Kozmetik,0,1.0,5.0,Kredi Kartı,,3.0,Teslim Edildi,358.15
+ORD101458,2025-01-09,48.0,Kadın,Eskişehir,Giyim,1402.0,1.0,10.0,Kapıda Ödeme,1.0,5.0,Teslim Edildi,1261.8
+ORD100656,26/11/2025,,Kadın,Kayseri,Elektronik,4645 TL,,0.0,Kapıda Ödeme,2.0,5.0,Teslim Edildi,9290.0
+ORD101105,2025-07-07,,Erkek,Adana,Elektronik,4255.0,2.0,0.0,Kredi Kartı,2.0,3.0,Teslim Edildi,8510.0
+ORD101329,2025-08-16,30.0,Erkek,İstanbul,spor,982.0,3.0,0.0,Kredi Kartı,3.0,5.0,Teslim Edildi,2946.0
+ORD100416,2025-07-04,22.0,Kadın,İstanbul,Kitap,63.0,5.0,0.0,Kapıda Ödeme,1.0,3.0,Teslim Edildi,315.0
+ORD100954,2025-03-16,39.0,Kadın,Eskişehir,Kitap,86.0,2.0,0.0,Kredi Kartı,2.0,5.0,Teslim Edildi,172.0
+ORD100716,2025-01-25,,Kadın,Bursa,Elektronik,6653 TL,3.0,20.0,Dijital Cüzdan,1.0,4.0,Teslim Edildi,15967.2
+ORD101020,2025-01-19,36.0,Erkek,Trabzon,Elektronik,5050.0,1.0,10.0,Kredi Kartı,3.0,,Kargoda,4545.0
+ORD101141,2025-03-22,,E,Adana,Spor,627.0,2.0,,Kredi Kartı,6.0,1.0,Teslim Edildi,1065.9
+ORD101414,2025-12-17,36.0,Kadın,İstanbul,Ev & Yaşam,397.0,1.0,0.0,Kredi Kartı,1.0,4.0,Teslim Edildi,397.0
+ORD100837,2025-09-30,49.0,Kadın,Samsun,giyim,499.0,2.0,0.0,Kredi Kartı,2.0,,İade,998.0
+ORD100396,2025-02-05,27.0,Kadın,Gaziantep,Kitap,94.0,1.0,15.0,Kredi Kartı,1.0,,Kargoda,79.9
+ORD100922,2025-03-09,30.0,Kadın,Bursa,Spor,"423,00",1.0,10.0,Dijital Cüzdan,2.0,4.0,Teslim Edildi,380.7
+ORD100828,2025-01-20,46.0,Erkek,Kayseri,Ev & Yaşam,2425.0,4.0,10.0,Havale/EFT,3.0,5.0,Teslim Edildi,8730.0
+ORD100546,2025-11-10,42.0,Kadın,Ankara,Ev ve Yaşam,1555.0,1.0,0.0,Kapıda Ödeme,1.0,4.0,Teslim Edildi,1555.0
+ORD100467,2025-06-18,27.0,Erkek,Eskişehir,Kozmetik,495.0,1.0,0.0,Kredi Kartı,4.0,5.0,Teslim Edildi,495.0
+ORD100172,2025-03-06,30.0,Erkek,İstanbul,Spor,1335.0,1.0,0.0,Havale/EFT,2.0,,İptal,1335.0
+ORD100635,2025-04-10,35.0,Kadın,İstanbu,Ev & Yaşam,2064.0,3.0,10.0,Kredi Kartı,5.0,4.0,Teslim Edildi,5572.8
+ORD100017,22/05/2025,31.0,Erkek,İstanbu,Oyuncak,258.0,1.0,15.0,kredi kartı,2.0,3.0,Teslim Edildi,219.3
+ORD100530,2025-11-05,0.0,Erkek,Antalya,Elektronik,2816.0,1.0,10.0,Havale/EFT,7.0,4.0,Teslim Edildi,2534.4
+ORD100755,2025-07-15,32.0,Kadın,İstanbul,Ev & Yaşam,6000.0,3.0,0.0,Dijital Cüzdan,2.0,4.0,Teslim Edildi,18000.0
+ORD100146,2025-08-14,28.0,Kadın,Ankara,Giyim,1219.0,2.0,10.0,Dijital Cüzdan,5.0,5.0,Teslim Edildi,2194.2
+ORD100200,2025-08-27,28.0,Kadın,Adana,Kozmetik,268.0,1.0,15.0,Havale/EFT,,,Kargoda,227.8
+ORD100252,2025-03-13,46.0,,İzmir,Kozmetik,172.0,2.0,10.0,Havale/EFT,2.0,3.0,Teslim Edildi,309.6
+ORD100118,2025-06-06,44.0,Kadın,Ankara,oyuncak,297.0,3.0,5.0,Kredi Kartı,1.0,4.0,Teslim Edildi,846.45
+ORD101081,2025-10-04,29.0,Kadın,Trabzon,Kozmetik,432.0,2.0,10.0,Kapıda Ödeme,2.0,4.0,Teslim Edildi,777.6
+ORD100652,2025-06-07,,Erkek,Antalya,Spor,4401.0,1.0,0.0,Kredi Kartı,4.0,5.0,Teslim Edildi,4401.0
+ORD101095,2025-06-24,27.0,Kadın,Ankara,kozmetik,352.0,1.0,20.0,Kredi Kartı,2.0,,İade,281.6
+ORD100679,2025-04-19,34.0,Erkek,Ankara,Oyuncak,367.0,1.0,15.0,havale/eft,5.0,5.0,Teslim Edildi,311.95
+ORD100451,2025-01-20,36.0,Kadın,Kayseri,Elektronik,6172.0,4.0,10.0,Kapıda Ödeme,10.0,,İptal,22219.2
+ORD100517,2025-10-18,26.0,M,Konya,Elektronik,2498.0,3.0,0.0,Havale/EFT,6.0,,Kargoda,7494.0
+ORD100875,2025-02-11,23.0,Kadın,Kayseri,Elektronik,6079.0,1.0,10.0,Havale/EFT,2.0,4.0,Teslim Edildi,5471.1
+ORD100702,2025-12-02,,Kadın,,Kozmetik,180.0,1.0,0.0,Kapıda Ödeme,9.0,,Kargoda,180.0
+ORD100556,2025-01-04,48.0,Erkek,Ankara,Oyuncak,"451,00",1.0,15.0,Dijital Cüzdan,1.0,5.0,Teslim Edildi,383.35
+ORD100754,2025-07-09,25.0,Kadın,Antalya,Oyuncak,672.0,1.0,5.0,Kredi Kartı,1.0,4.0,Teslim Edildi,638.4
+ORD101452,2025-12-17,41.0,Kadın,Kayseri,Elektronik,5134.0,1.0,15.0,Kredi Kartı,7.0,5.0,Teslim Edildi,4363.9
+ORD100249,2025-07-25,20.0,Kadın,Ankara,Ev & Yaşam,1003.0,1.0,5.0,Dijital Cüzdan,5.0,5.0,Teslim Edildi,952.85
+ORD100023,2025-04-08,28.0,Kadın,Trabzon,Spor,"1788,00",5.0,25.0,Kredi Kartı,3.0,3.0,Teslim Edildi,6705.0
+ORD101203,2025-10-17,-5.0,Kadın,Konya,Kozmetik,894.0,2.0,10.0,,2.0,4.0,Teslim Edildi,1609.2
+ORD100760,2025-04-27,31.0,Kadın,Konya,Kitap,50.0,1.0,20.0,Havale/EFT,,4.0,Teslim Edildi,40.0
+ORD100091,2025-07-29,46.0,Erkek,Antalya,Elektronik,5823.0,1.0,15.0,Havale/EFT,5.0,4.0,Teslim Edildi,4949.55
+ORD100167,2025-01-21,18.0,Erkek,Gaziantep,Giyim,0,1.0,0.0,Kredi Kartı,9.0,4.0,Teslim Edildi,353.0
+ORD101379,2025-01-13,38.0,Erkek,Ankara,Elektronik,6620 TL,2.0,15.0,Kredi Kartı,2.0,1.0,Teslim Edildi,
+ORD100369,20.03.2025,27.0,Erkek,Trabzon,Kozmetik,685.0,3.0,10.0,Kredi Kartı,4.0,4.0,Teslim Edildi,1849.5
+ORD101152,2025-03-02,29.0,K,istanbul,Kozmetik,385.0,3.0,5.0,Havale/EFT,2.0,5.0,Teslim Edildi,1097.25
+ORD100757,2025-02-27,23.0,Kadın,Eskişehir,Spor,2000.0,2.0,10.0,Kredi Kartı,1.0,5.0,Teslim Edildi,3600.0
+ORD100674,2025-11-04,38.0,Kadın,Bursa,Giyim,1568.0,1.0,,Kredi Kartı,2.0,,İade,1176.0
+ORD100879,2025-10-16,29.0,Kadın,Bursa,Kitap,80.0,1.0,10.0,Kapıda Ödeme,4.0,4.0,Teslim Edildi,72.0
+ORD100735,13/03/2025,36.0,Erkek,Antalya ,Kozmetik,138.0,3.0,20.0,Kredi Kartı,,3.0,Teslim Edildi,331.2
+ORD100660,2025-03-27,,Kadın,İstanbul,Ev & Yaşam,2012.0,1.0,20.0,Kredi Kartı,4.0,5.0,Teslim Edildi,1609.6
+ORD101221,2025-01-10,34.0,Kadın,İstanbul,Kozmetik,259.0,1.0,,Kapıda Ödeme,2.0,4.0,Teslim Edildi,207.2
+ORD101430,2025-01-11,44.0,Kadın,Eskişehir,Kitap,77.0,1.0,0.0,Havale/EFT,6.0,5.0,Teslim Edildi,77.0
+ORD100668,2025-04-12,49.0,Kadın,Ankara,Giyim,2500.0,1.0,10.0,Havale/EFT,4.0,3.0,Teslim Edildi,2250.0
+ORD100738,2025-08-21,30.0,Kadın,Ankara,Giyim,892.0,2.0,0.0,Dijital Cüzdan,2.0,2.0,Teslim Edildi,1784.0
+ORD101137,2025-02-08,39.0,Erkek,Ankara,Giyim,570.0,1.0,,Dijital Cüzdan,7.0,,İptal,570.0
+ORD100013,2025-12-30,29.0,Kadın,Gaziantep,Spor,3395.0,1.0,,Dijital Cüzdan,1.0,2.0,Teslim Edildi,3055.5
+ORD100108,2025-01-19,32.0,Erkek,İstanbul,Ev ve Yaşam,1432.0,5.0,10.0,Kapıda Ödeme,2.0,4.0,Teslim Edildi,6444.0
+ORD100374,2025-07-26,34.0,Kadın,İstanbul,Kozmetik,595.0,1.0,25.0,Havale/EFT,7.0,3.0,Teslim Edildi,446.25
+ORD101260,2025-12-14,,Kadın, İstanbul ,Kitap,60.0,4.0,15.0,Dijital Cüzdan,2.0,5.0,Teslim Edildi,204.0
+ORD100278,12/07/2025,22.0,Erkek,Kayseri,Giyim,626.0,1.0,0.0,Kapıda Ödeme,7.0,5.0,Teslim Edildi,626.0
+ORD101300,2025-10-21,57.0,Erkek,İstanbu,Oyuncak,1210 TL,1.0,0.0,Dijital Cüzdan,5.0,,İade,1210.0
+ORD100034,2025-04-07,23.0,Kadın,İzmir,Elektronik,4285.0,3.0,20.0,Kapida Odeme,3.0,5.0,Teslim Edildi,10284.0
+ORD100856,2025-05-29,40.0,Erkek,Konya,Ev & Yaşam,1144.0,1.0,0.0,Kredi Kartı,5.0,5.0,Teslim Edildi,
+ORD100098,2025-07-10,36.0,Erkek,İstanbul,Kozmetik,550.0,1.0,5.0,Dijital Cüzdan,6.0,2.0,Teslim Edildi,522.5
+ORD101478,2025-10-31,29.0,Kadın,İzmir,Spor,1199.0,1.0,0.0,Kredi Kartı,4.0,,İptal,1199.0
+ORD100665,14/09/2025,18.0,Erkek,Konya,Giyim,224.0,1.0,0.0,Kredi Kartı,,2.0,Teslim Edildi,224.0
+ORD101038,2025-06-09,30.0,Erkek,İzmr,Elektronik,7358.0,1.0,0.0,Kredi Kartı,2.0,5.0,Teslim Edildi,7358.0
+ORD100921,2025-06-22,24.0,Kadın,Gaziantep,Elektronik,6814.0,1.0,10.0,Kredi Kartı,3.0,3.0,Teslim Edildi,6132.6
+ORD100102,2025-11-07,45.0,Kadın,İstanbul,Kitap,147.0,1.0,15.0,Dijital Cüzdan,1.0,,İptal,124.95
+ORD100960,27/11/2025,34.0,Kadın,İzmir,Kozmetik,207 TL,1.0,20.0,Kredi Kartı,4.0,5.0,Teslim Edildi,165.6
+ORD100701,2025-02-16,18.0,Erkek,Ankara,Oyuncak,469 TL,1.0,0.0,Kredi Kartı,2.0,4.0,Teslim Edildi,469.0
+ORD100920,2025-04-03,32.0,Kadın,İstanbul,Elektronik,5233.0,2.0,15.0,kredi kartı,5.0,4.0,Teslim Edildi,8896.1
+ORD101374,2025-04-29,20.0,Erkek,Samsun,Elektronik,22626.0,1.0,25.0,Kredi Kartı,2.0,4.0,Teslim Edildi,16969.5
+ORD100186,2025-02-07,29.0,Kadın,Ankara,Ev & Yaşam,727.0,2.0,15.0,Kredi Kartı,6.0,3.0,Teslim Edildi,1235.9
+ORD100450,2025-08-29,38.0,Erkek,ISTANBUL,Oyuncak,348.0,1.0,0.0,Kredi Kartı,1.0,,İptal,348.0
+ORD101253,2025-11-07,34.0,Erkek,Bursa,elektronik,8197.0,3.0,10.0,Kredi Kartı,1.0,3.0,Teslim Edildi,22131.9
+ORD100024,2025-06-08,24.0,Kadın,Adana,Spor,1392.0,1.0,5.0,Kredi Kartı,2.0,3.0,Teslim Edildi,1322.4
+ORD100110,19.01.2025,,Kadın,İzmir,Giyim,484.0,1.0,10.0,Dijital Cüzdan,4.0,1.0,Teslim Edildi,435.6
+ORD100015,2025-07-12,35.0,Erkek,İstanbul,Giyim,1005.0,1.0,0.0,Kredi Kartı,3.0,,Kargoda,1005.0
+ORD100708,2025-07-20,29.0,Kadın,Ankara,Elektronik,17513.0,2.0,0.0,Havale/EFT,3.0,5.0,Teslim Edildi,35026.0
+ORD101102,2025-11-07,,Erkek,Adana,Ev & Yaşam,1694.0,1.0,0.0,Kredi Kartı,1.0,,İade,1694.0
+ORD100756,2025-12-06,27.0,Kadın,Ankara,Kozmetik,877.0,2.0,0.0,Kredi Kartı,5.0,,İade,1754.0
+ORD100259,2025-08-08,34.0,Kadın,Bursa,Oyuncak,548.0,1.0,20.0,Dijital Cüzdan,2.0,2.0,Teslim Edildi,438.4
+ORD100147,2025-01-31,53.0,Kadın,İzmir,Spor,983.0,5.0,0.0,Kapıda Ödeme,2.0,5.0,Teslim Edildi,4915.0
+ORD101400,01.12.2025,26.0,Erkek,İzmir,Giyim,1200.0,1.0,0.0,Dijital Cüzdan,2.0,,İptal,1200.0
+ORD100883,2025-04-01,28.0,Erkek,İzmir,Elektronik,6211.0,1.0,10.0,Kredi Kartı,3.0,5.0,Teslim Edildi,5589.9
+ORD101369,2025-05-19,33.0,Kadın,Ankara,Elektronik,4181.0,2.0,0.0,Kredi Kartı,1.0,,İade,8362.0
+ORD100870,2025-10-07,32.0,Kadın,Konya,Ev & Yaşam,1842.0,1.0,20.0,Kredi Kartı,3.0,5.0,Teslim Edildi,1473.6
+ORD100928,2025-01-25,32.0,Kadın,Bursa,Kitap,169.0,3.0,20.0,Kredi Kartı,4.0,3.0,Teslim Edildi,405.6
+ORD100768,2025-08-15,36.0,Erkek,İstanbul,Spor,761.0,2.0,0.0,Kredi Kartı,2.0,4.0,Teslim Edildi,1522.0
+ORD100185,2025-02-12,41.0,Erkek,Antalya,Giyim,396.0,1.0,0.0,Kredi Kartı,7.0,,İptal,396.0
+ORD100275,2025-06-05,33.0,Erkek,Ankara,Ev & Yaşam,2837 TL,1.0,5.0,Kredi Kartı,3.0,4.0,Teslim Edildi,2695.15
+ORD100518,26.04.2025,28.0,,,Kitap,168.0,1.0,5.0,Kapıda Ödeme,5.0,4.0,Teslim Edildi,159.6
+ORD100669,2025-01-19,28.0,Kadın,Ankara,Ev & Yaşam,668.0,1.0,10.0,Kredi Kartı,2.0,4.0,Teslim Edildi,
+ORD100901,2025-08-29,18.0,Kadın,İstanbul,Spor,3068.0,4.0,20.0,Kredi Kartı,4.0,5.0,Teslim Edildi,9817.6
+ORD100099,2025-06-29,18.0,Kadın,Samsun,Giyim,311.0,1.0,5.0,Kredi Kartı,7.0,3.0,Teslim Edildi,295.45
+ORD100004,2025-10-28,38.0,Kadın,İstanbul,Kozmetik,915.0,1.0,0.0,Kredi Kartı,5.0,5.0,Teslim Edildi,915.0
+ORD101391,2025-11-08,38.0,Erkek,Gaziantep,Oyuncak,297.0,3.0,15.0,Kredi Kartı,4.0,,Kargoda,757.35
+ORD100046,28.09.2025,31.0,Kadın,Ankara,Giyim,2500.0,5.0,0.0,Kredi Kartı,3.0,5.0,Teslim Edildi,12500.0
+ORD100564,2025-08-23,37.0,Erkek,Antalya,Ev & Yaşam,2938.0,1.0,0.0,Kredi Kartı,5.0,4.0,Teslim Edildi,2938.0
+ORD100933,2025-11-17,35.0,Kadın,Adana,Giyim,835.0,2.0,10.0,Kredi Kartı,5.0,3.0,Teslim Edildi,
+ORD100193,2025-04-07,34.0,Erkek,Gaziantep,Spor,1267.0,1.0,0.0,Kredi Kartı,3.0,5.0,Teslim Edildi,1267.0
+ORD101378,2025-04-27,21.0,Erkek,Antalya,Ev & Yaşam,1573.0,1.0,0.0,,1.0,,Kargoda,1573.0
+ORD100465,2025-01-11,,Erkek,Antalya,Elektronik,2115.0,2.0,20.0,Havale/EFT,6.0,,Kargoda,3384.0
+ORD100700,2025-02-22,31.0,Kadın,İstanbul,Elektronik,5976 TL,1.0,0.0,Havale/EFT,3.0,,Kargoda,5976.0
+ORD100510,2025-11-09,29.0,Kadın,İstanbul,Elektronik,5155.0,3.0,15.0,Kredi Kartı,4.0,2.0,Teslim Edildi,13145.25
+ORD100189,2025-08-23,42.0,Kadın,İstanbul,Giyim,982.0,3.0,0.0,Kredi Kartı,2.0,4.0,Teslim Edildi,2946.0
+ORD101353,2025-08-19,31.0,Erkek,Ankara,Giyim,423.0,5.0,20.0,Havale/EFT,2.0,4.0,Teslim Edildi,1692.0
+ORD100026,2025-09-19,,Erkek,İzmir,Giyim,2095.0,3.0,0.0,KREDİ KARTI,5.0,4.0,Teslim Edildi,6285.0
+ORD100880,2025-04-05,18.0,Kadın,Ankara,Kozmetik,337.0,4.0,10.0,Kredi Kartı,8.0,4.0,Teslim Edildi,1213.2
+ORD100777,2025-01-09,,Kadın,İstanbul,Giyim,862.0,1.0,0.0,Dijital Cüzdan,4.0,5.0,Teslim Edildi,862.0
+ORD101016,2025-01-26,34.0,Erkek,Antalya,Elektronik,6297.0,1.0,10.0,Kredi Kartı,3.0,5.0,Teslim Edildi,5667.3
+ORD101410,2025-04-22,35.0,Erkek,Gaziantep,spor,972.0,2.0,5.0,Dijital Cüzdan,5.0,5.0,Teslim Edildi,1846.8
+ORD100454,2025-09-20,34.0,Erkek,istanbul,Kozmetik,289.0,3.0,150.0,Kredi Kartı,2.0,4.0,Teslim Edildi,867.0
+ORD101337,2025-06-30,33.0,Erkek,bursa,Giyim,303.0,1.0,10.0,Kredi Kartı,3.0,5.0,Teslim Edildi,272.7
+ORD100800,14/11/2025,21.0,Erkek,Konya,Oyuncak,415.0,2.0,20.0,Dijital Cüzdan,3.0,5.0,Teslim Edildi,664.0
+ORD100287,2025-01-14,24.0,K,Ankara,Kitap,259.0,1.0,15.0,Havale/EFT,2.0,5.0,Teslim Edildi,220.15
+ORD101069,14.07.2025,37.0,Erkek,Ankara,Oyuncak,"613,00",1.0,10.0,Kredi Kartı,,4.0,Teslim Edildi,551.7
+ORD101114,2025-12-27,24.0,Erkek,Samsun,Giyim,463 TL,1.0,5.0,Kredi Kartı,,1.0,Teslim Edildi,439.85
+ORD101315,2025-06-16,45.0,,Antalya,Ev & Yaşam,1055.0,1.0,,Kredi Kartı,2.0,5.0,Teslim Edildi,896.75
+ORD100340,2025-01-29,32.0,Kadın,İstanbul,Elektronik,5144.0,2.0,5.0,Dijital Cüzdan,2.0,4.0,Teslim Edildi,9773.6
+ORD100113,10/08/2025,31.0,Erkek,Bursa,Giyim,870.0,3.0,20.0,Kapıda Ödeme,1.0,4.0,Teslim Edildi,2088.0
+ORD100228,2025-04-16,18.0,Kadın,Antalya,Elektronik,8954.0,1.0,15.0,Kredi Kartı,4.0,,İptal,7610.9
+ORD100311,2025-03-13,20.0,Kadın,Ankara,Ev & Yaşam,2057.0,1.0,0.0,Dijital Cüzdan,90.0,,İptal,2057.0
+ORD100051,2025-02-26,32.0,Erkek,,Ev & Yaşam,696 TL,-3.0,0.0,Dijital Cüzdan,3.0,4.0,Teslim Edildi,1392.0
+ORD101382,22/02/2025,46.0,Erkek,İzmir,Ev & Yaşam,1490.0,1.0,20.0,Havale/EFT,2.0,5.0,Teslim Edildi,1192.0
+ORD100498,2025-10-12,23.0,Erkek,Ankara,Kozmetik,905.0,1.0,25.0,Havale/EFT,3.0,5.0,Teslim Edildi,678.75
+ORD100572,2025-04-12,23.0,Erkek,İzmir,Giyim,1747.0,3.0,0.0,Kredi Kartı,3.0,,Kargoda,5241.0
+ORD101436,2025-11-04,35.0,Kadın,İstanbul,Giyim,1011.0,5.0,,Kredi Kartı,2.0,5.0,Teslim Edildi,4802.25
+ORD100324,19/12/2025,,Erkek,Gaziantep,spor,3487.0,3.0,0.0,Kredi Kartı,7.0,3.0,Teslim Edildi,10461.0
+ORD100789,2025-06-11,18.0,Erkek,bursa,Giyim,1139.0,2.0,5.0,Kredi Kartı,6.0,4.0,Teslim Edildi,2164.1
+ORD101215,2025-08-18,46.0,Erkek,İzmr,Giyim,606.0,2.0,0.0,Dijital Cüzdan,7.0,3.0,Teslim Edildi,1212.0
+ORD100995,2025-06-13,19.0,Erkek,Ankara,Ev ve Yaşam,650.0,1.0,10.0,Kredi Kartı,3.0,,İade,585.0
+ORD101249,19/11/2025,43.0,Erkek,Eskişehir,Elektronik,2756.0,3.0,0.0,Dijital Cüzdan,2.0,5.0,Teslim Edildi,8268.0
+ORD101070,25.11.2025,26.0,Kadın,Kayseri,Elektronik,24714.0,50.0,0.0,Kapıda Ödeme,5.0,1.0,Teslim Edildi,24714.0
+ORD101027,2025-11-12,18.0,Kadın,Ankara,Kozmetik,856.0,4.0,10.0,Kredi Kartı,2.0,1.0,Teslim Edildi,3081.6
+ORD100378,2025-11-08,24.0,Kadın,Ankara,Ev & Yaşam,2268.0,3.0,5.0,Havale/EFT,5.0,4.0,Teslim Edildi,6463.8
+ORD100948,04/01/2025,37.0,Erkek,Kayseri,Kitap,256.0,4.0,0.0,Kapıda Ödeme,2.0,,İade,1024.0
+ORD100758,2025-02-05,18.0,Erkek,İstanbu,Elektronik,6127 TL,1.0,5.0,Havale/EFT,3.0,4.0,Teslim Edildi,5820.65
+ORD100414,22/02/2025,30.0,Kadın,İstanbul,Elektronik,7175 TL,2.0,20.0,Kredi Kartı,4.0,,Kargoda,11480.0
+ORD100164,2025-06-19,49.0,Erkek,İzmir,Kozmetik,263.0,1.0,0.0,Kredi Kartı,5.0,5.0,Teslim Edildi,263.0
+ORD101049,2025-05-09,43.0,Erkek,İstanbu,Giyim,525.0,1.0,20.0,Kredi Kartı,7.0,4.0,Teslim Edildi,420.0
+ORD101317,2025-04-12,29.0,Erkek,İstanbul,Kitap,94.0,1.0,15.0,Kapida Odeme,1.0,,İade,79.9
+ORD100207,2025-03-11,18.0,Erkek,Antalya,Giyim,580.0,1.0,0.0,Kredi Kartı,1.0,5.0,Teslim Edildi,
+ORD100284,2025-12-29,39.0,Kadın,Bursa,Giyim,1342 TL,1.0,10.0,Kapıda Ödeme,10.0,5.0,Teslim Edildi,1207.8
+ORD100698,2025-07-09,32.0,Kadın,Antalya,Giyim,1328.0,2.0,10.0,,3.0,5.0,Teslim Edildi,2390.4
+ORD100294,2025-09-08,55.0,Kadın,Gaziantep,Kozmetik,376.0,1.0,0.0,Kapıda Ödeme,4.0,4.0,Teslim Edildi,376.0
+ORD100609,2025-11-27,25.0,Erkek,İzmir,Elektronik,5881.0,-1.0,15.0,Kapıda Ödeme,2.0,4.0,Teslim Edildi,14996.55
+ORD100020,29.07.2025,41.0,Erkek,Adana,Giyim,144.0,2.0,0.0,Kredi Kartı,3.0,4.0,Teslim Edildi,
+ORD101010,26.02.2025,31.0,,Antalya,Ev & Yaşam,2344.0,2.0,10.0,Dijital Cüzdan,6.0,,İptal,
+ORD100765,2025-09-10,45.0,Erkek,İstanbul,Elektronik,3410.0,2.0,0.0,Kredi Kartı,1.0,5.0,Teslim Edildi,6820.0
+ORD100426,2025-03-05,35.0,Erkek,,Giyim,718.0,1.0,0.0,Dijital Cüzdan,3.0,3.0,Teslim Edildi,718.0
+ORD100410,05/06/2025,39.0,Kadın,Antalya,Elektronik,10313.0,2.0,20.0,Havale/EFT,2.0,5.0,Teslim Edildi,16500.8
+ORD100862,2025-08-14,33.0,Erkek,Adana,Ev & Yaşam,1387.0,1.0,10.0,Havale/EFT,4.0,5.0,Teslim Edildi,1248.3
+ORD101275,2025-09-07,51.0,Erkek,Ankra,Giyim,1274.0,2.0,5.0,Kapıda Ödeme,9.0,4.0,Teslim Edildi,2420.6
+ORD100936,2025-03-14,36.0,Kadın,Eskişehir,Kitap,154.0,1.0,25.0,Kredi Kartı,4.0,3.0,Teslim Edildi,115.5
+ORD100350,2025-05-06,45.0,Erkek,BURSA,Giyim,1422 TL,2.0,10.0,Kredi Kartı,2.0,5.0,Teslim Edildi,2559.6
+ORD101266,2025-01-05,19.0,Kadın,İstanbul,Ev & Yaşam,1861.0,1.0,10.0,Havale/EFT,4.0,5.0,Teslim Edildi,1674.9
+ORD101034,2025-10-21,33.0,Erkek,Ankara,Oyuncak,278.0,1.0,15.0,Kapıda Ödeme,4.0,5.0,Teslim Edildi,236.3
+ORD100740,10/02/2025,,Kadın, İstanbul ,Giyim,204.0,2.0,0.0,Havale/EFT,3.0,5.0,Teslim Edildi,408.0
+ORD101445,2025-03-30,37.0,Kadın,BURSA,Giyim,490.0,3.0,10.0,Kredi Kartı,1.0,5.0,Teslim Edildi,
+ORD100330,2025-04-24,42.0,Kadın,Konya,Ev & Yaşam,"4044,00",1.0,5.0,Kredi Kartı,8.0,,İptal,3841.8
+ORD101056,2025-12-06,21.0,Kadın,Trabzon,Elektronik,3741.0,,20.0,Kredi Kartı,3.0,4.0,Teslim Edildi,2992.8
+ORD100620,03/06/2025,31.0,Erkek,Adana,Giyim,234.0,1.0,0.0,Havale/EFT,6.0,3.0,Teslim Edildi,234.0
+ORD100128,30.09.2025,41.0,Erkek,İstanbul,Elektronik,"7269,00",1.0,5.0,Dijital Cüzdan,3.0,3.0,Teslim Edildi,6905.55
+ORD100492,2025-06-17,44.0,Kadın,Antalya,Giyim,814.0,1.0,20.0,Havale/EFT,1.0,,İptal,651.2
+ORD100407,2025-08-22,47.0,Erkek,Gaziantep,Elektronik,5234.0,1.0,10.0,Kredi Kartı,4.0,4.0,Teslim Edildi,4710.6
+ORD100906,2025-05-13,49.0,Erkek,İzmir,Ev&Yaşam,1389.0,2.0,15.0,Kredi Kartı,2.0,2.0,Teslim Edildi,2361.3
+ORD100918,2025-08-28,37.0,Kadın,Ankara,Elektronik,4132.0,1.0,0.0,Kredi Kartı,6.0,5.0,Teslim Edildi,4132.0
+ORD101495,28/08/2025,41.0,Kadın,Antalya,Ev & Yaşam,1373.0,1.0,0.0,Kredi Kartı,13.0,,İade,1373.0
+ORD101334,2025-05-05,37.0,Erkek,,Kitap,135.0,1.0,0.0,Dijital Cüzdan,7.0,4.0,Teslim Edildi,135.0
+ORD100151,06.04.2025,39.0,Kadın,Trabzon,Giyim,490.0,3.0,15.0,Kredi Kartı,8.0,5.0,Teslim Edildi,1249.5
+ORD100325,2025-12-28,35.0,Kadın,antalya,Elektronik,3812 TL,1.0,15.0,Kredi Kartı,,5.0,Teslim Edildi,3240.2
+ORD101005,29.09.2025,26.0,Kadın,Ankara,Elektronik,6719.0,1.0,0.0,Kredi Kartı,,,İade,6719.0
+ORD100742,2025-06-16,30.0,Erkek,Kayseri,Giyim,2124.0,2.0,5.0,Havale/EFT,2.0,4.0,Teslim Edildi,4035.6
+ORD101047,2025-06-15,33.0,Kadın,Adana,elektronik,7850.0,2.0,20.0,Dijital Cüzdan,3.0,,İptal,12560.0
+ORD101022,2025-01-16,43.0,Kadın,Samsun,Giyim,195.0,1.0,0.0,Kapıda Ödeme,5.0,2.0,Teslim Edildi,195.0
+ORD100964,2025-05-05,18.0,Erkek,Eskişehir,Giyim,1904.0,1.0,0.0,Kredi Kartı,5.0,,İptal,1904.0
+ORD100326,2025-01-19,46.0,Erkek,Gaziantep,Ev & Yaşam,1256 TL,2.0,0.0,Kredi Kartı,3.0,5.0,Teslim Edildi,2512.0
+ORD101384,2025-01-27,29.0,Erkek,Eskişehir,Ev & Yaşam,1111 TL,1.0,20.0,Havale/EFT,10.0,3.0,Teslim Edildi,888.8
+ORD101335,2025-06-17,30.0,Kadın,Kayseri,Kitap,220.0,1.0,15.0,Kredi Kartı,3.0,3.0,Teslim Edildi,187.0
+ORD100351,2025-05-20,36.0,Erkek,İstanbul,Kozmetik,250.0,1.0,25.0,Kredi Kartı,2.0,2.0,Teslim Edildi,187.5
+ORD100658,17.08.2025,31.0,Kadın,Bursa,Giyim,1459.0,5.0,5.0,Dijital Cüzdan,1.0,3.0,Teslim Edildi,6930.25
+ORD101482,2025-03-15,32.0,Erkek,Bursa,Elektronik,3834.0,4.0,5.0,Kapıda Ödeme,6.0,3.0,Teslim Edildi,14569.2
+ORD100586,2025-06-14,26.0,Erkek,İstanbul,Giyim,"964,00",1.0,0.0,Havale/EFT,6.0,5.0,Teslim Edildi,964.0
+ORD100687,15/09/2025,37.0,Erkek,Eskişehir,Kitap,134.0,1.0,100.0,Kapıda Ödeme,4.0,5.0,Teslim Edildi,120.6
+ORD100471,2025-08-05,24.0,Erkek,İzmir,Oyuncak,209.0,2.0,20.0,Havale/EFT,6.0,5.0,Teslim Edildi,334.4
+ORD101157,15/02/2025,120.0,Kadın,İstanbul,Ev & Yaşam,"6000,00",2.0,15.0,Kredi Kartı,7.0,,Kargoda,10200.0
+ORD101089,2025-08-08,28.0,Erkek,İzmir,Giyim,288.0,2.0,10.0,Havale/EFT,4.0,4.0,Teslim Edildi,518.4
+ORD100346,2025-07-09,37.0,Erkek,Eskişehir,Giyim,511.0,1.0,20.0,Kredi Kartı,3.0,,İptal,408.8
+ORD101285,16/06/2025,27.0,Kadın,Eskişehir,Kitap,309.0,2.0,15.0,Kredi Kartı,4.0,4.0,Teslim Edildi,525.3
+ORD100055,2025-05-02,54.0,Erkek,Adana,Spor,1485.0,2.0,,Kredi Kartı,2.0,5.0,Teslim Edildi,2970.0
+ORD100328,2025-06-04,42.0,,Antalya,Oyuncak,270.0,1.0,,Havale/EFT,-2.0,5.0,Teslim Edildi,270.0
+ORD100412,2025-03-03,51.0,Kadın,İstanbul,Kozmetik,339.0,2.0,0.0,Kredi Kartı,,,İade,678.0
+ORD100648,2025-02-19,40.0,Kadın,Antalya,Spor,4460.0,3.0,0.0,Havale/EFT,3.0,,İptal,13380.0
+ORD100363,2025-03-13,30.0,Kadın,İstanbul,Ev & Yaşam,2005.0,1.0,0.0,Kapıda Ödeme,2.0,,İptal,2005.0
+ORD100358,31.08.2025,39.0,Kadın,İzmir,Giyim,768.0,1.0,0.0,Kredi Kartı,4.0,4.0,Teslim Edildi,768.0
+ORD101009,2025-04-01,32.0,Erkek,İzmir,Kitap,67.0,5.0,10.0,Kredi Kartı,3.0,5.0,Teslim Edildi,301.5
+ORD100170,2025-02-18,28.0,Erkek,Ankara,Giyim,1222.0,1.0,10.0,Kredi Kartı,1.0,5.0,Teslim Edildi,1099.8
+ORD101265,2025-11-05,22.0,Erkek,Gaziantep,Oyuncak,153.0,2.0,0.0,Havale/EFT,6.0,3.0,Teslim Edildi,306.0
+ORD101321,2025-02-14,,Erkek,İzmir,Kitap,68 TL,1.0,10.0,Kredi Kartı,6.0,,İade,61.2
+ORD101381,2025-04-11,37.0,Kadın,İstanbul,Elektronik,6340.0,3.0,5.0,Kredi Kartı,2.0,4.0,Teslim Edildi,18069.0
+ORD100694,2025-08-12,36.0,,Trabzon,Kitap,63.0,4.0,0.0,Dijital Cüzdan,8.0,3.0,Teslim Edildi,252.0
+ORD100264,2025-01-04,30.0,Erkek,Eskişehir,Elektronik,5699.0,,0.0,Kredi Kartı,90.0,,İade,5699.0
+ORD100887,04/10/2025,18.0,Kadın,İstanbul,Elektronik,11466.0,4.0,0.0,,2.0,5.0,Teslim Edildi,45864.0
+ORD100297,2025-09-23,32.0,Erkek,Gaziantep,Giyim,497.0,1.0,15.0,Kapıda Ödeme,5.0,,İptal ,422.45
+ORD100683,2025-04-17,28.0,Kadın,İzmir,elektronik,13184.0,1.0,10.0,Kredi Kartı,5.0,4.0,Teslim Edildi,11865.6
+ORD100504,2025-05-16,38.0,Erkek,İzmir,Elektronik,6850.0,1.0,25.0,Kredi Kartı,2.0,5.0,Teslim Edildi,5137.5
+ORD100484,2025-06-04,44.0,Kadın,İstanbul,Kitap,194.0,3.0,0.0,Kredi Kartı,4.0,2.0,Teslim Edildi,582.0
+ORD101179,2025-08-23,,Kadın,İstanbul,Giyim,442.0,3.0,20.0,Dijital Cüzdan,2.0,1.0,Teslim Edildi,1060.8
+ORD100888,2025-02-05,26.0,Kadın,İstanbul,Spor,2723.0,2.0,0.0,Kapıda Ödeme,7.0,3.0,Teslim Edildi,5446.0
+ORD101460,2025-05-12,59.0,Erkek,Adana,Spor,747 TL,3.0,15.0,Kredi Kartı,5.0,4.0,Teslim Edildi,1904.85
+ORD100729,2025-03-17,39.0,Erkek,İzmir,Kitap,"85,00",1.0,25.0,Kredi Kartı,1.0,2.0,Teslim Edildi,63.75
+ORD100782,2025-02-17,49.0,Erkek,İzmir,Giyim,388.0,1.0,10.0,Kredi Kartı,6.0,5.0,Teslim Edildi,349.2
+ORD100872,2025-09-06,,Erkek,Samsun,Giyim,135.0,3.0,10.0,Dijital Cüzdan,,3.0,Teslim Edildi,364.5
+ORD100894,2025-01-02,36.0,Kadın,Adana,Kitap,126.0,1.0,20.0,Dijital Cüzdan,3.0,,Kargoda,100.8
+ORD101295,2025-03-23,23.0,Erkek,Ankara,Ev & Yaşam,1030.0,1.0,5.0,Kredi Kartı,7.0,2.0,Teslim Edildi,978.5
+ORD100213,2025-08-22,43.0,,Gaziantep,Kozmetik,644.0,1.0,15.0,Kredi Kartı,1.0,4.0,Teslim Edildi,547.4
+ORD101357,2025-11-03,51.0,kadin,İzmir,Ev & Yaşam,1179.0,1.0,20.0,,2.0,2.0,Teslim Edildi,943.2
+ORD101282,2025-08-25,42.0,Kadın,Ankara,Kitap,252.0,1.0,0.0,Havale/EFT,8.0,4.0,Teslim Edildi,252.0
+ORD100335,2025-02-23,32.0,Erkek,,Elektronik,5345.0,2.0,0.0,Kredi Kartı,4.0,5.0,Teslim Edildi,10690.0
+ORD100898,28/11/2025,32.0,Kadın,,Elektronik,23340.0,1.0,0.0,Kapıda Ödeme,2.0,4.0,Teslim Edildi,23340.0
+ORD100354,26.11.2025,31.0,Kadın,İzmir,Kozmetik,743.0,1.0,25.0,Havale/EFT,12.0,3.0,Teslim Edildi,557.25
+ORD100715,2025-08-08,32.0,Erkek, İstanbul ,Elektronik,14651.0,1.0,25.0,Dijital Cüzdan,1.0,4.0,Teslim Edildi,10988.25
+ORD100199,2025-12-16,35.0,Kadın,,Spor,1341.0,2.0,5.0,KREDİ KARTI,6.0,5.0,Teslim Edildi,2547.9
+ORD100851,2025-09-19,36.0,Erkek,İstanbul,Kozmetik,1166.0,1.0,5.0,Kredi Kartı,3.0,,İptal,1107.7
+ORD101301,2025-11-20,34.0,Erkek,Bursa,Ev & Yaşam,3215.0,1.0,20.0,Kredi Kartı,3.0,3.0,Teslim Edildi,2572.0
+ORD100370,11.04.2025,22.0,Kadın,Adana,Giyim,"1167,00",1.0,0.0,Dijital Cüzdan,4.0,,İade,1167.0
+ORD101064,02.10.2025,18.0,Kadın,Ankra,Kitap,95.0,1.0,15.0,Kredi Kartı,1.0,5.0,Teslim Edildi,80.75
+ORD100348,2025-06-28,22.0,Kadın,Bursa,Giyim,1031.0,3.0,0.0,Kredi Kartı,3.0,5.0,Teslim Edildi,3093.0
+ORD100216,2025-09-09,34.0,Erkek,İstanbul,Giyim,750.0,1.0,0.0,Kredi Kartı,6.0,2.0,Teslim Edildi,750.0
+ORD100673,2025-09-14,32.0,Kadın,Konya,Elektronik,2400.0,1.0,,Kapıda Ödeme,1.0,4.0,Teslim Edildi,2400.0
+ORD100253,2025-07-28,32.0,Kadın,İstanbul,Kozmetik,216.0,1.0,25.0,Kredi Kartı,120.0,3.0,Teslim Edildi,162.0
+ORD100152,2025-03-15,55.0,Kadın,İstanbul,Giyim,1013.0,2.0,10.0,Kredi Kartı,3.0,4.0,Teslim Edildi,1823.4
+ORD100194,11.04.2025,23.0,Erkek,İstanbul,Kitap,141 TL,4.0,10.0,Kredi Kartı,2.0,5.0,Teslim Edildi,507.6
+ORD101028,2025-05-11,48.0,M,Konya,Kozmetik,872.0,1.0,5.0,Kredi Kartı,5.0,5.0,Teslim Edildi,828.4
+ORD101250,2025-04-30,,Erkek,İstanbul,Giyim,2500.0,3.0,0.0,Kredi Kartı,4.0,4.0,Teslim Edildi,7500.0
+ORD101365,2025-06-14,38.0,Kadın,İzmir,Elektronik,"17648,00",1.0,0.0,Dijital Cüzdan,2.0,,Kargoda,17648.0
+ORD100068,2025-01-28,23.0,Erkek,İstanbul,ev & yaşam,2323.0,1.0,0.0,Kredi Kartı,7.0,4.0,Teslim Edildi,2323.0
+ORD100130,2025-07-19,30.0,Erkek,İstanbul,Ev & Yaşam,1703.0,1.0,0.0,Kredi Kartı,7.0,4.0,Teslim Edildi,1703.0
+ORD101015,2025-04-05,44.0,Erkek,İstanbul,Kozmetik,377.0,1.0,20.0,Kredi Kartı,1.0,5.0,Teslim Edildi,301.6
+ORD101240,14/10/2025,44.0,Kadın,Kayseri,Elektronik,4122.0,1.0,10.0,Havale/EFT,4.0,3.0,Teslim Edildi,3709.8
+ORD100300,2025-02-17,21.0,,Adana,Kitap,185 TL,1.0,5.0,Kapıda Ödeme,5.0,5.0,Teslim Edildi,175.75
+ORD100677,2025-03-16,32.0,Kadın,İzmir,Kozmetik,574.0,1.0,0.0,Havale/EFT,3.0,5.0,Teslim Edildi,574.0
+ORD101286,2025-08-03,41.0,Kadın,Ankara,Kitap,87.0,1.0,5.0,Kredi Kartı,,5.0,Teslim Edildi,82.65
+ORD101485,2025-09-21,34.0,K,İstanbul,Giyim,810.0,1.0,5.0,Havale/EFT,2.0,5.0,Teslim Edildi,769.5
+ORD100383,2025-06-15,27.0,Kadın,İzmir,Spor,1180.0,1.0,0.0,Havale/EFT,3.0,5.0,Teslim Edildi,1180.0
+ORD101387,2025-10-22,35.0,Erkek,Ankara,Oyuncak,338.0,1.0,20.0,Dijital Cüzdan,,,İptal,270.4
+ORD100240,06.07.2025,39.0,Kadın,Gaziantep,giyim,666.0,1.0,20.0,Kredi Kartı,1.0,,İade,532.8
+ORD100597,19/05/2025,18.0,Erkek,Antalya,Ev & Yaşam,3923.0,3.0,20.0,Kredi Kartı,4.0,5.0,Teslim Edildi,9415.2
+ORD101077,2025-08-17,28.0,Erkek,İzmir,Kozmetik,484.0,,0.0,Kapıda Ödeme,6.0,,İade,968.0
+ORD100945,2025-07-30,29.0,Erkek,İstanbul,Ev & Yaşam,704.0,1.0,0.0,Kredi Kartı,2.0,5.0,Teslim Edildi,704.0
+ORD100187,2025-04-15,45.0,Erkek,İstanbul,Ev & Yaşam,1878.0,1.0,25.0,Kapıda Ödeme,,4.0,Teslim Edildi,1408.5
+ORD100804,31/03/2025,36.0,Kadın, İstanbul ,Ev & Yaşam,3884.0,1.0,10.0,kredi kartı,2.0,3.0,Teslim Edildi,3495.6
+ORD101212,01/10/2025,55.0,Erkek,Bursa,giyim,215.0,5.0,0.0,Kredi Kartı,,5.0,Teslim Edildi,1075.0
+ORD101072,2025-04-08,29.0,Erkek,İzmir,Spor,1081.0,2.0,0.0,Havale/EFT,2.0,5.0,Teslim Edildi,2162.0
+ORD101088,2025-12-12,22.0,Kadın,İzmir,Ev & Yaşam,1910.0,2.0,0.0,Havale/EFT,4.0,5.0,Teslim Edildi,3820.0
+ORD101021,2025-07-24,30.0,erkek,Konya,Ev & Yaşam,1562.0,2.0,0.0,Kredi Kartı,4.0,5.0,Teslim Edildi,3124.0
+ORD100302,2025-09-16,20.0,Kadın,izmir,Elektronik,8949.0,99.0,5.0,Kredi Kartı,4.0,2.0,Teslim Edildi,8501.55
+ORD100283,2025-05-16,5.0,Erkek,İstanbul,Elektronik,2927.0,2.0,0.0,Kredi Kartı,3.0,4.0,Teslim Edildi,5854.0
+ORD100531,2025-07-10,,Erkek,Konya,Ev & Yaşam,2065.0,1.0,0.0,Kredi Kartı,4.0,4.0,Teslim Edildi,2065.0
+ORD100642,07/02/2025,46.0,Kadın,İstanbul,spor,416 TL,1.0,10.0,Kapıda Ödeme,3.0,4.0,Teslim Edildi,374.4
+ORD101133,28.02.2025,18.0,Kadın,Konya,Kitap,67.0,2.0,0.0,Havale/EFT,,4.0,Teslim Edildi,134.0
+ORD100540,2025-06-13,,Erkek,Samsun,Giyim,904.0,1.0,10.0,Havale/EFT,4.0,4.0,Teslim Edildi,813.6
+ORD100571,2025-11-12,29.0,Erkek,Gaziantep,Ev & Yaşam,1694.0,1.0,20.0,Havale/EFT,1.0,5.0,Teslim Edildi,1355.2
+ORD100109,2025-02-12,52.0,Kadın,Trabzon,Ev & Yaşam,901 TL,4.0,10.0,Kredi Kartı,,,İptal,3243.6
+ORD101489,2025-05-21,18.0,Erkek,İzmir,Kitap,47.0,1.0,0.0,havale/eft,4.0,5.0,Teslim Edildi,47.0
+ORD100122,2025-01-09,49.0,erkek,İstanbul,Kozmetik,197.0,1.0,20.0,Kredi Kartı,8.0,3.0,Teslim Edildi,157.6
+ORD100463,2025-01-14,33.0,Erkek,ANKARA,Elektronik,3750.0,1.0,15.0,Kredi Kartı,1.0,5.0,Teslim Edildi ,3187.5
+ORD100280,2025-08-04,19.0,Erkek,İstanbul,Elektronik,3487.0,1.0,0.0,Kapıda Ödeme,3.0,1.0,Teslim Edildi,3487.0
+ORD100713,2025-02-18,30.0,Erkek,Trabzon,Ev & Yaşam,3611.0,1.0,0.0,Kredi Kartı,4.0,5.0,Teslim Edildi,3611.0
+ORD101141,2025-03-22,,E,Adana,Spor,627.0,2.0,,Kredi Kartı,6.0,1.0,Teslim Edildi,1065.9
+ORD100037,2025-01-14,30.0,Kadın,İzmir,spor,2409.0,3.0,20.0,Kredi Kartı,4.0,,İade,5781.6
+ORD100771,02.09.2025,22.0,Kadın,Bursa,kitap,150.0,1.0,20.0,Kapıda Ödeme,3.0,4.0,Teslim Edildi,120.0
+ORD100593,2025-06-21,36.0,Erkek,Bursa,Giyim,819 TL,1.0,0.0,Kredi Kartı,3.0,3.0,Teslim Edildi,819.0
+ORD100392,27/10/2025,28.0,Kadın,Bursa,Ev & Yaşam,1823 TL,1.0,,Havale/EFT,6.0,1.0,Teslim Edildi,1823.0
+ORD100474,2025-01-26,,Kadın,İstanbul,Elektronik,17580.0,1.0,0.0,Havale/EFT,1.0,4.0,Teslim Edildi,17580.0
+ORD100922,2025-03-09,30.0,Kadın,Bursa,Spor,"423,00",1.0,10.0,Dijital Cüzdan,2.0,4.0,Teslim Edildi,380.7
+ORD101109,10.09.2025,40.0,K,İstanbul,Giyim,638.0,1.0,15.0,Dijital Cüzdan,3.0,3.0,Teslim Edildi,542.3
+ORD100587,2025-06-09,47.0,Erkek,Ankara,Giyim,420.0,1.0,5.0,Dijital Cüzdan,5.0,4.0,Teslim Edildi,399.0
+ORD101467,2025-05-08,44.0,Erkek,İstanbul,Giyim,631.0,1.0,10.0,Kredi Kartı,4.0,5.0,Teslim Edildi,
+ORD101159,2025-05-31,33.0,F,Adana,Giyim,411.0,1.0,20.0,Kredi Kartı,8.0,2.0,Teslim Edildi,
+ORD100067,2025-12-02,42.0,Erkek,Ankara,Elektronik,13647.0,2.0,20.0,Kredi Kartı,,4.0,Teslim Edildi,21835.2
+ORD100664,14.02.2025,34.0,Erkek,Ankara,Kozmetik,277.0,1.0,,Kapıda Ödeme,9.0,3.0,Teslim Edildi,277.0
+ORD100581,31.07.2025,42.0,Kadın,Izmir,Giyim,805 TL,1.0,0.0,Havale/EFT,3.0,5.0,Teslim Edildi,805.0
+ORD101263,2025-03-12,35.0,Kadın,Eskişehir,Giyim,770.0,1.0,0.0,KREDİ KARTI,1.0,,İptal,770.0
+ORD101218,2025-01-06,47.0,,Antalya,Elektronik,15437.0,2.0,10.0,Kredi Kartı,,5.0,Teslim Edildi,27786.6
+ORD100848,2025-02-28,42.0,Erkek,İstanbul,Elektronik,2123.0,2.0,10.0,Kredi Kartı,3.0,4.0,Teslim Edildi,3821.4
+ORD100617,21/08/2025,51.0,Erkek,Ankara,Elektronik,4131.0,1.0,10.0,Kredi Kartı,7.0,5.0,Teslim Edildi,3717.9
+ORD100389,2025-06-28,31.0,Erkek,Kayseri,Ev & Yaşam,1698.0,1.0,10.0,Kredi Kartı,,4.0,Teslim Edildi,1528.2
+ORD101370,2025-05-24,30.0,Erkek,İstanbul,Kitap,77.0,2.0,15.0,Kapıda Ödeme,1.0,4.0,Teslim Edildi,130.9
+ORD100447,2025-11-19,43.0,Kadın,Bursa,Oyuncak,595.0,1.0,5.0,Kredi Kartı,8.0,5.0,Teslim Edildi,
+ORD100372,2025-01-18,37.0,Kadın,Ankara,Oyuncak,709.0,1.0,15.0,Kapıda Ödeme,6.0,5.0,Teslim Edildi,602.65
+ORD100553,25/02/2025,31.0,Erkek,Trabzon,Kozmetik,605.0,1.0,0.0,Dijital Cüzdan,4.0,5.0,Teslim Edildi,605.0
+ORD101491,14/08/2025,,,Gaziantep,Kozmetik,214.0,4.0,5.0,Kredi Kartı,3.0,4.0,Teslim Edildi,813.2
+ORD100318,22/06/2025,29.0,Kadın,Ankara,Ev & Yaşam,1497.0,4.0,15.0,Havale/EFT,3.0,,Kargoda,5089.8
+ORD100978,2025-03-10,23.0,Kadın,İzmir,Giyim,2500.0,5.0,,Havale/EFT,4.0,4.0,Teslim Edildi,12500.0
+ORD100705,2025-03-15,47.0,Kadın,Bursa,Kitap,127 TL,1.0,0.0,Dijital Cüzdan,2.0,5.0,Teslim Edildi,127.0
+ORD101162,2025-12-10,32.0,Kadın,Gaziantep,Giyim,225 TL,1.0,10.0,Kredi Kartı,3.0,5.0,Teslim Edildi,202.5
+ORD101273,2025-06-08,30.0,Kadın,Bursa,Elektronik,6484.0,1.0,10.0,Kredi Kartı,2.0,1.0,Teslim Edildi,5835.6
+ORD100132,09.04.2025,33.0,Kadın,Bursa,Kitap,110.0,1.0,-10.0,Kredi Kartı,2.0,,İade,99.0
+ORD100736,2025-02-13,24.0,Erkek,İstanbul,Elektronik,7002.0,3.0,20.0,Dijital Cüzdan,2.0,5.0,Teslim Edildi,16804.8
+ORD100489,2025-04-08,40.0,Kadın,Bursa,Elektronik,12215.0,1.0,5.0,Kredi Kartı,2.0,4.0,Teslim Edildi,11604.25
+ORD101223,2025-12-01,,Erkek,Antalya,Giyim,807.0,1.0,10.0,Kapıda Ödeme,5.0,5.0,Teslim Edildi,726.3
+ORD100507,2025-09-20,30.0,Erkek,Gaziantep,Elektronik,21188.0,1.0,5.0,Kredi Kartı,3.0,,Kargoda,20128.6
+ORD101320,2025-06-25,42.0,Kadın,İzmir,Giyim,216.0,1.0,0.0,Kredi Kartı,2.0,3.0,Teslim Edildi,216.0
+ORD100731,2025-01-01,48.0,Kadın,İstanbul,Kitap,99.0,4.0,0.0,Havale/EFT,6.0,1.0,Teslim Edildi,396.0
+ORD101471,2025-06-19,46.0,Erkek,İstanbul,Kitap,105.0,2.0,5.0,Havale/EFT,4.0,5.0,Teslim Edildi,199.5
+ORD101048,2025-06-22,,Erkek,Kayseri,Giyim,558.0,4.0,15.0,Kapıda Ödeme,1.0,4.0,Teslim Edildi,1897.2
+ORD100125,2025-02-20,39.0,Erkek,İzmir,Spor,869.0,1.0,0.0,Kredi Kartı,3.0,4.0,Teslim Edildi,869.0
+ORD100500,2025-03-18,20.0,Kadın,Konya,kozmetik,416.0,1.0,10.0,Dijital Cüzdan,10.0,4.0,Teslim Edildi,374.4
+ORD101121,2025-04-08,28.0,Kadın,İstanbul,Oyuncak,733 TL,1.0,20.0,Kredi Kartı,3.0,5.0,Teslim Edildi,586.4
+ORD101305,23.06.2025,30.0,Kadın,Eskişehir,Giyim,620.0,1.0,15.0,Kredi Kartı,2.0,5.0,Teslim Edildi,527.0
+ORD100585,2025-04-02,29.0,Erkek,Antalya,Giyim,655.0,1.0,10.0,Kredi Kartı,1.0,5.0,Teslim Edildi,589.5
+ORD100915,2025-11-06,38.0,Kadın,Eskişehir,Elektronik,10847.0,2.0,0.0,Dijital Cüzdan,2.0,4.0,Teslim Edildi,21694.0
+ORD100386,18/06/2025,41.0,Erkek,Konya,Elektronik,10262.0,3.0,15.0,havale/eft,6.0,3.0,Teslim Edildi,26168.1
+ORD100289,2025-07-12,35.0,Erkek,İstanbul,Elektronik,2380.0,1.0,5.0,Havale/EFT,3.0,4.0,Teslim Edildi,2261.0
+ORD100930,2025-04-07,39.0,Kadın,Ankara,Kozmetik,1045.0,1.0,15.0,Kredi Kartı,5.0,4.0,Teslim Edildi,888.25
+ORD101086,2025-05-09,30.0,Erkek,Adana,Giyim,652.0,2.0,0.0,Havale/EFT,3.0,4.0,Teslim Edildi,1304.0
+ORD101279,2025-06-09,,Kadın,Bursa,Elektronik,8993.0,1.0,10.0,Havale/EFT,7.0,4.0,Teslim Edildi,8093.7
+ORD100053,2025-05-27,22.0,Erkek,Antalya,giyim,738.0,1.0,5.0,Kredi Kartı,3.0,,İade,701.1
+ORD100611,2025-11-18,31.0,Kadın,Antalya,Ev & Yaşam,1310.0,,0.0,kredi kartı,2.0,4.0,Teslim Edildi,3930.0
+ORD101166,2025-08-01,,Kadın,Gaziantep,Kozmetik,342.0,2.0,,Kredi Kartı,3.0,3.0,Teslim Edildi,615.6
+ORD100895,2025-12-22,44.0,Erkek,Kayseri,Oyuncak,599.0,2.0,0.0,Havale/EFT,9.0,1.0,Teslim Edildi,1198.0
+ORD101479,2025-05-25,34.0,Kadın,İzmir,Kozmetik,610.0,1.0,25.0,Kredi Kartı,4.0,4.0,Teslim Edildi,457.5
+ORD100040,2025-08-29,5.0,,Ankara,Kozmetik,275.0,1.0,0.0,Kapıda Ödeme,1.0,4.0,Teslim Edildi ,275.0
+ORD100339,2025-05-25,27.0,Erkek,Eskişehir,Spor,1169.0,1.0,,Havale/EFT,5.0,,İptal,1169.0
+ORD101046,17/02/2025,45.0,Kadın,İstanbul,Oyuncak,828.0,2.0,10.0,Dijital Cüzdan,2.0,4.0,Teslim Edildi,1490.4
+ORD101061,2025-07-03,31.0,Erkek,,Kitap,158.0,1.0,15.0,Kredi Kartı,7.0,5.0,Teslim Edildi,134.3
+ORD101151,2025-07-05,46.0,Kadın,Kayseri,Ev & Yaşam,2846.0,2.0,0.0,Kapıda Ödeme,3.0,5.0,Teslim Edildi,5692.0
+ORD100806,2025-09-30,20.0,Erkek,Antalya,Ev ve Yaşam,1157.0,1.0,10.0,Kredi Kartı,2.0,,Kargoda,1041.3
+ORD100083,26.01.2025,21.0,Kadın,İstanbul,Giyim,445.0,1.0,10.0,Kredi Kartı,2.0,4.0,Teslim Edildi,400.5
+ORD100115,2025-12-21,40.0,Erkek,Kayseri,Giyim,1108.0,1.0,0.0,Havale/EFT,5.0,5.0,Teslim Edildi,1108.0
+ORD101190,2025-08-17,38.0,Erkek,İzmir,Oyuncak,644.0,1.0,20.0,Havale/EFT,3.0,,Kargoda,
+ORD100353,2025-08-07,,Erkek,Bursa,Spor,575.0,1.0,0.0,Kredi Kartı,4.0,4.0,Teslim Edildi,575.0
+ORD100464,2025-03-03,,Kadın,Bursa,Spor,1112.0,2.0,0.0,Kredi Kartı,2.0,4.0,Teslim Edildi,2224.0
+ORD101256,2025-09-20,41.0,Erkek,Adana,Kozmetik,1393.0,1.0,5.0,Kredi Kartı,1.0,1.0,Teslim Edildi,
+ORD100707,2025-02-19,41.0,Erkek,Adana,Ev & Yaşam,605.0,1.0,10.0,Havale/EFT,7.0,2.0,Teslim Edildi,544.5
+ORD100270,2025-07-25,44.0,Erkek,İstanbul,Kitap,213.0,1.0,5.0,Havale/EFT,1.0,,Kargoda,202.35
+ORD100977,2025-12-31,34.0,Erkek,Ankara,Elektronik,14522.0,1.0,0.0,Kapıda Ödeme,6.0,4.0,Teslim Edildi,14522.0
+ORD101289,2025-11-21,23.0,Erkek,Bursa,Giyim,2500.0,2.0,0.0,Havale/EFT,2.0,,İptal,
+ORD100610,2025-02-03,43.0,Erkek,İzmir,Ev & Yaşam,1960.0,1.0,0.0,Havale/EFT,3.0,4.0,Teslim Edildi,1960.0
+ORD100869,2025-08-10,32.0,Erkek,İstanbul,Ev ve Yaşam,1347.0,1.0,5.0,Kredi Kartı,3.0,5.0,Teslim Edildi,1279.65
+ORD100377,11/02/2025,31.0,Kadın,Ankara,Giyim,480.0,1.0,20.0,Kredi Kartı,6.0,4.0,Teslim Edildi,384.0
+ORD101438,2025-05-13,120.0,K,Eskişehir,Giyim,456.0,1.0,20.0,Kapıda Ödeme,3.0,,İade ,364.8
+ORD100096,2025-09-08,,Kadın, Ankara,Elektronik,7598 TL,1.0,20.0,Kapıda Ödeme,1.0,4.0,Teslim Edildi,6078.4
+ORD100558,2025-01-25,33.0,Erkek,Bursa,Elektronik,3636.0,1.0,15.0,Kredi Kartı,3.0,4.0,Teslim Edildi,3090.6
+ORD101269,2025-04-28,20.0,Erkek,Izmir,Oyuncak,719.0,2.0,0.0,Havale,3.0,,İade,
+ORD101406,2025-04-16,40.0,Erkek,Samsun,Oyuncak,448.0,3.0,15.0,Kredi Kartı,5.0,2.0,Teslim Edildi,1142.4
+ORD100913,2025-02-28,19.0,Kadın,Samsun,Ev & Yaşam,1453.0,1.0,5.0,Kredi Kartı,6.0,5.0,Teslim Edildi,1380.35
+ORD100048,18/11/2025,42.0,Erkek,Antalya,Giyim,1643.0,2.0,0.0,Kapıda Ödeme,2.0,4.0,Teslim Edildi,3286.0
+ORD100927,2025-11-30,37.0,Erkek,,kitap,53.0,1.0,5.0,Havale/EFT,2.0,4.0,Teslim Edildi,50.35
+ORD101473,23/12/2025,41.0,Erkek,İzmir,Oyuncak,378.0,2.0,5.0,Dijital Cüzdan,6.0,3.0,Teslim Edildi,718.2
+ORD101084,2025-01-06,31.0,Erkek,Samsun,Elektronik,11526.0,1.0,10.0,Kredi Kartı,3.0,4.0,Teslim Edildi,10373.4
+ORD100153,2025-12-14,34.0,,,Elektronik,3212.0,,10.0,KREDİ KARTI,6.0,4.0,Teslim Edildi,2890.8
+ORD100237,2025-02-05,24.0,Erkek,Adana,Giyim,1231.0,1.0,0.0,Dijital Cüzdan,6.0,,İptal,1231.0
+ORD100054,30/10/2025,18.0,Kadın,Konya,Giyim,1683.0,1.0,,,,4.0,Teslim Edildi,1683.0
+ORD100394,10.06.2025,30.0,Erkek,İstanbul,Giyim,"676,00",2.0,10.0,Kapıda Ödeme,2.0,3.0,Teslim Edildi,1216.8
+ORD100123,2025-08-21,26.0,Kadın,ankara,Elektronik,4948.0,2.0,20.0,Kapıda Ödeme,5.0,4.0,Teslim Edildi,7916.8
+ORD100355,2025-04-01,48.0,Kadın,Izmir,Oyuncak,"408,00",1.0,15.0,Kredi Kartı,7.0,4.0,Teslim Edildi,346.8
+ORD100431,06.06.2025,39.0,Erkek,Adana,Kitap,147.0,99.0,5.0,Havale/EFT,4.0,,İptal,139.65
+ORD100134,2025-09-22,40.0,Kadın,Bursa,Oyuncak,675 TL,1.0,0.0,Kredi Kartı,4.0,4.0,Teslim Edildi,675.0
+ORD100473,10.01.2025,42.0,Kadın,İstanbul,Giyim,995.0,1.0,15.0,Kredi Kartı,1.0,,Kargoda,845.75
+ORD100268,2025-05-25,,Kadın,İstanbul,Elektronik,12964.0,2.0,10.0,Kredi Kartı,3.0,4.0,Teslim Edildi,23335.2
+ORD100385,2025-06-08,26.0,Erkek,Samsun,Giyim,1285.0,1.0,0.0,Kredi Kartı,4.0,4.0,Teslim Edildi,1285.0
+ORD100097,2025-10-20,30.0,Erkek,İstanbul,Elektronik,6075.0,2.0,10.0,Havale/EFT,4.0,4.0,Teslim Edildi,10935.0
+ORD100220,2025-09-25,33.0,Erkek,Ankara,Elektronik,5952.0,5.0,0.0,Kapıda Ödeme,2.0,2.0,Teslim Edildi,29760.0
+ORD100041,28/07/2025,54.0,Erkek,Gaziantep,Giyim,698 TL,1.0,10.0,Kredi Kartı,,5.0,Teslim Edildi ,628.2
+ORD100219,2025-10-10,48.0,Erkek,Ankara,Kozmetik,501.0,1.0,0.0,Dijital Cüzdan,1.0,4.0,Teslim Edildi,501.0
+ORD100547,2025-02-27,41.0,Erkek,İstanbul,Ev & Yaşam,1140.0,4.0,5.0,Havale/EFT,2.0,1.0,Teslim Edildi,4332.0
+ORD101388,19.07.2025,26.0,Kadın,Trabzon,Elektronik,6849.0,1.0,20.0,Kredi Kartı,7.0,,Kargoda,5479.2
+ORD100619,15.12.2025,52.0,Kadın,İstanbul,Giyim,1209.0,1.0,10.0,Kredi Kartı,,,İade,1088.1
+ORD100955,2025-02-24,34.0,Kadın,Kayseri,Ev & Yaşam,1314.0,1.0,10.0,Havale/EFT,2.0,3.0,Teslim Edildi,1182.6
+ORD101094,06.05.2025,27.0,Kadın,Bursa,Giyim,951.0,1.0,0.0,Dijital Cüzdan,3.0,,İade,951.0
+ORD100638,2025-05-08,27.0,Kadın,Adana,Spor,2082.0,1.0,15.0,Kredi Kartı,6.0,5.0,Teslim Edildi,1769.7
+ORD100012,2025-10-27,30.0,Erkek,antalya,Kitap,126 TL,1.0,15.0,Kredi Kartı,3.0,4.0,Teslim Edildi,107.1
+ORD100501,20.12.2025,40.0,Erkek,Kayseri,ev & yaşam,"714,00",3.0,10.0,Kapıda Ödeme,1.0,2.0,Teslim Edildi,1927.8
+ORD100603,2025-02-25,40.0,,Konya,oyuncak,913.0,2.0,20.0,Kredi Kartı,5.0,5.0,Teslim Edildi,1460.8
+ORD100640,03/06/2025,24.0,Kadın,Konya,Kozmetik,373.0,1.0,25.0,Kredi Kartı,,4.0,Teslim Edildi,279.75
+ORD100993,19/01/2025,46.0,Kadın,İstanbul,Oyuncak,835.0,1.0,15.0,Dijital Cüzdan,8.0,5.0,Teslim Edildi,709.75
+ORD100621,2025-09-23,45.0,Erkek,İzmir,Elektronik,11248.0,1.0,20.0,Kredi Kartı,2.0,4.0,Teslim Edildi,8998.4
+ORD101090,2025-08-11,25.0,Kadın,İstanbul,Spor,515 TL,2.0,10.0,Kapıda Ödeme,,5.0,Teslim Edildi,927.0
+ORD100882,2025-06-26,18.0,Erkek,Eskişehir,Elektronik,"4157,00",1.0,10.0,Kredi Kartı,1.0,5.0,Teslim Edildi,3741.3
+ORD101078,14.03.2025,46.0,Erkek,Antalya,Elektronik,7523.0,1.0,10.0,Havale/EFT,5.0,2.0,Teslim Edildi,6770.7
+ORD100970,11/05/2025,54.0,Kadın,İstanbul,Ev & Yaşam,1338.0,1.0,20.0,Kredi Kartı,3.0,4.0,Teslim Edildi,1070.4
+ORD101363,2025-08-17,34.0,,İstanbu,Elektronik,5514.0,3.0,10.0,Kapıda Ödeme,3.0,3.0,Teslim Edildi,14887.8
+ORD100693,2025-10-02,34.0,Erkek,Ankara,Elektronik,6632.0,3.0,0.0,KREDİ KARTI,3.0,,Kargoda,19896.0
+ORD100999,2025-02-14,31.0,Erkek,Ankra,Ev & Yaşam,1898.0,1.0,15.0,Kredi Kartı,3.0,3.0,Teslim Edildi,1613.3
+ORD100650,2025-12-02,39.0,Kadın,Ankara,Kitap,106.0,1.0,10.0,Kredi Kartı,3.0,1.0,Teslim Edildi ,95.4
+ORD101367,2025-05-24,33.0,Kadın,İstanbul,Ev & Yaşam,1178.0,1.0,0.0,Kapıda Ödeme,7.0,3.0,Teslim Edildi,1178.0
+ORD100885,2025-05-07,36.0,Kadın,Ankara,Spor,3315.0,2.0,0.0,Kapıda Ödeme,1.0,5.0,Teslim Edildi,6630.0
+ORD101396,12.08.2025,46.0,Kadın,İzmir,Oyuncak,180.0,1.0,10.0,Kredi Kartı,4.0,5.0,Teslim Edildi,162.0
+ORD101480,2025-01-21,52.0,Kadın,Ankara,Kitap,70.0,3.0,20.0,Havale/EFT,4.0,4.0,Teslim Edildi,168.0
+ORD100739,2025-12-18,21.0,Kadın,Ankara,Ev & Yaşam,2161 TL,1.0,20.0,Kredi Kartı,5.0,4.0,Teslim Edildi,1728.8
+ORD100224,26.10.2025,,Kadın,Ankara,Ev&Yaşam,1313.0,1.0,0.0,Kredi Kartı,3.0,2.0,Teslim Edildi,1313.0
+ORD100336,2025-11-04,34.0,Erkek,İstanbul,Elektronik,"3947,00",1.0,15.0,Kredi Kartı,9.0,4.0,Teslim Edildi,3354.95
+ORD100232,2025-12-08,53.0,Erkek,Samsun,Spor,1595.0,2.0,0.0,Dijital Cüzdan,3.0,4.0,Teslim Edildi,3190.0
+ORD101360,2025-05-29,39.0,Erkek,Antalya,Giyim,1402.0,3.0,0.0,Havale/EFT,5.0,4.0,Teslim Edildi,4206.0
+ORD101407,07/08/2025,43.0,Erkek,İstanbul,Elektronik,1898.0,1.0,,Dijital Cüzdan,3.0,4.0,Teslim Edildi,1803.1
+ORD100728,2025-04-25,31.0,Kadın,İzmir,Elektronik,8212.0,1.0,0.0,,2.0,3.0,Teslim Edildi,8212.0
+ORD100468,2025-01-25,28.0,Erkek,İstanbul,Ev & Yaşam,2522.0,1.0,0.0,Kredi Kartı,3.0,3.0,Teslim Edildi,2522.0
+ORD101336,2025-11-22,18.0,Erkek,İstanbul,Kitap,98.0,1.0,25.0,Kredi Kartı,3.0,3.0,Teslim Edildi,73.5
+ORD100671,2025-12-22,52.0,Kadın,Bursa,Giyim,678.0,1.0,20.0,Kapıda Ödeme,4.0,,Kargoda,
+ORD100205,2025-06-12,37.0,Erkek,İstanbul,Oyuncak,718.0,2.0,5.0,Dijital Cüzdan,2.0,4.0,Teslim Edildi ,1364.2
+ORD100003,2025-03-22,48.0,Kadın,Antalya,Ev & Yaşam,533.0,1.0,0.0,Kredi Kartı,4.0,,İade,533.0
+ORD101411,23.01.2025,39.0,Erkek,,Elektronik,"4608,00",1.0,,Havale,6.0,,İptal,4147.2
+ORD100825,2025-10-05,33.0,Erkek,İstanbul,Oyuncak,660.0,1.0,10.0,Kredi Kartı,4.0,4.0,Teslim Edildi,594.0
+ORD100746,2025-06-03,35.0,Kadın,Ankara,Giyim,682 TL,1.0,5.0,Kapıda Ödeme,3.0,3.0,Teslim Edildi,647.9
+ORD101488,2025-01-25,44.0,Kadın,Trabzon,Elektronik,10209.0,3.0,10.0,Kredi Kartı,3.0,2.0,Teslim Edildi,27564.3
+ORD100868,2025-01-23,44.0,Kadın,İstanbul,giyim,415.0,2.0,20.0,Kredi Kartı,4.0,,İade,664.0
+ORD100943,2025-08-03,26.0,Erkek,Ankara,Ev & Yaşam,784.0,1.0,10.0,Kredi Kartı,6.0,,Kargoda,705.6
+ORD101272,2025-06-25,29.0,Erkek,Ankara,Kozmetik,334.0,2.0,10.0,Kredi Kartı,2.0,5.0,Teslim Edildi,601.2
+ORD100808,2025-09-13,-5.0,Kadın,İzmir,Kitap,70.0,1.0,10.0,Havale/EFT,2.0,5.0,Teslim Edildi,63.0
+ORD100231,2025-05-11,46.0,Erkek,Ankara,Elektronik,4381.0,1.0,0.0,Havale/EFT,8.0,,Kargoda,4381.0
+ORD101039,2025-11-08,34.0,Kadın,istanbul,Ev & Yaşam,1770.0,5.0,5.0,Kredi Kartı,,5.0,Teslim Edildi,8407.5
+ORD100653,2025-02-17,19.0,Kadın,İstanbul,Spor,703.0,2.0,10.0,kredi kartı,3.0,4.0,Teslim Edildi,1265.4
+ORD101385,2025-07-30,36.0,Erkek,İstanbul,Giyim,368.0,2.0,0.0,Kredi Kartı,4.0,4.0,Teslim Edildi,736.0
+ORD100893,2025-09-26,37.0,Kadın,İstanbul,Elektronik,10768.0,1.0,20.0,Kapıda Ödeme,4.0,,İptal,8614.4
+ORD100157,2025-10-06,26.0,Erkek,Antalya,Kozmetik,999999,1.0,5.0,Kapıda Ödeme,8.0,5.0,Teslim Edildi,779.0
+ORD101435,2025-06-09,31.0,Erkek,Samsun,Ev & Yaşam,1416.0,1.0,0.0,Dijital Cüzdan,2.0,,İptal,1416.0
+ORD100462,2025-06-21,44.0,Kadın,Eskişehir,ev & yaşam,2205.0,2.0,0.0,Kredi Kartı,1.0,4.0,Teslim Edildi,4410.0
+ORD100160,2025-09-01,50.0,Erkek,İstanbul,Elektronik,4029.0,1.0,-10.0,Havale/EFT,4.0,4.0,Teslim Edildi,3626.1
+ORD100305,2025-08-11,34.0,,İzmir,Kitap,190.0,1.0,10.0,Dijital Cüzdan,1.0,,Kargoda,171.0
+ORD100395,2025-05-09,36.0,Erkek,İzmir,Elektronik,4305 TL,2.0,10.0,Havale/EFT,4.0,5.0,Teslim Edildi,7749.0
+ORD100399,2025-06-03,26.0,Erkek,İzmir,Elektronik,2081.0,1.0,0.0,,2.0,4.0,Teslim Edildi ,2081.0
+ORD101182,2025-05-16,,Erkek,İstanbul,Elektronik,4476 TL,1.0,5.0,Dijital Cüzdan,3.0,5.0,Teslim Edildi,4252.2
+ORD100717,2025-10-05,51.0,Erkek,İstanbul,Oyuncak,1226.0,2.0,0.0,Kredi Kartı,3.0,3.0,Teslim Edildi,2452.0
+ORD101490,2025-07-31,26.0,Kadın,İstanbul,Spor,856.0,1.0,15.0,Havale/EFT,1.0,5.0,Teslim Edildi,727.6
+ORD101351,2025-04-24,35.0,Kadın,Gaziantep,Ev & Yaşam,1202.0,3.0,20.0,Dijital Cüzdan,3.0,3.0,Teslim Edildi,2884.8
+ORD101178,28.12.2025,25.0,Erkek,İstanbul,Spor,1818.0,1.0,0.0,Kapıda Ödeme,3.0,,Kargoda,1818.0
+ORD100797,2025-05-22,32.0,Kadın,İstanbul,Elektronik,4148.0,1.0,0.0,Havale/EFT,4.0,1.0,Teslim Edildi,4148.0
+ORD100062,09.01.2025,19.0,Erkek,BURSA,Kozmetik,246.0,1.0,0.0,Kapıda Ödeme,2.0,5.0,Teslim Edildi,246.0
+ORD101288,2025-02-21,20.0,Kadın,İzmir,Oyuncak,720.0,1.0,15.0,Kapıda Ödeme,3.0,,İptal,612.0
+ORD100457,2025-11-03,40.0,Erkek,İzmir,Elektronik,3387.0,1.0,5.0,Havale/EFT,2.0,4.0,Teslim Edildi,3217.65
+ORD101348,14/08/2025,40.0,Erkek, Ankara,Spor,283.0,1.0,10.0,Kapıda Ödeme,4.0,2.0,Teslim Edildi,
+ORD100478,30/08/2025,34.0,Kadın,Antalya,Spor,386.0,1.0,5.0,Kredi Kartı,7.0,5.0,Teslim Edildi,366.7
+ORD100946,2025-10-05,19.0,Kadın,,Elektronik,7705.0,1.0,0.0,Kredi Kartı,2.0,2.0,Teslim Edildi,7705.0
+ORD101140,2025-02-10,18.0,Erkek,Ankara,Spor,3040.0,1.0,0.0,Havale/EFT,1.0,4.0,Teslim Edildi,3040.0
+ORD101424,2025-02-11,18.0,Erkek,,Elektronik,5189.0,1.0,15.0,Havale/EFT,3.0,4.0,Teslim Edildi,4410.65
+ORD100649,2025-08-22,53.0,Kadın,İstanbul,Elektronik,6761.0,1.0,10.0,Kredi Kartı,2.0,,İade,6084.9
+ORD101093,2025-03-06,49.0,Kadın,ISTANBUL,elektronik,4383.0,1.0,5.0,Dijital Cüzdan,5.0,4.0,Teslim Edildi,4163.85
+ORD101251,2025-02-19,45.0,Erkek,İstanbu,Spor,1278 TL,3.0,15.0,Kredi Kartı,4.0,5.0,Teslim Edildi,3258.9
+ORD100347,2025-01-12,48.0,Kadın,İstanbul,Kitap,313.0,3.0,10.0,Kredi Kartı,6.0,,Kargoda,845.1
+ORD100446,04/02/2025,38.0,Kadın,Samsun,Giyim,"550,00",1.0,10.0,Kredi Kartı,2.0,5.0,Teslim Edildi,495.0
+ORD101377,2025-05-23,54.0,Erkek,Kayseri,Giyim,791.0,1.0,0.0,Kredi Kartı,8.0,5.0,Teslim Edildi,791.0
+ORD100379,2025-06-27,35.0,Erkek,Konya,Ev ve Yaşam,1385.0,2.0,15.0,Dijital Cüzdan,1.0,,İade,2354.5
+ORD101333,2025-02-14,,Erkek,Samsun,Kozmetik,241.0,2.0,15.0,Havale/EFT,4.0,,İptal,409.7
+ORD100651,2025-07-09,40.0,Kadın,Trabzon,Elektronik,7764.0,3.0,5.0,Kredi Kartı,4.0,,İptal,22127.4
+ORD100779,2025-02-11,26.0,Kadın,Kayseri,Kitap,101.0,1.0,0.0,Kapida Odeme,5.0,4.0,Teslim Edildi,101.0
+ORD100231,2025-05-11,46.0,Erkek,Ankara,Elektronik,4381.0,1.0,0.0,Havale/EFT,8.0,,Kargoda,4381.0
+ORD100382,25.03.2025,25.0,Kadın,Adana,Giyim,1091.0,1.0,5.0,Kredi Kartı,2.0,3.0,Teslim Edildi,1036.45
+ORD100712,2025-03-14,59.0,Kadın,Gaziantep,Kozmetik,161.0,3.0,0.0,Kredi Kartı,5.0,4.0,Teslim Edildi,483.0
+ORD100072,2025-01-11,38.0,,,Ev & Yaşam,1165.0,5.0,15.0,Havale/EFT,4.0,5.0,Teslim Edildi,4951.25
+ORD100070,2025-06-04,52.0,Erkek,,Giyim,257.0,1.0,5.0,Kapıda Ödeme,4.0,3.0,Teslim Edildi,244.15
+ORD101487,2025-05-19,41.0,Kadın,İzmir,Ev & Yaşam,3077.0,3.0,0.0,Havale/EFT,,4.0,Teslim Edildi,9231.0
+ORD101146,2025-07-02,34.0,Erkek,Konya,Spor,"957,00",1.0,0.0,Kredi Kartı,4.0,4.0,Teslim Edildi,957.0
+ORD100171,2025-09-08,41.0,Erkek,Izmir,Kitap,105.0,1.0,10.0,Kredi Kartı,3.0,3.0,Teslim Edildi,94.5
+ORD100168,2025-07-02,28.0,,Ankara,Elektronik,4715 TL,1.0,15.0,Kredi Kartı,4.0,5.0,Teslim Edildi,4007.75
+ORD100493,01.02.2025,46.0,Kadın,Ankra,Elektronik,8106.0,1.0,0.0,Kredi Kartı,4.0,2.0,Teslim Edildi,8106.0
+ORD100630,2025-02-07,29.0,Kadın,Eskişehir,Giyim,587.0,2.0,0.0,Havale/EFT,4.0,3.0,Teslim Edildi,1174.0
+ORD100595,2025-09-30,24.0,Erkek,İstanbul,giyim,258.0,1.0,15.0,Dijital Cüzdan,8.0,,İptal,219.3
+ORD100272,2025-10-14,30.0,Erkek,İstanbul,Kitap,90 TL,1.0,20.0,Dijital Cüzdan,1.0,1.0,Teslim Edildi,72.0
+ORD100976,22/02/2025,21.0,Kadın,İzmir,Elektronik,2628.0,1.0,25.0,Kapida Odeme,7.0,4.0,Teslim Edildi,1971.0
+ORD100420,2025-08-19,21.0,Erkek,Antalya,Ev & Yaşam,948.0,1.0,15.0,Havale/EFT,,5.0,Teslim Edildi,805.8
+ORD100094,2025-12-10,26.0,Erkek,Ankara,Kozmetik,173.0,1.0,10.0,Kapıda Ödeme,4.0,4.0,Teslim Edildi,155.7
+ORD101120,2025-11-24,40.0,Kadın,Antalya,Kozmetik,282.0,2.0,,Kredi Kartı,6.0,3.0,Teslim Edildi,451.2
+ORD101226,28/09/2025,44.0,Kadın,İzmir,Spor,1709.0,4.0,5.0,Dijital Cüzdan,2.0,5.0,Teslim Edildi,6494.2
+ORD100042,2025-03-28,58.0,Kadın,Konya,Giyim,787.0,1.0,25.0,Dijital Cüzdan,3.0,,İptal,590.25
+ORD100056,2025-12-15,28.0,Erkek,İzmir,Oyuncak,1193.0,1.0,0.0,Kredi Kartı,2.0,5.0,Teslim Edildi,1193.0
+ORD101261,24/06/2025,,Kadın,Ankara,Kozmetik,839.0,2.0,5.0,,2.0,4.0,Teslim Edildi,1594.1
+ORD100720,2025-06-19,24.0,Erkek,İzmir,Giyim,1001.0,1.0,,Kredi Kartı,1.0,5.0,Teslim Edildi,1001.0
+ORD100666,2025-06-17,,Erkek,Gaziantep,Kozmetik,901 TL,1.0,10.0,Dijital Cüzdan,,4.0,Teslim Edildi,810.9
+ORD100038,2025-12-08,32.0,Kadın,İstanbul,Kozmetik,378.0,1.0,20.0,Havale/EFT,5.0,,İptal,302.4
+ORD100306,2025-01-18,24.0,Erkek,Ankara,Elektronik,3232.0,1.0,20.0,Havale/EFT,2.0,3.0,Teslim Edildi,2585.6
+ORD100699,2025-04-11,25.0,Erkek,Ankra,Kitap,74.0,1.0,200.0,Dijital Cüzdan,1.0,5.0,Teslim Edildi,74.0
+ORD100876,2025-01-03,49.0,,,Kozmetik,497.0,1.0,20.0,Kapıda Ödeme,,1.0,Teslim Edildi,397.6
+ORD100408,2025-01-09,36.0,Kadın,İstanbu,Kozmetik,617.0,3.0,15.0,Havale/EFT,3.0,5.0,Teslim Edildi,1573.35
+ORD100166,2025-03-25,23.0,Erkek,Gaziantep,Kozmetik,556.0,1.0,10.0,Dijital Cüzdan,7.0,4.0,Teslim Edildi,500.4
+ORD100534,2025-05-04,35.0,Kadın,İstanbul,Elektronik,2068.0,1.0,15.0,Dijital Cüzdan,2.0,4.0,Teslim Edildi,1757.8
+ORD101281,2025-11-22,29.0,Erkek,Ankara,Elektronik,6002.0,1.0,0.0,Havale/EFT,2.0,3.0,Teslim Edildi,6002.0
+ORD101123,2025-02-04,18.0,Erkek,istanbul,Oyuncak,874.0,1.0,0.0,Havale/EFT,5.0,4.0,Teslim Edildi,874.0
+ORD101463,27.10.2025,46.0,Kadın,Ankara,Kitap,114.0,1.0,10.0,Kredi Kartı,7.0,4.0,Teslim Edildi,102.6
+ORD101097,2025-04-04,47.0,Kadın,,Giyim,312.0,1.0,10.0,Kredi Kartı,8.0,5.0,Teslim Edildi,280.8
+ORD101453,2025-09-05,20.0,Kadın,Eskişehir,Kozmetik,329.0,1.0,0.0,Kapıda Ödeme,6.0,1.0,Teslim Edildi,329.0
+ORD100734,2025-02-25,35.0,Kadın,İstanbul,Spor,672.0,3.0,20.0,Kredi Kartı,4.0,5.0,Teslim Edildi,1612.8
+ORD101232,2025-07-03,46.0,Kadın,İstanbul,Ev & Yaşam,1845.0,2.0,0.0,Kredi Kartı,5.0,4.0,Teslim Edildi,3690.0
+ORD100316,2025-02-08,30.0,Kadın,Ankara,Spor,1453.0,1.0,5.0,Kredi Kartı,3.0,4.0,Teslim Edildi,1380.35
+ORD101285,16/06/2025,27.0,Kadın,Eskişehir,Kitap,309.0,2.0,15.0,Kredi Kartı,4.0,4.0,Teslim Edildi,525.3
+ORD101324,2025-07-28,36.0,Erkek,Ankara,Oyuncak,1017.0,1.0,0.0,Dijital Cüzdan,4.0,,İptal,1017.0
+ORD100516,2025-02-11,59.0,Erkek,Ankara,Giyim,635.0,1.0,15.0,Kredi Kartı,9.0,5.0,Teslim Edildi,539.75
+ORD101158,20/04/2025,23.0,Erkek,Ankara,Elektronik,6693.0,1.0,15.0,Kredi Kartı,2.0,2.0,Teslim Edildi,5689.05
+ORD100533,2025-03-01,46.0,Kadın,Antalya,Ev & Yaşam,3482.0,1.0,10.0,Havale/EFT,2.0,5.0,Teslim Edildi,3133.8
+ORD100691,2025-08-29,,Kadın,Trabzon,Ev & Yaşam,1480.0,1.0,5.0,Kredi Kartı,2.0,5.0,Teslim Edildi,1406.0
+ORD100637,2025-07-02,51.0,Kadın,Konya,Spor,2009.0,1.0,20.0,Dijital Cüzdan,15.0,5.0,Teslim Edildi,1607.2
+ORD100840,2025-02-06,33.0,,İstanbul,Elektronik,8951 TL,2.0,0.0,Kredi Kartı,3.0,5.0,Teslim Edildi,17902.0
+ORD100548,2025-04-29,36.0,Kadın,Adana,Elektronik,10998.0,-1.0,15.0,Kredi Kartı,1.0,2.0,Teslim Edildi,9348.3
+ORD100453,2025-09-15,30.0,Erkek,İstanbul,Oyuncak,513.0,1.0,0.0,Kredi Kartı,4.0,1.0,Teslim Edildi,513.0
+ORD100606,2025-07-12,35.0,Kadın,,Spor,798.0,4.0,0.0,Kredi Kartı,2.0,2.0,Teslim Edildi,3192.0
+ORD101306,2025-08-03,18.0,Erkek,Bursa,Giyim,955.0,1.0,0.0,Kredi Kartı,1.0,5.0,Teslim Edildi,955.0
+ORD101257,19.09.2025,30.0,Erkek,Gaziantep,Kitap,201.0,2.0,25.0,Kapıda Ödeme,8.0,3.0,Teslim Edildi,301.5
+ORD100598,07.04.2025,30.0,Erkek,Samsun,Elektronik,"5766,00",1.0,0.0,Havale/EFT,2.0,,İptal,5766.0
+ORD100829,14.04.2025,45.0,Kadın,İstanbul,Ev & Yaşam,1844.0,1.0,10.0,Havale/EFT,1.0,,İade,1659.6
+ORD100570,2025-09-26,28.0,Kadın,Ankara,Kozmetik,191.0,1.0,10.0,Kapıda Ödeme,4.0,3.0,Teslim Edildi,171.9
+ORD100681,2025-11-16,36.0,Kadın,İstanbul,Oyuncak,171.0,1.0,25.0,Kredi Kartı,3.0,5.0,Teslim Edildi,128.25
+ORD100061,24/03/2025,,Kadın,izmir,Kitap,82.0,1.0,,Havale/EFT,5.0,,Kargoda,82.0
+ORD101063,2025-08-14,33.0,Kadın,Bursa,Ev & Yaşam,2821.0,1.0,0.0,Havale/EFT,5.0,4.0,Teslim Edildi,2821.0
+ORD100536,2025-11-04,43.0,Kadın,İzmir,Oyuncak,912.0,1.0,15.0,Kredi Kartı,1.0,5.0,Teslim Edildi,775.2
+ORD101243,2025-10-15,24.0,Kadın,İstanbul,Spor,1663 TL,5.0,20.0,Kredi Kartı,7.0,4.0,Teslim Edildi,6652.0
+ORD101051,2025-02-13,36.0,Erkek,,Ev ve Yaşam,948.0,1.0,0.0,Kredi Kartı,4.0,2.0,Teslim Edildi,948.0
+ORD100244,2025-04-21,35.0,Erkek,Bursa,Spor,1446.0,5.0,0.0,Kredi Kartı,10.0,4.0,Teslim Edildi,7230.0
+ORD100025,2025-07-03,28.0,Erkek,İstanbul,Elektronik,7204.0,1.0,10.0,Havale/EFT,2.0,3.0,Teslim Edildi,6483.6
+ORD100222,2025-09-25,26.0,Kadın,Antalya,Spor,816.0,4.0,10.0,Kredi Kartı,4.0,5.0,Teslim Edildi,2937.6
+ORD100971,2025-01-17,24.0,Erkek,İstanbul,Kozmetik,148.0,2.0,20.0,Havale/EFT,3.0,1.0,Teslim Edildi,236.8
+ORD100105,2025-09-24,39.0,Erkek,Konya,Giyim,394.0,1.0,20.0,Kapıda Ödeme,1.0,,Kargoda,315.2
+ORD101115,2025-12-31,49.0,Erkek,İstanbul,Ev & Yaşam,1383.0,1.0,25.0,Kredi Kartı,3.0,1.0,Teslim Edildi,1037.25
+ORD100509,2025-12-05,150.0,Kadın,İstanbul,Kitap,114.0,1.0,10.0,Kredi Kartı,6.0,2.0,Teslim Edildi,102.6
+ORD100131,2025-11-05,41.0,Kadın,Eskişehir,Kozmetik,328.0,3.0,10.0,Kredi Kartı,5.0,,İptal,885.6
+ORD101477,2025-05-21,32.0,Erkek,Samsun,Spor,3063.0,1.0,0.0,Kredi Kartı,1.0,4.0,Teslim Edildi,3063.0
+ORD100444,18.09.2025,31.0,Erkek,İstanbul,Kozmetik,330.0,1.0,0.0,Kredi Kartı,4.0,5.0,Teslim Edildi,330.0
+ORD100684,2025-10-27,33.0,Kadın,Antalya,Ev & Yaşam,1009.0,1.0,10.0,Kredi Kartı,3.0,1.0,Teslim Edildi,908.1
+ORD100508,2025-11-25,26.0,Erkek,İzmir,elektronik,6633.0,5.0,0.0,Kredi Kartı,1.0,5.0,Teslim Edildi,33165.0
+ORD100925,2025-08-03,20.0,Kadın,İstanbul,Spor,1018.0,1.0,0.0,Kapıda Ödeme,3.0,4.0,Teslim Edildi,1018.0
+ORD100075,2025-10-23,,Erkek,Ankara,Giyim,553.0,2.0,20.0,Kredi Kartı,4.0,1.0,Teslim Edildi,884.8
+ORD100036,2025-05-14,48.0,Kadın,İstanbul,Spor,1275.0,1.0,10.0,Havale/EFT,,5.0,Teslim Edildi,1147.5
+ORD101359,28/09/2025,42.0,,İstanbul,Ev & Yaşam,"915,00",1.0,0.0,Havale/EFT,5.0,4.0,Teslim Edildi,915.0
+ORD100057,14/11/2025,33.0,Kadın,bursa,Ev & Yaşam,2258.0,1.0,0.0,Kredi Kartı,2.0,3.0,Teslim Edildi,2258.0
+ORD100196,02/11/2025,34.0,Erkek,Bursa,Elektronik,8052.0,1.0,0.0,Kredi Kartı,4.0,5.0,Teslim Edildi,8052.0
+ORD101276,2025-01-16,27.0,Erkek,İstanbul,Kitap,90.0,2.0,10.0,,9.0,,İptal ,162.0
+ORD100751,2025-06-08,41.0,Erkek,Ankara,Spor,692.0,1.0,0.0,Havale/EFT,4.0,5.0,Teslim Edildi,692.0
+ORD101164,2025-01-07,32.0,Kadın,İstanbul,Ev & Yaşam,2511.0,1.0,,Dijital Cüzdan,2.0,3.0,Teslim Edildi,2511.0
+ORD100704,2025-05-24,,Kadın,Ankra,Giyim,1449.0,1.0,15.0,KREDİ KARTI,2.0,4.0,Teslim Edildi,1231.65
+ORD100477,2025-09-23,21.0,Erkek,BURSA,Oyuncak,"139,00",1.0,25.0,Kredi Kartı,2.0,5.0,Teslim Edildi,104.25
+ORD100086,2025-01-25,34.0,Kadın,Konya,Giyim,191.0,3.0,0.0,Havale/EFT,2.0,5.0,Teslim Edildi,573.0
+ORD101420,2025-02-01,50.0,Erkek,Konya,Oyuncak,216.0,1.0,10.0,Kapida Odeme,3.0,4.0,Teslim Edildi,194.4
+ORD100561,2025-09-15,32.0,Kadın,İstanbul,Giyim,1543.0,3.0,20.0,Dijital Cüzdan,4.0,5.0,Teslim Edildi,3703.2
+ORD100334,2025-04-16,41.0,Erkek,İstanbul,Giyim,635.0,1.0,10.0,Kredi Kartı,4.0,4.0,Teslim Edildi,571.5
+ORD101062,2025-08-16,39.0,Kadın,İstanbul,Spor,865.0,1.0,10.0,Havale/EFT,4.0,,İptal,778.5
+ORD101130,2025-12-31,22.0,Kadın,Samsun,Elektronik,4424.0,3.0,,Kredi Kartı,4.0,5.0,Teslim Edildi,13272.0
+ORD100957,2025-06-21,33.0,Erkek,İzmir,Elektronik,3110.0,3.0,20.0,Kredi Kartı,2.0,5.0,Teslim Edildi ,7464.0
+ORD101194,2025-03-23,41.0,Erkek,Kayseri,Kozmetik,325.0,3.0,0.0,KREDİ KARTI,1.0,3.0,Teslim Edildi,975.0
+ORD101199,2025-02-14,39.0,,Konya,Kozmetik,481 TL,2.0,20.0,,11.0,5.0,Teslim Edildi,
+ORD100538,2025-01-29,,Erkek,İstanbul,Kitap,92.0,1.0,0.0,Kredi Kartı,3.0,4.0,Teslim Edildi,92.0
+ORD101327,2025-03-27,40.0,Erkek,Bursa,Giyim,774 TL,,0.0,Kredi Kartı,4.0,2.0,Teslim Edildi,1548.0
+ORD100672,28.04.2025,25.0,Kadın,Samsun,Ev & Yaşam,2494 TL,1.0,5.0,Kapıda Ödeme,3.0,,İptal,2369.3
+ORD100418,2025-04-04,26.0,Erkek,İstanbul,Kitap,142.0,,15.0,Kredi Kartı,3.0,4.0,Teslim Edildi,120.7
+ORD101338,2025-06-09,37.0,Kadın,Kayseri,Giyim,339.0,1.0,10.0,Kapıda Ödeme,4.0,5.0,Teslim Edildi,305.1
+ORD101440,2025-04-17,48.0,Kadın,İstanbul,Oyuncak,1505.0,1.0,,Kredi Kartı,1.0,5.0,Teslim Edildi,1354.5
+ORD101417,05/02/2025,33.0,Erkek,İzmir,Kozmetik,346.0,1.0,15.0,Kredi Kartı,2.0,,İptal,294.1
+ORD100573,2025-02-10,44.0,Kadın,Adana,Kozmetik,350 TL,1.0,15.0,Havale/EFT,1.0,,İptal,297.5
+ORD101192,2025-08-25,25.0,Erkek,Kayseri,Kozmetik,370.0,1.0,15.0,Kredi Kartı,2.0,,İptal,314.5
+ORD101307,2025-06-14,34.0,Erkek,Antalya,Spor,1325.0,1.0,10.0,Kredi Kartı,6.0,4.0,Teslim Edildi,1192.5
+ORD100332,2025-06-29,,Erkek,antalya,Ev & Yaşam,1949.0,2.0,25.0,Kredi Kartı,2.0,5.0,Teslim Edildi,2923.5
+ORD100874,2025-07-30,18.0,Kadın,Konya,Giyim,715.0,2.0,0.0,Kredi Kartı,6.0,4.0,Teslim Edildi,1430.0
+ORD100574,2025-08-11,,Erkek,Kayseri,Giyim,850.0,2.0,25.0,Dijital Cüzdan,4.0,2.0,Teslim Edildi,1275.0
+ORD101344,06.06.2025,,Erkek,Samsun,Giyim,563.0,1.0,10.0,Kredi Kartı,5.0,,İade,506.7
+ORD101127,2025-01-07,43.0,Erkek,Antalya,Giyim,753.0,1.0,0.0,Kredi Kartı,3.0,2.0,Teslim Edildi,753.0
+ORD101122,2025-05-28,40.0,Kadın,Gaziantep,Giyim,814.0,2.0,,Kredi Kartı,2.0,2.0,Teslim Edildi,1383.8
+ORD101404,2025-05-24,29.0,Kadın,İstanbul,Giyim,490.0,1.0,0.0,Dijital Cüzdan,2.0,5.0,Teslim Edildi,490.0
+ORD101245,04/06/2025,22.0,Kadın,İstanbul,Spor,369.0,1.0,0.0,Kredi Kartı,2.0,5.0,Teslim Edildi ,369.0
+ORD101447,2025-01-17,38.0,Kadın,İzmir,Spor,4175.0,2.0,0.0,havale/eft,3.0,,İptal,8350.0
+ORD101392,2025-03-18,18.0,Kadın,İstanbul,Kitap,84 TL,1.0,10.0,Havale/EFT,6.0,,İptal,75.6
+ORD100008,2025-10-19,,Erkek,İstanbul,Giyim,1389.0,1.0,10.0,Dijital Cüzdan,,5.0,Teslim Edildi,1250.1
+ORD101355,2025-08-17,50.0,Erkek,İstanbul,Oyuncak,481.0,1.0,5.0,Havale/EFT,3.0,4.0,Teslim Edildi,456.95
+ORD101325,23.07.2025,33.0,Erkek,Kayseri,Spor,3219.0,2.0,20.0,Dijital Cüzdan,4.0,4.0,Teslim Edildi,5150.4
+ORD100330,2025-04-24,42.0,Kadın,Konya,Ev & Yaşam,"4044,00",1.0,5.0,Kredi Kartı,8.0,,İptal,3841.8
+ORD100304,2025-10-13,44.0,erkek,Kayseri,Kitap,172.0,1.0,0.0,Havale/EFT,1.0,5.0,Teslim Edildi,172.0
+ORD101247,2025-05-02,32.0,Kadın,İstanbul,Elektronik,13287.0,1.0,0.0,Dijital Cüzdan,5.0,4.0,Teslim Edildi,13287.0
+ORD100799,2025-07-05,,Erkek,Konya,Spor,5000.0,2.0,15.0,Kredi Kartı,2.0,3.0,Teslim Edildi,8500.0
+ORD100074,2025-02-07,40.0,Kadın,İstanbu,Elektronik,12186.0,1.0,5.0,Dijital Cüzdan,4.0,5.0,Teslim Edildi ,11576.7
+ORD100902,2025-06-17,38.0,Erkek,,Spor,1539 TL,1.0,10.0,Dijital Cüzdan,4.0,2.0,Teslim Edildi,1385.1
+ORD100522,06/10/2025,42.0,Kadın,İstanbul,Elektronik,3882.0,1.0,15.0,Havale/EFT,3.0,2.0,Teslim Edildi,3299.7
+ORD100335,2025-02-23,32.0,Erkek,,Elektronik,5345.0,2.0,0.0,Kredi Kartı,4.0,5.0,Teslim Edildi,10690.0
+ORD100569,2025-05-19,25.0,Erkek,İzmir,Ev&Yaşam,2252.0,1.0,20.0,Kredi Kartı,2.0,4.0,Teslim Edildi,1801.6
+ORD100590,2025-04-08,34.0,Erkek,Eskişehir,Giyim,251.0,1.0,25.0,Kapıda Ödeme,3.0,4.0,Teslim Edildi,188.25
+ORD100088,2025-03-05,31.0,Kadın,İstanbul,Giyim,1600.0,2.0,0.0,,1.0,2.0,Teslim Edildi,3200.0
+ORD101498,2025-02-04,23.0,Erkek,Ankara,Oyuncak,"193,00",3.0,0.0,,5.0,5.0,Teslim Edildi,579.0
+ORD100217,2025-08-26,37.0,Kadın,İstanbul,Kitap,129.0,4.0,5.0,Kredi Kartı,3.0,5.0,Teslim Edildi,490.2
+ORD101126,20/07/2025,32.0,Erkek,İzmir,Ev & Yaşam,"1449,00",1.0,5.0,Kapıda Ödeme,3.0,5.0,Teslim Edildi,1376.55
+ORD100173,2025-05-05,38.0,Erkek,Eskişehir,Elektronik,10166.0,2.0,0.0,Kredi Kartı,6.0,1.0,Teslim Edildi,20332.0
+ORD101418,2025-05-14,20.0,Erkek,Trabzon,Elektronik,3239.0,2.0,15.0,Havale/EFT,1.0,2.0,Teslim Edildi,5506.3
+ORD100221,30/04/2025,52.0,Erkek,İzmr,Giyim,451.0,1.0,0.0,Kredi Kartı,5.0,4.0,Teslim Edildi,451.0
+ORD100319,15/10/2025,32.0,Kadın,Eskişehir,Kitap,47.0,1.0,,Dijital Cüzdan,8.0,,İade,37.6
+ORD101343,10.08.2025,55.0,Erkek,Bursa,Giyim,1029.0,1.0,0.0,Kapıda Ödeme,5.0,2.0,Teslim Edildi,1029.0
+ORD101380,2025-04-02,36.0,Erkek,Ankara,Elektronik,7476.0,2.0,15.0,Kapıda Ödeme,2.0,3.0,Teslim Edildi,12709.2
+ORD101225,2025-04-24,43.0,Kadın,Trabzon,Spor,2444.0,2.0,0.0,Havale/EFT,3.0,2.0,Teslim Edildi,4888.0
+ORD100266,30/08/2025,36.0,Erkek,Ankara,Oyuncak,405.0,1.0,10.0,Kredi Kartı,4.0,5.0,Teslim Edildi,364.5
+ORD100006,2025-05-28,33.0,Erkek,,Spor,829.0,1.0,0.0,Kredi Kartı,4.0,2.0,Teslim Edildi ,829.0
+ORD101292,2025-01-15,31.0,Kadın,İzmir,Spor,1671.0,,10.0,Kapida Odeme,3.0,4.0,Teslim Edildi,3007.8
+ORD101451,2025-11-29,50.0,Kadın,Bursa,Spor,2005.0,4.0,0.0,Dijital Cüzdan,5.0,,İade,8020.0
+ORD100138,2025-03-28,22.0,Erkek,Adana,Giyim,736.0,1.0,0.0,Kapıda Ödeme,5.0,,İptal,736.0
+ORD100163,2025-11-12,22.0,Erkek,İstanbul,Giyim,1442.0,5.0,0.0,,1.0,4.0,Teslim Edildi,7210.0
+ORD101280,2025-12-30,54.0,Erkek,Ankara,Elektronik,5955.0,1.0,5.0,Dijital Cüzdan,1.0,,İade,5657.25
+ORD100594,2025-11-05,30.0,Erkek,İstanbul,Kozmetik,176.0,1.0,0.0,Havale/EFT,4.0,5.0,Teslim Edildi,176.0
+ORD101455,2025-04-26,55.0,Kadın,İstanbul,Giyim,245.0,5.0,0.0,,5.0,5.0,Teslim Edildi,1225.0
+ORD101362,2025-07-11,36.0,Erkek,Bursa,Giyim,852.0,1.0,20.0,Kredi Kartı,1.0,4.0,Teslim Edildi,681.6
+ORD101118,13.10.2025,30.0,Erkek,İstanbul,Kozmetik,367.0,1.0,0.0,Kapıda Ödeme,2.0,4.0,Teslim Edildi,367.0
+ORD101465,24.05.2025,32.0,Erkek,Antalya,Ev & Yaşam,837.0,1.0,15.0,Havale,,3.0,Teslim Edildi,711.45
+ORD100523,2025-04-12,25.0,Erkek,Bursa,Giyim,749.0,1.0,10.0,Kredi Kartı,,5.0,Teslim Edildi,674.1
+ORD100899,2025-04-03,38.0,Erkek,İzmir,Ev & Yaşam,1382.0,3.0,10.0,Kredi Kartı,3.0,0.0,Teslim Edildi,3731.4
+ORD100857,2025-11-09,24.0,Erkek,Kayseri,Ev & Yaşam,1155.0,1.0,15.0,Kredi Kartı,5.0,5.0,Teslim Edildi,
+ORD100578,2025-11-07,32.0,Erkek,Kayseri,Giyim,282.0,4.0,5.0,Kredi Kartı,3.0,4.0,Teslim Edildi,1071.6
+ORD101023,2025-09-21,21.0,,İzmir,kitap,70.0,4.0,25.0,Havale,4.0,3.0,Teslim Edildi,210.0
+ORD100019,24.05.2025,41.0,Erkek,Antalya,elektronik,5405.0,2.0,0.0,Kapıda Ödeme,2.0,4.0,Teslim Edildi,10810.0
+ORD100732,2025-01-31,33.0,Erkek,İstanbul,Elektronik,2497.0,1.0,15.0,Kredi Kartı,1.0,4.0,Teslim Edildi,2122.45
+ORD100633,08/06/2025,24.0,Kadın,Ankara,Oyuncak,800.0,2.0,15.0,Kredi Kartı,4.0,5.0,Teslim Edildi,1360.0
+ORD100802,2025-11-15,33.0,Kadın,Trabzon,Ev & Yaşam,1176.0,1.0,15.0,Kredi Kartı,3.0,,Kargoda,999.6
+ORD100618,19.12.2025,34.0,Kadın,İstanbul,Elektronik,3169.0,1.0,0.0,Kapıda Ödeme,3.0,,Kargoda,3169.0
+ORD100816,2025-01-07,18.0,Erkek,Kayseri,Elektronik,14065.0,2.0,10.0,Kapıda Ödeme,4.0,5.0,Teslim Edildi,25317.0
+ORD100655,2025-11-14,24.0,Erkek,Ankara,Kozmetik,241.0,1.0,0.0,Kredi Kartı,6.0,4.0,Teslim Edildi,241.0
+ORD101216,04.02.2025,22.0,Erkek,Ankara,ev & yaşam,543.0,2.0,,Kredi Kartı,3.0,3.0,Teslim Edildi,1086.0
+ORD100788,2025-08-05,28.0,,Adana,Elektronik,9796 TL,1.0,10.0,Kapıda Ödeme,2.0,4.0,Teslim Edildi,8816.4
+ORD100137,2025-12-19,29.0,Erkek,İzmir,Oyuncak,871.0,2.0,25.0,Havale,3.0,,İade,1306.5
+ORD100557,2025-07-04,38.0,Erkek,İzmir,Ev & Yaşam,743.0,5.0,0.0,Kredi Kartı,2.0,3.0,Teslim Edildi,3715.0
+ORD100697,2025-11-17,22.0,,bursa,Ev & Yaşam,2378.0,2.0,0.0,Kapıda Ödeme,2.0,3.0,Teslim Edildi,
+ORD101264,2025-11-20,49.0,Kadın,Bursa,Elektronik,2412.0,2.0,0.0,Havale/EFT,4.0,1.0,Teslim Edildi,4824.0
+ORD101408,19.02.2025,43.0,Kadın,Kayseri,Oyuncak,1019.0,1.0,15.0,Kredi Kartı,2.0,,İptal,866.15
+ORD101228,2025-08-01,,Erkek,,Giyim,293.0,1.0,10.0,Kredi Kartı,4.0,4.0,Teslim Edildi,263.7
+ORD101316,2025-01-10,27.0,Kadın,Bursa,Giyim,1566.0,1.0,5.0,Kredi Kartı,6.0,,İptal,1487.7
+ORD100368,2025-11-30,41.0,Erkek,Ankara,Ev & Yaşam,5298.0,1.0,10.0,Dijital Cüzdan,3.0,5.0,Teslim Edildi,4768.2
+ORD101450,2025-08-05,48.0,Kadın,Gaziantep,Elektronik,4258.0,1.0,15.0,Kapıda Ödeme,5.0,5.0,Teslim Edildi,3619.3
+ORD101011,2025-12-03,,Erkek,Bursa,Giyim,1365 TL,2.0,0.0,Kapıda Ödeme,1.0,4.0,Teslim Edildi,2730.0
+ORD100327,2025-07-04,54.0,Erkek,İzmir,Ev & Yaşam,1640.0,2.0,20.0,Havale/EFT,3.0,,İptal,2624.0
+ORD100317,2025-06-01,27.0,Kadın,Antalya,Ev & Yaşam,3064.0,1.0,20.0,Kredi Kartı,3.0,,Kargoda,2451.2
+ORD101173,2025-06-06,32.0,Kadın,Adana,Ev & Yaşam,360.0,2.0,5.0,Havale/EFT,3.0,3.0,Teslim Edildi,684.0
+ORD100692,2025-06-07,50.0,Kadın,İstanbu,Spor,4374.0,1.0,10.0,Havale/EFT,3.0,1.0,Teslim Edildi,3936.6
+ORD100528,2025-12-08,40.0,Kadın,Adana,Ev & Yaşam,659.0,1.0,10.0,Havale/EFT,1.0,4.0,Teslim Edildi,593.1
+ORD100526,2025-10-26,30.0,Kadın,Eskişehir,Kozmetik,620.0,1.0,20.0,Kapıda Ödeme,2.0,4.0,Teslim Edildi,496.0
+ORD100087,12.03.2025,29.0,Kadın,İzmir,Ev & Yaşam,737.0,1.0,,Kredi Kartı,3.0,4.0,Teslim Edildi,700.15
+ORD100479,18/03/2025,32.0,Kadın,Ankara,Giyim,702.0,1.0,5.0,Havale/EFT,5.0,4.0,Teslim Edildi,666.9
+ORD100338,2025-05-22,40.0,,İstanbul,Spor,1069.0,1.0,0.0,Kredi Kartı,2.0,,İade ,1069.0
+ORD101128,2025-11-05,40.0,Kadın,Antalya,Giyim,1230.0,2.0,5.0,Dijital Cüzdan,4.0,5.0,Teslim Edildi,2337.0
+ORD100657,12/05/2025,56.0,Kadın,Ankara,Giyim,631.0,3.0,20.0,Kapıda Ödeme,3.0,3.0,Teslim Edildi,1514.4
+ORD100148,2025-07-08,34.0,Kadın,Ankara,Kozmetik,201.0,1.0,25.0,havale/eft,4.0,,Kargoda,150.75
+ORD101484,2025-07-03,47.0,Erkek,Antalya ,Elektronik,7775.0,3.0,20.0,Dijital Cüzdan,6.0,1.0,Teslim Edildi,18660.0
+ORD101423,2025-06-16,,Kadın,Ankara,Kitap,183.0,1.0,,Kredi Kartı,6.0,5.0,Teslim Edildi,155.55
+ORD100028,2025-02-24,35.0,Erkek,ISTANBUL,Elektronik,6345.0,2.0,10.0,Kredi Kartı,1.0,,İade,11421.0
+ORD100246,2025-02-25,39.0,Kadın,Bursa,Spor,1633.0,1.0,0.0,Dijital Cüzdan,2.0,5.0,Teslim Edildi,1633.0
+ORD100365,2025-06-09,23.0,Erkek,Ankara,Kozmetik,299.0,1.0,0.0,Kredi Kartı,8.0,5.0,Teslim Edildi,299.0
+ORD100798,2025-02-14,,Kadın,Konya,Elektronik,9825.0,2.0,10.0,Kredi Kartı,2.0,5.0,Teslim Edildi,17685.0
+ORD100861,2025-09-26,44.0,Erkek,Konya,Elektronik,2659.0,2.0,0.0,Kredi Kartı,4.0,2.0,Teslim Edildi,5318.0
+ORD101160,2025-03-08,37.0,Erkek,İstanbul,Kozmetik,192.0,4.0,15.0,Havale/EFT,9.0,4.0,Teslim Edildi,
+ORD100198,2025-04-10,33.0,Kadın,İstanbul,Oyuncak,348.0,2.0,0.0,Havale/EFT,4.0,5.0,Teslim Edildi,696.0
+ORD100820,2025-07-06,46.0,Erkek, İstanbul ,Elektronik,10163.0,1.0,10.0,,2.0,5.0,Teslim Edildi,9146.7
+ORD100744,2025-02-17,46.0,Erkek,İzmir,Giyim,938.0,1.0,10.0,Dijital Cüzdan,3.0,2.0,Teslim Edildi,844.2
+ORD100974,2025-02-06,,Erkek,ankara,Giyim,"347,00",1.0,5.0,Havale/EFT,2.0,5.0,Teslim Edildi,329.65
+ORD100404,2025-07-01,42.0,Kadın,Samsun,Kitap,147.0,1.0,0.0,Kredi Kartı,1.0,2.0,Teslim Edildi,147.0
+ORD100838,2025-09-27,28.0,Kadın,,Ev & Yaşam,686.0,2.0,0.0,Havale/EFT,3.0,5.0,Teslim Edildi,1372.0
+ORD100483,2025-10-01,40.0,Kadın,Ankara,Giyim,696.0,4.0,20.0,Dijital Cüzdan,1.0,4.0,Teslim Edildi,2227.2
+ORD100158,22/06/2025,33.0,,Konya,Giyim,436.0,2.0,20.0,Kredi Kartı,7.0,5.0,Teslim Edildi,697.6
+ORD100315,17.01.2025,48.0,Erkek,Ankara,ev & yaşam,2595.0,3.0,20.0,Dijital Cüzdan,7.0,4.0,Teslim Edildi,6228.0
+ORD100256,06/11/2025,42.0,Erkek,Gaziantep,Elektronik,2849.0,4.0,0.0,Kredi Kartı,4.0,4.0,Teslim Edildi,11396.0
+ORD100007,2025-06-15,39.0,Kadın,Adana,Ev & Yaşam,4120.0,1.0,0.0,Havale/EFT,1.0,5.0,Teslim Edildi,4120.0
+ORD101224,05.03.2025,26.0,Erkek,İstanbul,Elektronik,14397.0,4.0,0.0,Kredi Kartı,4.0,4.0,Teslim Edildi,57588.0
+ORD100384,21/06/2025,32.0,Kadın,Ankara,Giyim,435.0,1.0,0.0,Havale/EFT,1.0,5.0,Teslim Edildi,435.0
+ORD100866,2025-10-19,37.0,Erkek,Kayseri,Giyim,631.0,1.0,20.0,Kredi Kartı,3.0,3.0,Teslim Edildi,504.8
+ORD100177,2025-04-27,,F,Samsun,Ev & Yaşam,1770.0,1.0,,Havale/EFT,4.0,,İptal,1770.0
+ORD100956,2025-01-05,32.0,Erkek,Adana,Kitap,71.0,1.0,5.0,KREDİ KARTI,6.0,2.0,Teslim Edildi,67.45
+ORD100314,08/10/2025,36.0,Erkek,Ankara,Kozmetik,174.0,2.0,0.0,Kredi Kartı,,5.0,Teslim Edildi,348.0
+ORD100357,26/02/2025,40.0,Erkek,Adana,Giyim,571.0,2.0,10.0,Kapıda Ödeme,3.0,3.0,Teslim Edildi,1027.8
+ORD100298,2025-01-08,30.0,Erkek,Adana,Ev & Yaşam,3804 TL,3.0,10.0,Havale/EFT,4.0,5.0,Teslim Edildi,10270.8
+ORD100455,2025-06-15,46.0,Erkek,İstanbul,Oyuncak,205.0,2.0,5.0,Kredi Kartı,1.0,2.0,Teslim Edildi,389.5
+ORD100543,2025-05-08,30.0,Erkek,Samsun,Oyuncak,144.0,1.0,5.0,Kapıda Ödeme,4.0,4.0,Teslim Edildi,136.8
+ORD100662,2025-05-21,30.0,Kadın,İstanbul,Giyim,2500.0,1.0,20.0,Havale/EFT,,,İptal,2000.0
+ORD100596,2025-11-13,19.0,Kadın,Konya,Elektronik,6030.0,1.0,0.0,Dijital Cüzdan,2.0,5.0,Teslim Edildi,6030.0
+ORD101278,05.05.2025,42.0,Erkek,Kayseri,Giyim,778.0,2.0,,Kapıda Ödeme,3.0,4.0,Teslim Edildi,1478.2
+ORD101076,25/03/2025,43.0,Kadın,İzmir,Kitap,221.0,2.0,10.0,Kredi Kartı,,5.0,Teslim Edildi,397.8
+ORD101167,2025-10-23,32.0,Erkek,İzmir,Elektronik,9053.0,1.0,,Kredi Kartı,3.0,5.0,Teslim Edildi,9053.0
+ORD100527,16.03.2025,50.0,Erkek,Samsun,giyim,691.0,4.0,5.0,Dijital Cüzdan,6.0,3.0,Teslim Edildi,2625.8
+ORD101291,05.08.2025,40.0,Kadın,antalya,Elektronik,4265.0,1.0,0.0,Kapıda Ödeme,4.0,,İade,4265.0
+ORD100159,2025-05-22,,Erkek,Adana,Elektronik,11319.0,1.0,0.0,Kapıda Ödeme,6.0,5.0,Teslim Edildi,11319.0
+ORD100983,2025-07-07,43.0,Erkek,İzmir,Giyim,538.0,1.0,0.0,Kredi Kartı,4.0,,İptal,538.0
+ORD100360,2025-05-07,18.0,Kadın,Eskişehir,kitap,153.0,1.0,,Kredi Kartı,3.0,5.0,Teslim Edildi,
+ORD101358,2025-08-17,28.0,Kadın,Antalya,Spor,506.0,2.0,0.0,Kredi Kartı,2.0,5.0,Teslim Edildi,1012.0
+ORD100202,2025-11-13,24.0,Kadın,İzmir,Giyim,331.0,2.0,15.0,Kredi Kartı,3.0,5.0,Teslim Edildi,562.7
+ORD100980,2025-04-09,43.0,Erkek,Samsun,Ev & Yaşam,696.0,1.0,0.0,Dijital Cüzdan,8.0,5.0,Teslim Edildi,696.0
+ORD100817,2025-02-25,45.0,Kadın,İzmir,Spor,1098.0,4.0,15.0,Havale/EFT,4.0,5.0,Teslim Edildi,3733.2
+ORD100112,2025-02-18,33.0,Erkek,Ankara,Spor,1039.0,1.0,20.0,Dijital Cüzdan,5.0,2.0,Teslim Edildi,831.2
+ORD101496,2025-02-01,29.0,Kadın,Kayseri,Kitap,45.0,1.0,5.0,Kredi Kartı,,4.0,Teslim Edildi,42.75
+ORD100307,03.11.2025,,Kadın,Antalya,Ev & Yaşam,2999.0,1.0,15.0,Kredi Kartı,9.0,,Kargoda,2549.15
+ORD101206,2025-08-26,34.0,Kadın,Bursa,Kozmetik,468.0,3.0,0.0,Kredi Kartı,8.0,3.0,Teslim Edildi,1404.0
+ORD100422,2025-05-10,46.0,Erkek,İstanbul,Ev & Yaşam,304.0,2.0,0.0,Havale/EFT,3.0,5.0,Teslim Edildi,608.0
+ORD100833,2025-04-10,42.0,,Antalya,Elektronik,11233.0,1.0,0.0,Havale/EFT,4.0,5.0,Teslim Edildi,11233.0
+ORD101139,2025-11-13,29.0,,Antalya,Elektronik,5859.0,1.0,5.0,Havale,2.0,3.0,Teslim Edildi,5566.05
+ORD101409,2025-05-13,36.0,Kadın,,Ev & Yaşam,1464.0,1.0,0.0,,3.0,3.0,Teslim Edildi,1464.0
+ORD100459,2025-01-28,25.0,,Antalya,Kitap,"68,00",1.0,20.0,Havale/EFT,3.0,5.0,Teslim Edildi,54.4
+ORD100589,2025-12-16,27.0,Kadın,İstanbul,Ev & Yaşam,1275.0,1.0,20.0,Dijital Cüzdan,5.0,5.0,Teslim Edildi,1020.0
+ORD101332,22.01.2025,50.0,Erkek,İzmir,Ev & Yaşam,1154.0,1.0,10.0,Kapıda Ödeme,2.0,3.0,Teslim Edildi,1038.6
+ORD100762,2025-02-13,26.0,Kadın,İstanbul,Ev & Yaşam,957.0,1.0,0.0,Kapıda Ödeme,5.0,,İptal,957.0
+ORD100903,08.01.2025,38.0,Kadın,İzmir,Kozmetik,552.0,1.0,0.0,Kredi Kartı,3.0,5.0,Teslim Edildi,552.0
+ORD101217,2025-02-06,21.0,Erkek,Bursa,Oyuncak,410.0,1.0,10.0,Kredi Kartı,3.0,5.0,Teslim Edildi,369.0
+ORD100449,2025-02-20,33.0,Erkek,Bursa,Oyuncak,1605.0,,0.0,Havale/EFT,3.0,4.0,Teslim Edildi,3210.0
+ORD101205,21.05.2025,23.0,Erkek,İstanbul,Ev & Yaşam,839.0,2.0,5.0,Havale/EFT,1.0,3.0,Teslim Edildi,1594.1
+ORD100679,2025-04-19,34.0,Erkek,Ankara,Oyuncak,367.0,1.0,15.0,havale/eft,5.0,5.0,Teslim Edildi,311.95
+ORD100692,2025-06-07,50.0,Kadın,İstanbu,Spor,4374.0,1.0,10.0,Havale/EFT,3.0,1.0,Teslim Edildi,3936.6
+ORD101412,06.10.2025,37.0,Kadın,Gaziantep,Ev & Yaşam,"1906,00",2.0,20.0,Kredi Kartı,1.0,2.0,Teslim Edildi,3049.6
+ORD100080,2025-08-27,43.0,Kadın,Antalya,Kozmetik,419.0,-1.0,0.0,Havale/EFT,2.0,2.0,Teslim Edildi,419.0
+ORD101347,2025-02-26,32.0,Kadın,Ankara,Elektronik,15016.0,1.0,0.0,Kapıda Ödeme,5.0,,İade,15016.0
+ORD101144,2025-04-22,39.0,Kadın,Ankara,Giyim,487.0,1.0,0.0,Dijital Cüzdan,1.0,4.0,Teslim Edildi,487.0
+ORD100860,2025-11-10,28.0,Erkek,Konya,Kozmetik,602.0,1.0,20.0,Havale/EFT,,4.0,Teslim Edildi,481.6
+ORD100215,12.08.2025,38.0,Erkek,Konya,Spor,3775.0,1.0,100.0,Kredi Kartı,2.0,4.0,Teslim Edildi,3020.0
+ORD101008,09.03.2025,18.0,Erkek,Konya,Ev ve Yaşam,"1281,00",1.0,10.0,Kredi Kartı,1.0,,İptal ,1152.9
+ORD100030,2025-01-20,18.0,Kadın,Konya,Giyim,418 TL,1.0,-10.0,Kredi Kartı,9.0,5.0,Teslim Edildi,397.1
+ORD100242,08.04.2025,21.0,Erkek,İstanbul,elektronik,2242.0,2.0,0.0,Kredi Kartı,4.0,4.0,Teslim Edildi,4484.0
+ORD101033,29.01.2025,34.0,Kadın,Trabzon,Elektronik,3551.0,1.0,0.0,Havale/EFT,5.0,5.0,Teslim Edildi,3551.0
+ORD100641,2025-12-11,,Kadın,Gaziantep,Ev&Yaşam,1067.0,1.0,5.0,Kredi Kartı,1.0,5.0,Teslim Edildi,1013.65
+ORD100696,10.03.2025,34.0,Kadın,Konya,Elektronik,9417.0,1.0,0.0,Kredi Kartı,,4.0,Teslim Edildi,9417.0
+ORD100209,2025-02-27,30.0,Erkek,İzmir,Giyim,567.0,1.0,10.0,Havale/EFT,5.0,4.0,Teslim Edildi,510.3
+ORD100878,2025-11-27,36.0,Kadın,,Elektronik,5372.0,1.0,25.0,Kredi Kartı,4.0,3.0,Teslim Edildi,4029.0
+ORD100770,2025-09-11,33.0,Kadın,İstanbul,kitap,69 TL,1.0,10.0,Dijital Cüzdan,6.0,5.0,Teslim Edildi,62.1
+ORD100752,2025-06-28,40.0,Erkek,İstanbul,Giyim,763.0,2.0,10.0,Havale/EFT,3.0,5.0,Teslim Edildi,1373.4
+ORD101342,2025-08-02,19.0,Kadın,İzmir,Ev & Yaşam,1219 TL,1.0,10.0,Kapıda Ödeme,3.0,,İptal,1097.1
+ORD100435,2025-11-30,43.0,Kadın,İstanbul,Elektronik,7736.0,1.0,10.0,Kredi Kartı,,4.0,Teslim Edildi,6962.4
+ORD101350,2025-11-19,50.0,,Adana,giyim,492.0,1.0,10.0,,1.0,5.0,Teslim Edildi,442.8
+ORD101443,2025-05-31,47.0,Kadın,İstanbul,Elektronik,2601.0,1.0,10.0,Kredi Kartı,1.0,3.0,Teslim Edildi,2340.9
+ORD101124,2025-01-30,38.0,Kadın,,Ev & Yaşam,2359.0,1.0,20.0,Kredi Kartı,3.0,,İptal,1887.2
+ORD101405,2025-05-02,25.0,Erkek,Ankara,Kitap,112.0,1.0,,Kredi Kartı,4.0,,Kargoda,112.0
+ORD100688,2025-02-20,18.0,Kadın,Adana,Giyim,446.0,1.0,10.0,Kredi Kartı,4.0,4.0,Teslim Edildi,401.4
+ORD100551,2025-12-14,33.0,Kadın,İstanbul,Elektronik,10899.0,4.0,20.0,Kredi Kartı,4.0,3.0,Teslim Edildi,34876.8
+ORD100544,13.01.2025,37.0,Erkek, İstanbul ,oyuncak,455.0,1.0,15.0,Kredi Kartı,1.0,3.0,Teslim Edildi,386.75
+ORD101073,10/08/2025,23.0,Kadın,Eskişehir,Kozmetik,322.0,1.0,0.0,Dijital Cüzdan,12.0,4.0,Teslim Edildi,322.0
+ORD100832,2025-06-10,23.0,Kadın,Ankara,kozmetik,787.0,1.0,10.0,Kapıda Ödeme,2.0,3.0,Teslim Edildi,708.3
+ORD101134,2025-10-28,34.0,Erkek,Samsun,Ev & Yaşam,1470.0,3.0,5.0,Kredi Kartı,7.0,4.0,Teslim Edildi,4189.5
+ORD100912,2025-07-31,27.0,Kadın,Trabzon,Giyim,160.0,1.0,10.0,Havale/EFT,5.0,1.0,Teslim Edildi,144.0
+ORD100714,2025-05-18,54.0,Kadın,Adana,Oyuncak,411.0,1.0,20.0,Kredi Kartı,4.0,3.0,Teslim Edildi,328.8
+ORD100403,2025-11-02,,Erkek,İstanbul,Elektronik,5562.0,3.0,20.0,Havale/EFT,1.0,,İade,13348.8
+ORD101464,2025-04-08,22.0,Kadın,,Giyim,492.0,1.0,10.0,Kredi Kartı,3.0,5.0,Teslim Edildi,442.8
+ORD100362,2025-05-18,28.0,Erkek,İstanbul,Oyuncak,754.0,2.0,0.0,Havale/EFT,4.0,3.0,Teslim Edildi,1508.0
+ORD100271,2025-05-24,23.0,Kadın,İstanbul,Spor,1682.0,1.0,0.0,Havale/EFT,,2.0,Teslim Edildi,1682.0
+ORD100466,2025-10-25,33.0,Kadın,Antalya,Spor,966.0,1.0,5.0,Havale/EFT,,,İade,917.7
+ORD101375,2025-06-04,28.0,Kadın,İstanbul,Giyim,795.0,1.0,5.0,Havale/EFT,,4.0,Teslim Edildi,755.25
+ORD101131,2025-04-10,27.0,Kadın,İzmir,Ev&Yaşam,1714.0,2.0,0.0,Dijital Cüzdan,3.0,5.0,Teslim Edildi,3428.0
+ORD101470,2025-11-23,30.0,Kadın,Eskişehir,Ev & Yaşam,3890.0,3.0,0.0,Kredi Kartı,2.0,5.0,Teslim Edildi,11670.0
+ORD100277,2025-12-28,35.0,erkek,İzmir,Ev & Yaşam,1576 TL,1.0,10.0,Dijital Cüzdan,1.0,4.0,Teslim Edildi,1418.4
+ORD101416,2025-05-11,18.0,Kadın,İzmir,Giyim,888.0,1.0,25.0,Kredi Kartı,6.0,4.0,Teslim Edildi,666.0
+ORD101461,23/06/2025,,Kadın,İzmir,Oyuncak,259.0,3.0,10.0,Havale/EFT,4.0,5.0,Teslim Edildi ,699.3
+ORD101113,21.10.2025,24.0,Kadın,Eskişehir,spor,1177.0,3.0,0.0,,5.0,,İptal,3531.0
+ORD100441,10.02.2025,45.0,Kadın,istanbul,Ev & Yaşam,1530.0,3.0,5.0,Havale/EFT,3.0,4.0,Teslim Edildi,4360.5
+ORD100722,2025-01-08,41.0,Kadın,İstanbul,Giyim,801.0,1.0,15.0,Dijital Cüzdan,2.0,,İade,680.85
+ORD100786,2025-12-05,31.0,Kadın,Gaziantep,Kozmetik,462.0,1.0,0.0,Dijital Cüzdan,6.0,2.0,Teslim Edildi,462.0
+ORD101208,2025-09-16,32.0,Kadın,İstanbul,Elektronik,25000.0,1.0,5.0,Havale/EFT,9.0,4.0,Teslim Edildi,23750.0
+ORD100442,2025-12-13,27.0,F,Konya,Giyim,451.0,4.0,0.0,Kredi Kartı,1.0,4.0,Teslim Edildi,1804.0
+ORD100299,2025-09-20,31.0,Erkek,Antalya,kitap,58.0,1.0,10.0,Dijital Cüzdan,2.0,5.0,Teslim Edildi,52.2
+ORD100992,08.10.2025,30.0,Kadın,Adana,Elektronik,10991.0,3.0,0.0,Kapıda Ödeme,7.0,4.0,Teslim Edildi,32973.0
+ORD100375,2025-07-06,41.0,Erkek,İstanbul,Spor,710.0,1.0,25.0,,1.0,5.0,Teslim Edildi,532.5
+ORD101053,2025-12-11,44.0,Erkek,İstanbul,Oyuncak,265.0,1.0,0.0,Havale/EFT,4.0,2.0,Teslim Edildi,265.0
+ORD101150,2025-06-04,33.0,Kadın,İstanbul,Oyuncak,416.0,1.0,15.0,Kredi Kartı,3.0,,İade,353.6
+ORD100985,2025-01-31,29.0,Erkek,Eskişehir,Giyim,742.0,1.0,5.0,Dijital Cüzdan,8.0,,İptal,704.9
+ORD101041,2025-02-22,26.0,Erkek,Antalya,Ev & Yaşam,1030.0,3.0,25.0,Havale,5.0,4.0,Teslim Edildi,2317.5
+ORD101421,2025-07-11,29.0,Kadın,İzmir,Elektronik,3482.0,2.0,20.0,Kapıda Ödeme,2.0,3.0,Teslim Edildi,5571.2
+ORD100472,27.10.2025,18.0,Erkek,İstanbul,Spor,615.0,1.0,0.0,Kredi Kartı,4.0,5.0,Teslim Edildi,615.0
+ORD101390,2025-10-05,18.0,Kadın,Eskişehir,Elektronik,6917.0,3.0,10.0,Kredi Kartı,1.0,4.0,Teslim Edildi,18675.9
+ORD100563,2025-06-28,30.0,,Antalya ,Elektronik,11777.0,1.0,0.0,Dijital Cüzdan,1.0,3.0,Teslim Edildi,11777.0
+ORD101397,2025-12-23,40.0,Kadın,Trabzon,Giyim,1957.0,1.0,20.0,Havale/EFT,3.0,4.0,Teslim Edildi,1565.6
+ORD100750,2025-07-12,40.0,Kadın,İstanbul,Ev & Yaşam,1175 TL,1.0,0.0,Kapıda Ödeme,7.0,5.0,Teslim Edildi,1175.0
+ORD100388,17/12/2025,18.0,,İstanbul,Kozmetik,323 TL,1.0,0.0,Havale/EFT,3.0,3.0,Teslim Edildi,323.0
+ORD100022,2025-04-26,32.0,Kadın,Samsun,Kozmetik,212.0,,0.0,Kapıda Ödeme,3.0,4.0,Teslim Edildi,424.0
+ORD100871,2025-12-28,,Kadın,İstanbul,Giyim,"1172,00",1.0,10.0,Kredi Kartı,3.0,5.0,Teslim Edildi ,1054.8
+ORD101220,20/04/2025,,Erkek,İstanbul,Ev & Yaşam,929.0,,0.0,Dijital Cüzdan,3.0,2.0,Teslim Edildi,929.0
+ORD100124,2025-05-20,49.0,Kadın,İstanbul,Giyim,489.0,4.0,5.0,Kredi Kartı,2.0,3.0,Teslim Edildi,1858.2
+ORD100423,13.08.2025,18.0,Erkek,İstanbul,Giyim,"448,00",1.0,5.0,Dijital Cüzdan,6.0,,Kargoda,425.6
+ORD100773,2025-10-13,27.0,Kadın,Gaziantep,Kozmetik,350.0,1.0,0.0,Havale/EFT,4.0,3.0,Teslim Edildi ,350.0
+ORD101383,2025-10-02,46.0,Kadın,Samsun,Giyim,939.0,,0.0,Havale/EFT,7.0,,İptal,939.0
+ORD100470,2025-08-14,34.0,Kadın,Ankara,Giyim,1222.0,2.0,25.0,Kredi Kartı,4.0,,İade,
+ORD100721,2025-02-26,22.0,Erkek,Ankara,Ev ve Yaşam,2235.0,1.0,20.0,Dijital Cüzdan,6.0,3.0,Teslim Edildi ,1788.0
+ORD101058,2025-09-20,,Erkek,İzmir,Ev & Yaşam,"827,00",2.0,0.0,Kredi Kartı,8.0,5.0,Teslim Edildi,1654.0
+ORD100561,2025-09-15,32.0,Kadın,İstanbul,Giyim,1543.0,3.0,20.0,Dijital Cüzdan,4.0,5.0,Teslim Edildi,3703.2
+ORD100142,2025-01-16,30.0,Kadın,Eskişehir,Ev & Yaşam,919.0,3.0,0.0,Dijital Cüzdan,7.0,,İptal,2757.0
+ORD100050,2025-04-13,25.0,Erkek,İstanbul,Elektronik,7536.0,4.0,10.0,Havale/EFT,2.0,5.0,Teslim Edildi,27129.6
+ORD100863,2025-12-15,35.0,F,Bursa,Kozmetik,144.0,2.0,25.0,Dijital Cüzdan,3.0,,İptal,216.0
+ORD101441,20/11/2025,30.0,Kadın,İstanbul,giyim,1099 TL,1.0,10.0,Dijital Cüzdan,3.0,4.0,Teslim Edildi,989.1
+ORD101074,11.05.2025,41.0,Kadın,Kayseri,Ev & Yaşam,2038.0,2.0,0.0,Kredi Kartı,3.0,3.0,Teslim Edildi,4076.0
+ORD100623,2025-06-30,38.0,Erkek,Izmir,Elektronik,5681.0,5.0,0.0,Kredi Kartı,5.0,5.0,Teslim Edildi,28405.0
+ORD101117,2025-05-08,45.0,Erkek,Adana,Kozmetik,665.0,1.0,0.0,Kredi Kartı,2.0,4.0,Teslim Edildi,665.0
+ORD100081,2025-05-11,,Kadın,,Giyim,1175.0,1.0,10.0,Kredi Kartı,8.0,4.0,Teslim Edildi,1057.5
+ORD100703,2025-12-23,49.0,Kadın,Kayseri,Elektronik,5506.0,1.0,5.0,Kredi Kartı,4.0,,İptal,5230.7
+ORD100482,2025-03-11,21.0,Erkek,Bursa,Kozmetik,406.0,1.0,0.0,Havale,2.0,,Kargoda,406.0
+ORD100321,2025-02-24,26.0,Erkek,İzmir,Ev & Yaşam,1231.0,1.0,25.0,Kredi Kartı,2.0,4.0,Teslim Edildi,923.25
+ORD101287,2025-08-30,40.0,Erkek,Ankara,Ev & Yaşam,4071.0,1.0,5.0,Dijital Cüzdan,7.0,4.0,Teslim Edildi,3867.45
+ORD100505,2025-11-22,33.0,Erkek,Adana,Kozmetik,329.0,1.0,0.0,,2.0,2.0,Teslim Edildi,329.0
+ORD101464,2025-04-08,22.0,Kadın,,Giyim,492.0,1.0,10.0,Kredi Kartı,3.0,5.0,Teslim Edildi,442.8
+ORD100841,2025-09-22,38.0,Erkek,Adana,Elektronik,12408.0,1.0,5.0,Havale/EFT,1.0,2.0,Teslim Edildi,11787.6
+ORD100066,2025-05-02,18.0,Erkek,İzmir,Elektronik,5278.0,2.0,0.0,Havale/EFT,2.0,,İptal,10556.0
+ORD101318,23/09/2025,37.0,Erkek,Konya,Ev & Yaşam,1185.0,3.0,10.0,Kapıda Ödeme,2.0,4.0,Teslim Edildi,3199.5
+ORD101368,2025-01-08,33.0,Kadın,İstanbul,Oyuncak,1004.0,3.0,0.0,Kredi Kartı,3.0,5.0,Teslim Edildi,3012.0
+ORD101364,12/05/2025,25.0,Kadın,izmir,Giyim,438.0,1.0,0.0,Kapıda Ödeme,8.0,4.0,Teslim Edildi,438.0
+ORD100801,2025-04-25,36.0,Kadın,Ankara,Spor,1357.0,3.0,0.0,Kredi Kartı,4.0,1.0,Teslim Edildi,4071.0
+ORD101018,2025-12-18,41.0,Erkek,İstanbul,Ev & Yaşam,6000.0,3.0,0.0,,4.0,5.0,Teslim Edildi,
+ORD100031,2025-11-06,42.0,Kadın,Samsun,Elektronik,6561.0,1.0,15.0,Havale/EFT,2.0,4.0,Teslim Edildi,5576.85
+ORD100795,07.08.2025,,Kadın,Ankara,Elektronik,7640.0,1.0,0.0,Kredi Kartı,1.0,2.0,Teslim Edildi,7640.0
+ORD100417,2025-02-03,40.0,,Adana,Spor,1352.0,1.0,0.0,Havale/EFT,10.0,4.0,Teslim Edildi,1352.0
+ORD100881,2025-06-04,43.0,Kadın,Bursa,Giyim,1295.0,1.0,10.0,Havale/EFT,2.0,1.0,Teslim Edildi,1165.5
+ORD100632,24.05.2025,29.0,Kadın,İstanbul,Oyuncak,1422.0,1.0,10.0,Kredi Kartı,3.0,2.0,Teslim Edildi,1279.8
+ORD101197,2025-04-06,40.0,,Antalya,Elektronik,11874.0,1.0,5.0,Kredi Kartı,,4.0,Teslim Edildi,11280.3
+ORD101104,2025-04-30,18.0,Kadın,İstanbul,Elektronik,6382.0,2.0,5.0,Kredi Kartı,3.0,3.0,Teslim Edildi,12125.8
+ORD100064,04/08/2025,30.0,Kadın,Antalya,Spor,5000.0,4.0,0.0,Kredi Kartı,2.0,4.0,Teslim Edildi,20000.0
+ORD100139,2025-12-24,51.0,Kadın,İstanbul,Spor,506.0,1.0,10.0,Kredi Kartı,1.0,,İade,455.4
+ORD101241,16.12.2025,23.0,Erkek,ANKARA,Kozmetik,205 TL,,5.0,Havale/EFT,2.0,1.0,Teslim Edildi,389.5
+ORD101314,2025-05-15,27.0,Kadın,İstanbul,Elektronik,8711.0,3.0,5.0,Kredi Kartı,3.0,5.0,Teslim Edildi,24826.35
+ORD100077,2025-07-11,31.0,Kadın,Antalya,Kozmetik,1500.0,1.0,,Kapıda Ödeme,8.0,3.0,Teslim Edildi,1500.0
+ORD100491,2025-05-23,24.0,Kadın,Antalya,Kitap,400.0,1.0,10.0,Kredi Kartı,7.0,5.0,Teslim Edildi,360.0
+ORD101085,17.12.2025,,Kadın,Konya,Ev & Yaşam,1268.0,2.0,0.0,Havale/EFT,1.0,4.0,Teslim Edildi,2536.0
+ORD101169,2025-04-10,31.0,Kadın,İstanbul,ev & yaşam,964.0,4.0,0.0,Kredi Kartı,1.0,4.0,Teslim Edildi,3856.0
+ORD100532,2025-08-09,40.0,Erkek,Ankara,Giyim,2242.0,1.0,0.0,Kapıda Ödeme,4.0,3.0,Teslim Edildi,2242.0
+ORD100065,2025-02-19,31.0,K,İzmir,Ev & Yaşam,2514.0,5.0,0.0,Kredi Kartı,3.0,1.0,Teslim Edildi,12570.0
+ORD101299,2025-12-10,40.0,Erkek,ANKARA,Spor,0,3.0,15.0,Kapıda Ödeme,5.0,4.0,Teslim Edildi,1861.5
+ORD101177,2025-11-29,28.0,Erkek,Ankara,kozmetik,545.0,1.0,20.0,Kapıda Ödeme,2.0,,Kargoda,436.0
+ORD101294,2025-07-18,18.0,K,Ankara,Kozmetik,1257.0,1.0,,Havale,5.0,,İptal,1068.45
+ORD100296,02/02/2025,26.0,Kadın,Samsun,Ev & Yaşam,643.0,2.0,10.0,Kapıda Ödeme,-2.0,3.0,Teslim Edildi,1157.4
+ORD100591,2025-07-05,31.0,Kadın,İzmir,Kozmetik,224.0,4.0,5.0,Dijital Cüzdan,7.0,4.0,Teslim Edildi,851.2
+ORD100419,2025-12-09,45.0,Erkek,Trabzon,Oyuncak,853.0,3.0,25.0,Havale/EFT,2.0,5.0,Teslim Edildi,1919.25
+ORD100767,05.05.2025,41.0,Kadın,İstanbul,Ev ve Yaşam,1492.0,1.0,0.0,Kredi Kartı,6.0,,Kargoda,1492.0
+ORD100892,2025-10-17,22.0,Erkek,İstanbul,Giyim,558.0,2.0,,Dijital Cüzdan,4.0,4.0,Teslim Edildi,1004.4
+ORD100438,2025-12-27,28.0,Erkek,Konya,Giyim,259.0,1.0,10.0,Dijital Cüzdan,2.0,3.0,Teslim Edildi,233.1
+ORD100261,2025-06-17,18.0,Erkek,Gaziantep,Elektronik,6017.0,3.0,0.0,Kredi Kartı,4.0,4.0,Teslim Edildi,18051.0
+ORD101026,2025-04-18,46.0,Erkek,Eskişehir,Kozmetik,237.0,1.0,0.0,Dijital Cüzdan,2.0,5.0,Teslim Edildi,237.0
+ORD100724,2025-07-16,35.0,Kadın,İstanbul,Kozmetik,1231.0,1.0,25.0,Kredi Kartı,1.0,1.0,Teslim Edildi,923.25
+ORD101426,2025-03-10,38.0,Kadın,İstanbul,Kitap,355.0,1.0,0.0,Kredi Kartı,3.0,,Kargoda,355.0
+ORD100281,2025-05-12,23.0,Erkek,Istanbul,Spor,2393.0,1.0,25.0,Kredi Kartı,1.0,5.0,Teslim Edildi,1794.75
+ORD100626,2025-11-29,39.0,Kadın,Adana,Giyim,396.0,1.0,15.0,Kredi Kartı,3.0,4.0,Teslim Edildi,336.6
+ORD101050,09.02.2025,55.0,,Antalya,Ev & Yaşam,677.0,1.0,10.0,Kredi Kartı,4.0,,İptal,609.3
+ORD101083,20.12.2025,18.0,Kadın,Gaziantep,elektronik,15948.0,1.0,5.0,Havale/EFT,4.0,1.0,Teslim Edildi,15150.6
+ORD101492,2025-04-18,41.0,Kadın,Antalya,Giyim,1006.0,1.0,10.0,Havale/EFT,8.0,4.0,Teslim Edildi,905.4
+ORD100188,2025-05-02,26.0,Erkek,Konya,Kitap,123.0,1.0,20.0,Havale/EFT,8.0,,İade,98.4
+ORD101446,20.12.2025,28.0,Erkek,Trabzon,Giyim,294.0,1.0,,Kredi Kartı,3.0,,İade,
+ORD100251,2025-05-05,33.0,Erkek,Kayseri,Giyim,983.0,1.0,5.0,Kredi Kartı,2.0,5.0,Teslim Edildi,933.85
+ORD100583,28.05.2025,39.0,Kadın,Ankara,Elektronik,8431.0,2.0,20.0,Kredi Kartı,4.0,3.0,Teslim Edildi,13489.6
+ORD101196,2025-06-14,18.0,Erkek,İstanbul,Kozmetik,217.0,3.0,20.0,Kredi Kartı,3.0,4.0,Teslim Edildi,520.8
+ORD101394,2025-06-18,22.0,Kadın,Gaziantep,Oyuncak,690.0,1.0,5.0,Kredi Kartı,2.0,5.0,Teslim Edildi,655.5
+ORD101271,2025-07-06,34.0,Kadın,Ankara,Spor,2992 TL,1.0,,Kredi Kartı,5.0,5.0,Teslim Edildi,2992.0
+ORD100514,2025-08-23,30.0,Erkek,Ankara,Giyim,1169.0,1.0,20.0,Kapıda Ödeme,3.0,5.0,Teslim Edildi,935.2
+ORD100975,05/05/2025,34.0,Kadın,Bursa,Elektronik,3455.0,1.0,10.0,Dijital Cüzdan,3.0,4.0,Teslim Edildi,3109.5
+ORD101427,2025-01-07,18.0,Kadın,İstanbul,Kitap,136.0,2.0,0.0,Kapıda Ödeme,3.0,4.0,Teslim Edildi,272.0
+ORD101457,2025-08-23,33.0,Kadın,Ankara,Elektronik,7196.0,1.0,0.0,Dijital Cüzdan,1.0,5.0,Teslim Edildi,7196.0
+ORD100706,02/06/2025,48.0,Erkek,Adana,Spor,580.0,1.0,5.0,Havale/EFT,3.0,2.0,Teslim Edildi,551.0
+ORD100487,2025-10-08,38.0,Erkek,İstanbul,Kitap,111.0,2.0,5.0,Dijital Cüzdan,2.0,4.0,Teslim Edildi,210.9
+ORD100663,2025-07-21,46.0,Kadın,İstanbul,Ev & Yaşam,1190.0,1.0,0.0,Kredi Kartı,3.0,5.0,Teslim Edildi,1190.0
+ORD101168,04.05.2025,40.0,,Gaziantep,Ev & Yaşam,1704.0,1.0,10.0,Kapıda Ödeme,3.0,,Kargoda,1533.6
+ORD101227,30.08.2025,40.0,,İzmir,Elektronik,"2901,00",1.0,0.0,Kredi Kartı,4.0,,Kargoda,2901.0
+ORD100273,2025-06-06,20.0,Kadın,Bursa,Kozmetik,520.0,1.0,5.0,Kredi Kartı,1.0,5.0,Teslim Edildi,494.0
+ORD100685,2025-06-18,34.0,Kadın,Ankara,Elektronik,7949.0,1.0,10.0,Kredi Kartı,3.0,4.0,Teslim Edildi,7154.1
+ORD101189,23/01/2025,35.0,Kadın,Antalya,Ev & Yaşam,844 TL,2.0,0.0,Kredi Kartı,5.0,4.0,Teslim Edildi,1688.0
+ORD101283,2025-01-14,45.0,Kadın,Antalya,Giyim,1343.0,2.0,15.0,Kredi Kartı,3.0,4.0,Teslim Edildi,2283.1
+ORD100877,2025-01-17,31.0,Kadın,Ankara,Kitap,129.0,2.0,25.0,Kredi Kartı,1.0,5.0,Teslim Edildi,193.5
+ORD101079,2025-06-11,29.0,Kadın,Ankara,Oyuncak,785.0,1.0,20.0,Kredi Kartı,3.0,,İade,628.0
+ORD101389,2025-07-18,32.0,Kadın,İstanbul,Elektronik,2629.0,3.0,15.0,Kapıda Ödeme,2.0,4.0,Teslim Edildi,
+ORD100448,2025-06-14,18.0,Erkek,İstanbul,Elektronik,7838.0,1.0,0.0,Kredi Kartı,2.0,4.0,Teslim Edildi,7838.0
+ORD100411,14/01/2025,32.0,Kadın,Antalya,elektronik,2673.0,2.0,15.0,Kapıda Ödeme,3.0,5.0,Teslim Edildi,4544.1
+ORD100458,2025-03-09,31.0,Erkek,Adana,Kozmetik,138 TL,1.0,10.0,Kredi Kartı,1.0,,İptal,124.2
+ORD100376,27/08/2025,45.0,Erkek,Eskişehir,Giyim,498.0,4.0,10.0,Kredi Kartı,4.0,3.0,Teslim Edildi,1792.8
+ORD101346,2025-02-25,25.0,Erkek,Ankara,Giyim,366 TL,4.0,10.0,Kredi Kartı,5.0,5.0,Teslim Edildi,1317.6
+ORD100667,2025-11-18,30.0,Erkek,Samsun,Ev & Yaşam,2749.0,1.0,25.0,Kapıda Ödeme,3.0,1.0,Teslim Edildi,2061.75
+ORD101277,2025-02-20,21.0,Erkek,İstanbul,Ev & Yaşam,1569.0,1.0,0.0,Kredi Kartı,3.0,4.0,Teslim Edildi,1569.0
+ORD100149,2025-05-20,52.0,Erkek,İstanbul,Kozmetik,448.0,1.0,10.0,Dijital Cüzdan,3.0,5.0,Teslim Edildi,403.2
+ORD100981,2025-01-10,,Erkek,Gaziantep,Giyim,170.0,1.0,,Kredi Kartı,4.0,1.0,Teslim Edildi,144.5
+ORD101233,2025-07-11,55.0,Erkek,Antalya ,Giyim,328.0,3.0,5.0,Kredi Kartı,5.0,4.0,Teslim Edildi,934.8
+ORD100733,2025-07-11,,Kadın,ankara,Oyuncak,523.0,4.0,20.0,Kredi Kartı,4.0,,İptal,
+ORD100218,2025-05-25,29.0,Erkek,Eskişehir,Kitap,64.0,1.0,5.0,Havale/EFT,3.0,4.0,Teslim Edildi,60.8
+ORD100239,2025-06-14,56.0,Erkek,İstanbul,Spor,2336.0,1.0,20.0,Dijital Cüzdan,2.0,4.0,Teslim Edildi,1868.8
+ORD101187,2025-09-05,21.0,Erkek,Samsun,Kitap,"75,00",3.0,0.0,Kapıda Ödeme,6.0,5.0,Teslim Edildi,225.0
+ORD100867,2025-05-27,39.0,Erkek,Adana,Giyim,537.0,1.0,0.0,Havale/EFT,8.0,3.0,Teslim Edildi,537.0
+ORD100725,2025-10-24,40.0,Erkek,İstanbul,Giyim,377.0,1.0,0.0,Kapıda Ödeme,5.0,3.0,Teslim Edildi,377.0
+ORD100192,2025-04-18,29.0,Kadın,İstanbul,Giyim,908.0,1.0,10.0,Kredi Kartı,2.0,2.0,Teslim Edildi,817.2
+ORD100792,2025-08-05,25.0,Erkek,Ankara,Kitap,253.0,1.0,5.0,Dijital Cüzdan,3.0,,İptal,240.35
+ORD100191,2025-09-22,37.0,Kadın,İstanbul,Kozmetik,451.0,2.0,0.0,Dijital Cüzdan,2.0,5.0,Teslim Edildi,902.0
+ORD100986,17/04/2025,41.0,Kadın,ANKARA,Spor,1648.0,2.0,0.0,Kapıda Ödeme,5.0,3.0,Teslim Edildi,3296.0
+ORD101013,09.07.2025,30.0,Erkek,Eskişehir,elektronik,14137.0,1.0,,Kredi Kartı,5.0,3.0,Teslim Edildi,14137.0
+ORD101017,2025-11-05,52.0,kadin,Gaziantep,Giyim,420.0,2.0,10.0,Kredi Kartı,4.0,5.0,Teslim Edildi,756.0
+ORD100962,2025-10-04,43.0,,İstanbul,Elektronik,"2472,00",1.0,10.0,Kredi Kartı,2.0,5.0,Teslim Edildi,2224.8
+ORD100644,2025-11-01,,Erkek,Bursa,Giyim,727.0,1.0,0.0,Kapida Odeme,2.0,5.0,Teslim Edildi,727.0
+ORD100359,2025-07-14,54.0,Erkek,bursa,Giyim,483.0,1.0,10.0,Dijital Cüzdan,4.0,5.0,Teslim Edildi,434.7
+ORD101200,2025-12-05,48.0,Erkek,Bursa,Kitap,105.0,2.0,0.0,Kapıda Ödeme,1.0,3.0,Teslim Edildi,210.0
+ORD101494,2025-07-30,26.0,E,Ankara,Ev & Yaşam,668.0,1.0,100.0,Havale/EFT,5.0,3.0,Teslim Edildi,668.0
+ORD100016,2025-06-20,32.0,Kadın,İzmir,Elektronik,13009.0,2.0,5.0,Dijital Cüzdan,3.0,,İade,24717.1
+ORD100333,2025-03-09,44.0,Erkek,Kayseri,Elektronik,1239.0,1.0,,Dijital Cüzdan,8.0,4.0,Teslim Edildi,1177.05
+ORD101242,2025-07-17,24.0,Erkek,Ankara,Elektronik,4747.0,1.0,10.0,Kapıda Ödeme,1.0,4.0,Teslim Edildi,4272.3
+ORD100582,2025-04-06,41.0,Kadın,İstanbul,Kitap,92.0,1.0,0.0,Kredi Kartı,5.0,5.0,Teslim Edildi,92.0
+ORD101462,2025-06-27,24.0,Kadın,İstanbul,Elektronik,7495.0,3.0,25.0,Kredi Kartı,4.0,2.0,Teslim Edildi,16863.75
+ORD101312,2025-11-19,18.0,Erkek,Bursa,Kitap,108.0,2.0,5.0,Havale/EFT,5.0,,Kargoda,205.2
+ORD100839,2025-06-22,,Erkek,İzmir,Elektronik,8300.0,1.0,0.0,Kapıda Ödeme,2.0,4.0,Teslim Edildi,8300.0
+ORD100627,2025-10-09,,Kadın,İstanbul,Giyim,1000.0,2.0,5.0,Kredi Kartı,5.0,4.0,Teslim Edildi,1900.0
+ORD101431,2025-10-11,38.0,Kadın,Bursa,Giyim,175.0,2.0,5.0,Dijital Cüzdan,2.0,4.0,Teslim Edildi,332.5
+ORD100323,2025-06-17,28.0,Kadın,İzmir,Kitap,75.0,1.0,0.0,Kapıda Ödeme,1.0,4.0,Teslim Edildi,75.0
+ORD100824,2025-05-13,23.0,Kadın,Gaziantep,Giyim,303.0,1.0,0.0,Havale/EFT,3.0,5.0,Teslim Edildi,303.0
+ORD101262,2025-01-28,43.0,Kadın,Ankara,Elektronik,3889.0,1.0,20.0,Kredi Kartı,2.0,,İptal,3111.2
+ORD100631,2025-10-06,24.0,Kadın,Gaziantep,Spor,2978.0,1.0,10.0,Kredi Kartı,2.0,2.0,Teslim Edildi,2680.2
+ORD101371,2025-06-02,35.0,Kadın,Eskişehir,Ev & Yaşam,1547.0,1.0,5.0,Kredi Kartı,2.0,,Kargoda,1469.65
+ORD101211,2025-03-17,55.0,Kadın,Gaziantep,Giyim,1524.0,5.0,0.0,Havale/EFT,6.0,5.0,Teslim Edildi,7620.0
+ORD100778,2025-04-14,43.0,Erkek,Adana,kozmetik,582.0,1.0,0.0,Havale/EFT,8.0,,İade,582.0
+ORD101067,2025-09-13,36.0,Kadın,Antalya,Elektronik,7508.0,1.0,25.0,Kredi Kartı,2.0,5.0,Teslim Edildi,5631.0
+ORD100939,2025-12-11,29.0,Kadın, İstanbul ,Spor,969.0,1.0,0.0,Kredi Kartı,2.0,3.0,Teslim Edildi,969.0
+ORD100855,2025-07-22,46.0,Erkek,İzmir,Spor,3785.0,5.0,0.0,Kredi Kartı,2.0,2.0,Teslim Edildi,18925.0
+ORD100437,02/12/2025,60.0,Erkek,İzmir,Kitap,94.0,1.0,10.0,Kredi Kartı,2.0,,İade,84.6
+ORD100119,2025-01-24,28.0,Kadın,Bursa,Elektronik,3751.0,3.0,20.0,Dijital Cüzdan,6.0,5.0,Teslim Edildi,9002.4
+ORD101087,2025-10-27,52.0,Erkek,Adana,Elektronik,7252.0,1.0,20.0,Kredi Kartı,2.0,4.0,Teslim Edildi,5801.6
+ORD101044,2025-08-30,25.0,Kadın,İstanbul,Ev & Yaşam,1320.0,1.0,10.0,Havale/EFT,4.0,5.0,Teslim Edildi,1188.0
+ORD101198,28/06/2025,24.0,Kadın,Ankara,giyim,410 TL,4.0,10.0,havale/eft,9.0,3.0,Teslim Edildi,1476.0
+ORD100790,2025-04-26,36.0,Kadın,İstanbul,Oyuncak,898.0,4.0,20.0,Havale/EFT,6.0,4.0,Teslim Edildi,2873.6
+ORD100341,2025-04-16,18.0,Erkek,Eskişehir,Ev & Yaşam,487.0,1.0,0.0,Havale/EFT,2.0,,İade,487.0
+ORD100815,2025-03-24,24.0,Erkek,Trabzon,Giyim,420.0,2.0,10.0,Kredi Kartı,2.0,3.0,Teslim Edildi,756.0
+ORD100002,2025-09-28,23.0,Erkek,Kayseri,Giyim,126.0,1.0,0.0,Kapida Odeme,3.0,4.0,Teslim Edildi,126.0
+ORD100229,2025-09-21,18.0,Erkek,istanbul,Giyim,907.0,2.0,5.0,Havale/EFT,1.0,5.0,Teslim Edildi,1723.3
+ORD101156,2025-09-21,23.0,Erkek,İstanbul,giyim,1022.0,3.0,10.0,Havale/EFT,3.0,5.0,Teslim Edildi,2759.4
+ORD101483,2025-05-10,22.0,Erkek,Istanbul,Kitap,231.0,5.0,0.0,Havale/EFT,2.0,5.0,Teslim Edildi,1155.0
+ORD100076,2025-02-14,23.0,Erkek,Ankara,Spor,2026 TL,1.0,0.0,Kapıda Ödeme,3.0,5.0,Teslim Edildi,2026.0
+ORD101425,2025-09-10,,Erkek,Ankara,Kitap,84.0,1.0,20.0,Kredi Kartı,2.0,,Kargoda,67.2
+ORD100900,2025-01-06,19.0,Erkek,İzmir,Kitap,"69,00",1.0,0.0,havale/eft,4.0,4.0,Teslim Edildi,69.0
+ORD101244,2025-04-02,,Kadın,Ankara,Giyim,795.0,,5.0,Kredi Kartı,,,İptal,3776.25
+ORD100371,26.07.2025,29.0,Erkek,İstanbul,Ev & Yaşam,6000.0,2.0,0.0,Kredi Kartı,2.0,4.0,Teslim Edildi,12000.0
+ORD100180,2025-12-21,49.0,Erkek,Trabzon,Spor,2075.0,1.0,10.0,Kapıda Ödeme,5.0,5.0,Teslim Edildi,1867.5
+ORD101106,2025-09-04,50.0,Kadın,İstanbul,Kitap,99.0,1.0,15.0,Dijital Cüzdan,4.0,5.0,Teslim Edildi,84.15
+ORD101126,20/07/2025,32.0,Erkek,İzmir,Ev & Yaşam,"1449,00",1.0,5.0,Kapıda Ödeme,3.0,5.0,Teslim Edildi,1376.55
+ORD100941,18/01/2025,38.0,Erkek,Gaziantep,Elektronik,2995.0,1.0,5.0,Havale/EFT,3.0,5.0,Teslim Edildi,2845.25
+ORD100577,2025-03-09,28.0,Erkek,Bursa,Elektronik,8763.0,1.0,15.0,Dijital Cüzdan,2.0,4.0,Teslim Edildi,7448.55
+ORD100819,2025-09-09,27.0,Kadın,İstanbul,Kozmetik,351.0,1.0,0.0,Havale/EFT,13.0,,İptal,351.0
+ORD101125,2025-05-24,18.0,Erkek,İzmir,Ev & Yaşam,2189.0,1.0,0.0,Kapıda Ödeme,3.0,1.0,Teslim Edildi,2189.0
+ORD101153,2025-02-10,32.0,Kadın,İstanbul,Spor,796.0,1.0,20.0,Kredi Kartı,3.0,5.0,Teslim Edildi,636.8
+ORD101326,2025-11-30,20.0,Kadın,Ankara,Ev & Yaşam,1232.0,2.0,0.0,Kredi Kartı,5.0,4.0,Teslim Edildi,2464.0
+ORD100886,11.09.2025,27.0,Erkek,Ankara,Oyuncak,434.0,1.0,10.0,Dijital Cüzdan,3.0,,Kargoda,390.6
+ORD100968,2025-03-30,24.0,Erkek,İzmir,Kitap,164.0,1.0,20.0,Kredi Kartı,3.0,4.0,Teslim Edildi,131.2
+ORD100785,2025-02-19,62.0,Kadın,Ankara,Elektronik,8476 TL,3.0,5.0,Kredi Kartı,3.0,2.0,Teslim Edildi,24156.6
+ORD101180,2025-07-10,,Erkek,Adana,Kozmetik,542 TL,5.0,0.0,Dijital Cüzdan,4.0,5.0,Teslim Edildi,2710.0
+ORD101236,2025-12-02,27.0,Erkek,İstanbul,Elektronik,8726 TL,1.0,0.0,Kredi Kartı,7.0,4.0,Teslim Edildi,8726.0
+ORD100301,2025-04-06,48.0,Kadın,İstanbu,Kitap,82.0,1.0,15.0,Kredi Kartı,2.0,5.0,Teslim Edildi,69.7
+ORD100689,2025-11-15,27.0,Erkek,Izmir,Oyuncak,306.0,1.0,20.0,Havale/EFT,5.0,,İade,244.8
+ORD100812,20.10.2025,48.0,Kadın,Samsun,Giyim,522.0,1.0,0.0,Kredi Kartı,,2.0,Teslim Edildi,522.0
+ORD100236,2025-03-18,34.0,Kadın,İzmir,Kozmetik,191.0,1.0,20.0,Kredi Kartı,2.0,4.0,Teslim Edildi,152.8
+ORD101042,02.08.2025,,Kadın,Antalya,giyim,776.0,2.0,0.0,Kapıda Ödeme,5.0,3.0,Teslim Edildi,1552.0
+ORD100499,2025-07-04,30.0,Erkek,İzmir,Ev & Yaşam,1253.0,3.0,15.0,Kredi Kartı,1.0,,İptal,3195.15
+ORD101274,2025-08-23,28.0,Kadın,İstanbul,Spor,2214.0,1.0,0.0,Kredi Kartı,1.0,5.0,Teslim Edildi,2214.0
+ORD100794,10.07.2025,43.0,Kadın,İstanbul,Giyim,950.0,2.0,0.0,Havale/EFT,3.0,5.0,Teslim Edildi,1900.0
+ORD101174,2025-08-14,,Erkek,İzmir,Kitap,237 TL,1.0,0.0,Kredi Kartı,4.0,,Kargoda,
+ORD100990,23.04.2025,34.0,Erkek,Bursa,Oyuncak,775.0,1.0,10.0,Kredi Kartı,4.0,5.0,Teslim Edildi,697.5
+ORD101054,2025-08-07,,Erkek,,Giyim,846.0,2.0,10.0,Kapıda Ödeme,4.0,2.0,Teslim Edildi,1522.8
+ORD100934,2025-12-02,41.0,Kadın,Adana,Kitap,299.0,1.0,0.0,Kapıda Ödeme,2.0,1.0,Teslim Edildi,299.0
+ORD100387,2025-11-28,18.0,Erkek,Eskişehir,Elektronik,2460.0,1.0,10.0,Kredi Kartı,7.0,3.0,Teslim Edildi,
+ORD100390,2025-12-18,32.0,kadin,Antalya ,Giyim,1037 TL,1.0,0.0,Kredi Kartı,5.0,5.0,Teslim Edildi,1037.0
+ORD100743,2025-08-25,29.0,Erkek,İstanbul,Giyim,347.0,4.0,0.0,KREDİ KARTI,3.0,,İptal,1388.0
+ORD100352,19/08/2025,48.0,Erkek,,Ev & Yaşam,2817.0,5.0,0.0,Kapıda Ödeme,7.0,1.0,Teslim Edildi,14085.0
+ORD100235,04/06/2025,30.0,Kadın,Gaziantep,Spor,750.0,1.0,0.0,Kredi Kartı,,1.0,Teslim Edildi,750.0
+ORD101309,2025-01-22,18.0,Kadın,Eskişehir,Elektronik,3438.0,4.0,10.0,Kredi Kartı,3.0,4.0,Teslim Edildi,12376.8
+ORD100480,2025-08-28,38.0,Erkek,Ankara,Kozmetik,315.0,1.0,0.0,Kredi Kartı,7.0,3.0,Teslim Edildi,315.0
+ORD100567,26.03.2025,28.0,Kadın,İstanbul,Oyuncak,449.0,3.0,5.0,Dijital Cüzdan,2.0,,İptal,1279.65
+ORD101293,2025-10-28,32.0,Kadın,Ankara,Oyuncak,660.0,2.0,5.0,Kredi Kartı,3.0,3.0,Teslim Edildi,1254.0
+ORD101429,2025-04-09,45.0,Erkek,İzmir,Kitap,88.0,2.0,5.0,Kredi Kartı,3.0,,Kargoda,167.2
+ORD101201,2025-09-14,34.0,Erkek,İzmir,Ev&Yaşam,817.0,4.0,20.0,Kapıda Ödeme,3.0,5.0,Teslim Edildi,2614.4
+ORD100120,2025-01-21,,F,Bursa,Giyim,621.0,,0.0,Kredi Kartı,5.0,5.0,Teslim Edildi,
+ORD101323,2025-09-21,41.0,Erkek,Adana,Oyuncak,183.0,2.0,0.0,Kapıda Ödeme,2.0,4.0,Teslim Edildi,366.0
+ORD101024,12.12.2025,26.0,Erkek,Antalya,Kozmetik,704.0,1.0,0.0,Dijital Cüzdan,3.0,4.0,Teslim Edildi,704.0
+ORD100926,03.09.2025,50.0,Erkek,İstanbul,Elektronik,8174 TL,2.0,,Kredi Kartı,1.0,4.0,Teslim Edildi,16348.0
+ORD100515,2025-02-18,30.0,Kadın,İstanbul,Ev & Yaşam,1113.0,1.0,10.0,Havale/EFT,3.0,6.0,Teslim Edildi,1001.7
+ORD100223,02/12/2025,41.0,Kadın,Eskişehir,Ev & Yaşam,6000.0,1.0,20.0,Kredi Kartı,5.0,5.0,Teslim Edildi,4800.0
+ORD101132,2025-05-19,36.0,Erkek,İstanbul,Kozmetik,500.0,3.0,15.0,Kredi Kartı,5.0,5.0,Teslim Edildi,1275.0
+ORD100613,2025-06-14,23.0,Kadın,Samsun,Kitap,288.0,2.0,10.0,Havale/EFT,7.0,5.0,Teslim Edildi,518.4
+ORD100843,2025-07-06,44.0,Kadın,Ankara,Giyim,377.0,1.0,5.0,Kredi Kartı,1.0,5.0,Teslim Edildi,358.15
+ORD100052,2025-12-04,39.0,Kadın,Adana,Giyim,497.0,3.0,0.0,Kredi Kartı,6.0,5.0,Teslim Edildi,1491.0
+ORD101413,04/01/2025,39.0,,Eskişehir,Kitap,64.0,1.0,0.0,Kredi Kartı,3.0,5.0,Teslim Edildi,64.0
+ORD100485,2025-01-22,32.0,Kadın,Ankara,Oyuncak,564.0,3.0,10.0,Kredi Kartı,1.0,,İade,1522.8
+ORD101466,2025-01-15,33.0,Kadın,Ankara,Giyim,304.0,1.0,0.0,KREDİ KARTI,2.0,4.0,Teslim Edildi,304.0
+ORD100818,02/04/2025,35.0,Kadın,Bursa,Ev&Yaşam,1052 TL,4.0,20.0,Kredi Kartı,4.0,5.0,Teslim Edildi,3366.4
+ORD100155,2025-05-31,22.0,Erkek,Antalya,Giyim,713.0,2.0,0.0,Kapıda Ödeme,14.0,1.0,Teslim Edildi,1426.0
+ORD100600,2025-07-24,25.0,Erkek,İzmir,Spor,1606.0,1.0,0.0,Havale/EFT,2.0,5.0,Teslim Edildi,1606.0
+ORD101231,02/09/2025,40.0,Erkek,Bursa,Giyim,568.0,1.0,0.0,Kredi Kartı,2.0,,İptal,568.0
+ORD100248,2025-01-03,35.0,Kadın,Ankara,Ev & Yaşam,626.0,3.0,0.0,Kredi Kartı,9.0,4.0,Teslim Edildi,1878.0
+ORD100761,2025-03-16,33.0,Kadın,İstanbul,Oyuncak,1123.0,1.0,10.0,Kapıda Ödeme,3.0,5.0,Teslim Edildi,1010.7
+ORD101401,2025-08-06,,,İstanbul,Oyuncak,735.0,2.0,15.0,Kredi Kartı,7.0,3.0,Teslim Edildi,1249.5
+ORD100542,2025-01-25,36.0,M,Gaziantep,Kitap,159.0,2.0,5.0,Kredi Kartı,4.0,5.0,Teslim Edildi,302.1
+ORD100793,01.12.2025,,Kadın,İstanbul,Giyim,745.0,2.0,0.0,,3.0,2.0,Teslim Edildi,1490.0
+ORD101116,09.10.2025,24.0,Kadın,İstanbul,Elektronik,6691.0,1.0,20.0,Kapıda Ödeme,1.0,2.0,Teslim Edildi,5352.8
+ORD100628,16.08.2025,38.0,Erkek,İzmir,Elektronik,6904.0,,10.0,Dijital Cüzdan,4.0,4.0,Teslim Edildi,12427.2
+ORD100150,2025-06-24,20.0,Kadın,Gaziantep,giyim,475.0,1.0,0.0,Kapıda Ödeme,5.0,3.0,Teslim Edildi,475.0
+ORD100291,2025-10-24,40.0,Erkek,İstanbul,Giyim,757.0,2.0,10.0,Havale/EFT,3.0,3.0,Teslim Edildi,1362.6
+ORD100381,24/04/2025,19.0,Erkek,Eskişehir,Kitap,211.0,4.0,15.0,Kredi Kartı,2.0,,Kargoda,717.4
+ORD100686,2025-07-07,30.0,Erkek,Ankra,Kozmetik,333.0,,5.0,Kapıda Ödeme,2.0,,İade,316.35
+ORD100897,2025-11-21,42.0,Erkek,İstanbul,elektronik,3610.0,2.0,,Dijital Cüzdan,2.0,4.0,Teslim Edildi,7220.0
+ORD100854,2025-01-16,28.0,Erkek,İstanbul,Ev & Yaşam,"1577,00",1.0,15.0,Havale/EFT,13.0,1.0,Teslim Edildi,1340.45
+ORD101071,2025-08-24,36.0,Erkek,bursa,Ev & Yaşam,3626.0,1.0,0.0,Havale/EFT,2.0,,Kargoda,3626.0
+ORD101336,2025-11-22,18.0,Erkek,İstanbul,Kitap,98.0,1.0,25.0,Kredi Kartı,3.0,3.0,Teslim Edildi,73.5
+ORD101171,02/01/2025,29.0,Erkek,Konya,Ev & Yaşam,1245.0,1.0,10.0,Dijital Cüzdan,3.0,3.0,Teslim Edildi,1120.5
+ORD101298,2025-01-10,35.0,Erkek,Konya,Kitap,"168,00",1.0,0.0,Kredi Kartı,2.0,4.0,Teslim Edildi,168.0
+ORD100891,2025-11-14,44.0,K,Eskişehir,Spor,1067.0,4.0,,Dijital Cüzdan,3.0,,Kargoda,3201.0
+ORD101037,2025-05-20,23.0,Erkek,Ankara,Giyim,"254,00",1.0,5.0,Kapıda Ödeme,3.0,4.0,Teslim Edildi,241.3
+ORD100615,14/04/2025,38.0,Kadın,Konya,Oyuncak,329.0,1.0,0.0,Havale/EFT,4.0,3.0,Teslim Edildi ,329.0
+ORD100154,2025-07-23,31.0,,İstanbul,Oyuncak,302.0,1.0,0.0,Kredi Kartı,1.0,5.0,Teslim Edildi,302.0
+ORD101158,20/04/2025,23.0,Erkek,Ankara,Elektronik,6693.0,1.0,15.0,Kredi Kartı,2.0,2.0,Teslim Edildi,5689.05
+ORD100322,2025-12-24,18.0,Kadın,Ankara,Ev & Yaşam,1888.0,1.0,10.0,Dijital Cüzdan,,5.0,Teslim Edildi,1699.2
+ORD101186,2025-08-30,43.0,Kadın,ankara,Giyim,419.0,3.0,0.0,Kredi Kartı,4.0,4.0,Teslim Edildi,1257.0
+ORD100082,2025-11-21,51.0,Erkek,Gaziantep,Giyim,463.0,1.0,0.0,Kredi Kartı,6.0,4.0,Teslim Edildi,463.0
+ORD100512,2025-12-13,35.0,Kadın,İstanbul,Elektronik,5295.0,5.0,15.0,Kredi Kartı,3.0,,İptal,22503.75
+ORD101170,2025-04-01,30.0,Kadın,Ankara,kitap,334.0,3.0,0.0,Kredi Kartı,,4.0,Teslim Edildi,1002.0
+ORD100929,30.04.2025,42.0,Kadın,Konya,Spor,639.0,2.0,25.0,Havale/EFT,1.0,,Kargoda,958.5
+ORD101386,2025-08-31,,Kadın,Konya,Elektronik,25000.0,1.0,0.0,Havale/EFT,4.0,5.0,Teslim Edildi,25000.0
+ORD100010,2025-10-02,27.0,Kadın,Ankara,Elektronik,5409.0,1.0,0.0,Kredi Kartı,2.0,4.0,Teslim Edildi,5409.0
+ORD100831,2025-06-29,18.0,Erkek,İzmir,Giyim,625.0,3.0,15.0,Kredi Kartı,1.0,3.0,Teslim Edildi,1593.75
+ORD100032,2025-10-09,29.0,Kadın,Ankara,Ev & Yaşam,589.0,1.0,0.0,Kredi Kartı,,4.0,Teslim Edildi,589.0
+ORD100413,2025-10-16,35.0,Erkek,Trabzon,Ev & Yaşam,1793.0,1.0,25.0,Havale/EFT,6.0,5.0,Teslim Edildi,1344.75
+ORD100580,2025-09-30,42.0,Erkek,İzmir,Giyim,1239.0,2.0,0.0,Kapıda Ödeme,4.0,,İptal,2478.0
+ORD101188,2025-08-11,38.0,Erkek,İstanbul,Giyim,1009.0,3.0,10.0,,5.0,4.0,Teslim Edildi,2724.3
+ORD101459,2025-10-31,,Erkek,Ankara,Kozmetik,205.0,1.0,0.0,Kredi Kartı,4.0,2.0,Teslim Edildi,205.0
+ORD100614,2025-05-31,27.0,Erkek,Ankara,Elektronik,12103.0,1.0,5.0,Havale/EFT,4.0,3.0,Teslim Edildi,11497.85
+ORD101045,2025-03-25,29.0,Kadın, Ankara,Giyim,1016.0,1.0,0.0,Kredi Kartı,3.0,1.0,Teslim Edildi,1016.0
+ORD101014,2025-09-01,29.0,Kadın,ankara,Giyim,199.0,1.0,15.0,Kredi Kartı,4.0,5.0,Teslim Edildi,169.15
+ORD100089,2025-01-13,42.0,Kadın,İzmir,Elektronik,8209.0,3.0,10.0,Havale/EFT,3.0,3.0,Teslim Edildi,22164.3
+ORD101304,2025-06-17,18.0,,Gaziantep,Elektronik,7387.0,1.0,0.0,Dijital Cüzdan,2.0,3.0,Teslim Edildi,7387.0
+ORD100601,2025-05-03,41.0,Erkek,Adana,Elektronik,8558.0,1.0,0.0,Kapıda Ödeme,4.0,3.0,Teslim Edildi,8558.0
+ORD100133,2025-11-01,26.0,Kadın,Ankara,Kitap,128.0,1.0,10.0,Kredi Kartı,3.0,4.0,Teslim Edildi,115.2
+ORD100555,2025-09-10,49.0,Erkek,İstanbul,Ev&Yaşam,1622 TL,1.0,10.0,Kredi Kartı,2.0,5.0,Teslim Edildi,1459.8
+ORD101031,2025-11-03,18.0,Kadın,Konya,Kitap,95.0,1.0,0.0,Kredi Kartı,2.0,5.0,Teslim Edildi,95.0
+ORD101259,2025-10-22,26.0,Kadın,Samsun,Ev&Yaşam,2173.0,1.0,0.0,Kredi Kartı,2.0,,İade,2173.0
+ORD100320,2025-08-10,33.0,Erkek,Trabzon,Oyuncak,928.0,2.0,15.0,Kredi Kartı,,,Kargoda,1577.6
+ORD101354,2025-01-15,41.0,Kadın,Kayseri,Spor,864.0,1.0,0.0,Dijital Cüzdan,2.0,3.0,Teslim Edildi,864.0
+ORD101331,2025-12-24,20.0,Erkek,İzmir,Ev & Yaşam,1028.0,1.0,5.0,Kredi Kartı,4.0,5.0,Teslim Edildi,976.6
+ORD100634,2025-10-13,33.0,Erkek,İstanbul,Ev & Yaşam,753.0,2.0,15.0,Dijital Cüzdan,8.0,3.0,Teslim Edildi,1280.1
+ORD100552,2025-11-20,33.0,Kadın,İstanbul,Ev & Yaşam,2942.0,1.0,0.0,Kredi Kartı,7.0,5.0,Teslim Edildi,2942.0
+ORD101055,2025-06-09,34.0,Erkek,Antalya,Kitap,226.0,1.0,15.0,Dijital Cüzdan,3.0,3.0,Teslim Edildi,192.1
+ORD101195,17.10.2025,28.0,Erkek,İstanbul,Elektronik,"5673,00",2.0,5.0,Kredi Kartı,6.0,4.0,Teslim Edildi,10778.7
+ORD100796,2025-08-23,21.0,Erkek,İstanbul,Spor,1508.0,1.0,10.0,Kredi Kartı,1.0,4.0,Teslim Edildi,1357.2
+ORD101279,2025-06-09,,Kadın,Bursa,Elektronik,8993.0,1.0,10.0,Havale/EFT,7.0,4.0,Teslim Edildi,8093.7
+ORD101361,2025-11-03,23.0,Erkek,Ankara,ev & yaşam,1608.0,1.0,15.0,Kredi Kartı,4.0,1.0,Teslim Edildi,1366.8
+ORD100174,2025-12-27,27.0,Kadın,İstanbul,Spor,1407.0,1.0,0.0,Kapıda Ödeme,2.0,3.0,Teslim Edildi,1407.0
+ORD100766,2025-02-13,32.0,Kadın,İstanbul,Spor,623.0,1.0,10.0,Kredi Kartı,4.0,1.0,Teslim Edildi,560.7
+ORD100245,2025-12-06,31.0,Kadın,Kayseri,Kitap,160.0,4.0,15.0,Kredi Kartı,2.0,3.0,Teslim Edildi,544.0
+ORD101080,2025-12-09,,Kadın,İstanbul,Elektronik,18134 TL,3.0,0.0,Kredi Kartı,3.0,5.0,Teslim Edildi,54402.0
+ORD101330,2025-06-25,47.0,Kadın,Adana,Giyim,1094.0,2.0,25.0,Kredi Kartı,1.0,,İptal,1641.0
+ORD100145,2025-08-08,30.0,Kadın,İstanbul,Ev & Yaşam,722.0,2.0,0.0,Dijital Cüzdan,3.0,1.0,Teslim Edildi,1444.0
+ORD100090,2025-02-12,49.0,Kadın,İstanbul,Elektronik,4083.0,1.0,10.0,Havale/EFT,365.0,4.0,Teslim Edildi,3674.7
+ORD100682,2025-04-03,,Kadın,İstanbul,Kozmetik,654.0,1.0,0.0,Kapıda Ödeme,3.0,,İptal,654.0
+ORD100310,2025-11-17,36.0,Kadın,Izmir,Giyim,759.0,2.0,0.0,Kredi Kartı,6.0,,İade,1518.0
+ORD100093,31/01/2025,36.0,Erkek,Ankara,Giyim,1011.0,1.0,5.0,Kredi Kartı,5.0,,İptal,960.45
+ORD101428,2025-06-09,24.0,Kadın,Adana,Giyim,797.0,1.0,25.0,Kredi Kartı,3.0,5.0,Teslim Edildi,597.75
+ORD100924,27/03/2025,,Kadın,İstanbul,Kozmetik,392.0,1.0,15.0,Kapıda Ödeme,4.0,,İptal,333.2
+ORD101297,09.05.2025,27.0,Kadın,,Giyim,1306.0,1.0,0.0,Kapıda Ödeme,2.0,5.0,Teslim Edildi,1306.0
+ORD101035,2025-02-28,40.0,Erkek,Antalya,Kitap,76.0,1.0,0.0,Kredi Kartı,2.0,5.0,Teslim Edildi,76.0
+ORD100243,2025-01-02,49.0,Erkek,İzmir,Oyuncak,873.0,1.0,0.0,Dijital Cüzdan,2.0,3.0,Teslim Edildi,873.0
+ORD101111,2025-06-08,31.0,Kadın,Ankara,Kozmetik,219.0,1.0,20.0,Kredi Kartı,4.0,5.0,Teslim Edildi,175.2
+ORD100214,2025-04-07,999.0,Erkek,Konya,Giyim,607.0,1.0,0.0,Kredi Kartı,1.0,3.0,Teslim Edildi,607.0
+ORD100998,19/06/2025,42.0,Kadın,Samsun,kozmetik,614.0,2.0,0.0,Dijital Cüzdan,3.0,,Kargoda,1228.0
+ORD100853,2025-04-08,28.0,Kadın,,Ev & Yaşam,1262.0,1.0,0.0,Kapıda Ödeme,5.0,4.0,Teslim Edildi,1262.0
+ORD100425,2025-05-19,30.0,Kadın,Gaziantep,Elektronik,3498.0,1.0,0.0,Kredi Kartı,1.0,2.0,Teslim Edildi,3498.0
+ORD101295,2025-03-23,23.0,Erkek,Ankara,Ev & Yaşam,1030.0,1.0,5.0,Kredi Kartı,7.0,2.0,Teslim Edildi,978.5
+ORD101142,2025-07-19,24.0,Kadın,Gaziantep,Ev & Yaşam,937.0,1.0,0.0,Kredi Kartı,2.0,4.0,Teslim Edildi,937.0
+ORD101143,2025-02-09,28.0,Erkek,Gaziantep,Kozmetik,81.0,3.0,15.0,Kredi Kartı,13.0,1.0,Teslim Edildi,206.55
+ORD100226,2025-10-07,40.0,Kadın,İstanbul,Giyim,428 TL,1.0,20.0,Kredi Kartı,1.0,4.0,Teslim Edildi,342.4
+ORD101252,2025-10-29,32.0,Kadın,İstanbul,Kozmetik,491.0,1.0,10.0,Kredi Kartı,,4.0,Teslim Edildi,441.9
+ORD100000,2025-03-05,,Erkek,Adana,Kitap,207.0,3.0,0.0,Kapida Odeme,1.0,4.0,Teslim Edildi,621.0
+ORD100401,02.09.2025,35.0,Kadın,,Elektronik,6671.0,2.0,10.0,Kapıda Ödeme,3.0,5.0,Teslim Edildi,12007.8
+ORD101103,2025-11-12,39.0,Erkek,,Spor,4863.0,1.0,10.0,Kapıda Ödeme,1.0,5.0,Teslim Edildi,4376.7
+ORD100084,2025-02-09,50.0,Erkek,İstanbul,kitap,207.0,4.0,0.0,Kapıda Ödeme,3.0,5.0,Teslim Edildi,828.0
+ORD100162,2025-07-14,34.0,K,İstanbul,Spor,658 TL,2.0,10.0,Kredi Kartı,2.0,5.0,Teslim Edildi,1184.4
+ORD100114,2025-03-06,20.0,Kadın,İstanbul,Kozmetik,534.0,3.0,5.0,Kredi Kartı,4.0,,İptal,1521.9
+ORD100670,2025-04-24,45.0,Kadın,İstanbul,Giyim,1559.0,4.0,0.0,Dijital Cüzdan,4.0,5.0,Teslim Edildi,6236.0
+ORD101172,2025-01-06,19.0,Erkek,İstanbu,Giyim,1035.0,2.0,10.0,Kapıda Ödeme,2.0,,İade,1863.0
+ORD100889,2025-06-19,27.0,Erkek,Antalya,Elektronik,999999,4.0,0.0,Dijital Cüzdan,3.0,4.0,Teslim Edildi,24832.0
+ORD100625,09.09.2025,,Erkek,Ankara,Giyim,921.0,1.0,5.0,Kapıda Ödeme,4.0,4.0,Teslim Edildi,874.95
+ORD101264,2025-11-20,49.0,Kadın,Bursa,Elektronik,2412.0,2.0,0.0,Havale/EFT,4.0,1.0,Teslim Edildi,4824.0
+ORD100952,2025-03-17,40.0,Kadın,İstanbul,Kitap,114 TL,2.0,0.0,Havale/EFT,2.0,,İade,228.0
+ORD100807,2025-06-30,39.0,Erkek,İstanbul,Ev & Yaşam,593.0,1.0,0.0,Kredi Kartı,2.0,5.0,Teslim Edildi,593.0
+ORD100258,2025-08-22,29.0,Kadın,istanbul,Kozmetik,238.0,1.0,20.0,Kredi Kartı,7.0,2.0,Teslim Edildi,190.4
+ORD100624,2025-09-27,18.0,Kadın,Samsun,Giyim,831.0,4.0,5.0,Kredi Kartı,1.0,2.0,Teslim Edildi,3157.8
+ORD100826,2025-02-11,45.0,Erkek,Bursa,Giyim,223.0,4.0,0.0,Kredi Kartı,,5.0,Teslim Edildi,892.0
+ORD100234,2025-11-04,21.0,Kadın,Eskişehir,Kozmetik,"269,00",1.0,15.0,Havale/EFT,3.0,4.0,Teslim Edildi,228.65
+ORD100135,06/06/2025,33.0,Erkek,İstanbul,giyim,2260.0,1.0,,Kredi Kartı,4.0,1.0,Teslim Edildi,2260.0
+ORD100616,2025-11-17,,Erkek,Konya,Giyim,"914,00",1.0,5.0,Kredi Kartı,2.0,1.0,Teslim Edildi,868.3
+ORD100836,2025-12-26,37.0,Erkek,Adana,Kozmetik,612.0,1.0,20.0,Havale/EFT,,5.0,Teslim Edildi,489.6
+ORD100842,2025-10-23,32.0,Kadın,İzmir,Spor,741.0,3.0,,Havale,4.0,4.0,Teslim Edildi,1889.55
+ORD100959,2025-09-25,47.0,,İzmir,ev & yaşam,378.0,5.0,15.0,Kredi Kartı,3.0,5.0,Teslim Edildi,1606.5
+ORD100592,2025-06-19,23.0,Erkek,Ankara,Ev & Yaşam,3940.0,5.0,25.0,Kredi Kartı,,5.0,Teslim Edildi,14775.0
+ORD100343,2025-01-12,32.0,Kadın,Bursa,Oyuncak,926.0,1.0,0.0,Kredi Kartı,6.0,3.0,Teslim Edildi,926.0
+ORD101268,2025-03-31,20.0,Kadın,İzmir,Kozmetik,118.0,2.0,5.0,Kredi Kartı,3.0,5.0,Teslim Edildi,224.2
+ORD100293,2025-08-30,41.0,Erkek,İstanbul,kitap,64.0,1.0,0.0,Dijital Cüzdan,4.0,,İade,64.0
+ORD100364,2025-07-17,22.0,Erkek,Antalya,Kitap,106.0,1.0,5.0,Kredi Kartı,6.0,4.0,Teslim Edildi,100.7
+ORD100178,2025-07-05,38.0,K,Trabzon,Kozmetik,809.0,1.0,10.0,Dijital Cüzdan,3.0,,İptal,728.1
+ORD100659,07.06.2025,5.0,Kadın,ANKARA,Elektronik,19004.0,1.0,10.0,Dijital Cüzdan,3.0,,İade,17103.6
+ORD100996,2025-07-05,27.0,Erkek,Antalya,Ev ve Yaşam,977.0,1.0,5.0,Kredi Kartı,4.0,5.0,Teslim Edildi,928.15
+ORD100014,2025-10-13,21.0,Erkek,İzmir,Kozmetik,503 TL,2.0,15.0,Dijital Cüzdan,2.0,3.0,Teslim Edildi,855.1
+ORD101110,2025-05-29,23.0,,İstanbul,Kozmetik,164.0,1.0,5.0,Kredi Kartı,4.0,,İptal,155.8
+ORD100165,2025-01-01,30.0,Kadın,Ankara,Kozmetik,1305.0,1.0,0.0,Kredi Kartı,3.0,2.0,Teslim Edildi,1305.0
+ORD101442,2025-04-14,24.0,Erkek,istanbul,Kozmetik,104.0,2.0,10.0,Kredi Kartı,2.0,5.0,Teslim Edildi,187.2
+ORD100059,2025-06-27,39.0,Kadın,İstanbul,Kozmetik,376.0,1.0,0.0,Kredi Kartı,1.0,3.0,Teslim Edildi,376.0
+ORD100709,2025-08-17,24.0,Kadın,İzmir,Elektronik,6110.0,1.0,5.0,Kredi Kartı,3.0,5.0,Teslim Edildi,5804.5
+ORD100676,2025-08-23,37.0,Erkek,Trabzon,Giyim,635.0,4.0,0.0,Kredi Kartı,2.0,,İptal,2540.0
+ORD100780,2025-03-26,34.0,Kadın,İstanbul,Ev & Yaşam,1614.0,4.0,15.0,Havale/EFT,3.0,1.0,Teslim Edildi,5487.6
+ORD100424,2025-03-29,54.0,Kadın,Bursa,Giyim,475.0,1.0,0.0,Kredi Kartı,4.0,,İptal,475.0
+ORD100292,14.08.2025,28.0,Erkek,Eskişehir,Giyim,456.0,4.0,5.0,Kredi Kartı,1.0,,İade,1732.8
+ORD101065,2025-11-24,27.0,Kadın,Samsun,Giyim,440.0,3.0,5.0,Kredi Kartı,4.0,4.0,Teslim Edildi,1254.0
+ORD100053,2025-05-27,22.0,Erkek,Antalya,giyim,738.0,1.0,5.0,Kredi Kartı,3.0,,İade,701.1
+ORD100329,2025-07-01,48.0,Erkek,Ankara,Ev & Yaşam,1875.0,1.0,20.0,Kapıda Ödeme,2.0,5.0,Teslim Edildi,1500.0
+ORD100429,2025-03-16,37.0,Erkek,Gaziantep,Ev & Yaşam,1750.0,1.0,,Havale/EFT,4.0,5.0,Teslim Edildi,1487.5
+ORD101012,2025-09-19,18.0,Erkek,İzmir,Elektronik,6257.0,1.0,20.0,Kredi Kartı,1.0,3.0,Teslim Edildi,5005.6
+ORD100079,2025-08-17,31.0,Erkek,Adana,Kozmetik,303.0,1.0,25.0,Havale/EFT,4.0,4.0,Teslim Edildi,227.25
+ORD101052,2025-07-13,46.0,Kadın,İstanbul,Kitap,76.0,2.0,,Kredi Kartı,2.0,3.0,Teslim Edildi,121.6
+ORD100937,2025-01-15,32.0,Erkek,İstanbul,Kitap,111.0,2.0,25.0,Kredi Kartı,5.0,4.0,Teslim Edildi,166.5
+ORD100834,2025-04-07,18.0,Erkek,Konya,Ev & Yaşam,2009 TL,5.0,0.0,Kredi Kartı,1.0,4.0,Teslim Edildi,10045.0
+ORD100749,2025-10-04,47.0,Kadın,Gaziantep,Giyim,706.0,2.0,10.0,Kredi Kartı,3.0,,İptal,1270.8
+ORD100890,2025-12-28,26.0,Erkek,Ankara,Kitap,97.0,3.0,15.0,kredi kartı,2.0,4.0,Teslim Edildi,247.35
+ORD100254,12/04/2025,33.0,Kadın,İstanbul,Giyim,421.0,1.0,20.0,Kredi Kartı,3.0,,İptal,336.8
+ORD101328,2025-04-20,34.0,K,İstanbul,Kozmetik,763.0,1.0,0.0,Dijital Cüzdan,3.0,,İptal,763.0
+ORD100075,2025-10-23,,Erkek,Ankara,Giyim,553.0,2.0,20.0,Kredi Kartı,4.0,1.0,Teslim Edildi,884.8
+ORD101108,2025-09-29,49.0,Kadın,Samsun,Kitap,100.0,1.0,5.0,Dijital Cüzdan,4.0,5.0,Teslim Edildi,95.0
+ORD100136,19.11.2025,39.0,Kadın,Eskişehir,Giyim,391.0,1.0,0.0,Kredi Kartı,2.0,5.0,Teslim Edildi,391.0
+ORD101135,2025-09-25,37.0,Kadın,Ankara,Ev & Yaşam,1453.0,1.0,0.0,Kapıda Ödeme,10.0,5.0,Teslim Edildi,1453.0
+ORD100852,2025-09-14,38.0,Erkek,Kayseri,Giyim,313.0,4.0,10.0,Kredi Kartı,6.0,4.0,Teslim Edildi,1126.8
+ORD101202,2025-04-30,44.0,Kadın,Gaziantep,Giyim,451.0,1.0,0.0,Kredi Kartı,3.0,,Kargoda,451.0
+ORD100723,2025-07-23,5.0,Kadın,Eskişehir,Elektronik,5609.0,2.0,,Kapıda Ödeme,2.0,1.0,Teslim Edildi,11218.0
+ORD100859,2025-04-02,18.0,Erkek,İzmir,Elektronik,5151.0,0.0,20.0,Kredi Kartı,6.0,5.0,Teslim Edildi,4120.8
+ORD100969,2025-06-13,22.0,Kadın,İstanbul,Giyim,261.0,1.0,10.0,Kredi Kartı,4.0,4.0,Teslim Edildi,234.9
+ORD100496,13/03/2025,33.0,Erkek,Ankara,Giyim,1046.0,1.0,0.0,Kredi Kartı,4.0,4.0,Teslim Edildi,1046.0
+ORD100950,2025-10-12,40.0,Erkek,izmir,kitap,231.0,1.0,10.0,Dijital Cüzdan,2.0,5.0,Teslim Edildi,207.9
+ORD100805,2025-07-29,,Kadın,İstanbul,giyim,434.0,3.0,0.0,Kapıda Ödeme,5.0,3.0,Teslim Edildi,1302.0
+ORD100129,2025-03-14,34.0,Kadın,Bursa,Giyim,2500.0,3.0,0.0,Kredi Kartı,5.0,3.0,Teslim Edildi,7500.0
+ORD100337,2025-09-05,31.0,Kadın,Konya,Ev & Yaşam,2942.0,1.0,15.0,Kredi Kartı,5.0,4.0,Teslim Edildi,2500.7
+ORD100292,14.08.2025,28.0,Erkek,Eskişehir,Giyim,456.0,4.0,5.0,Kredi Kartı,1.0,,İade,1732.8
+ORD100608,2025-12-30,39.0,Erkek,Konya,Giyim,803.0,3.0,0.0,Havale/EFT,7.0,5.0,Teslim Edildi,2409.0
+ORD101148,2025-05-31,20.0,,İzmir,Kitap,184.0,1.0,10.0,Kapıda Ödeme,4.0,,İptal,165.6
+ORD100195,2025-05-01,36.0,Erkek,İstanbul,Ev ve Yaşam,994.0,1.0,5.0,Havale/EFT,4.0,3.0,Teslim Edildi,944.3
+ORD100926,03.09.2025,50.0,Erkek,İstanbul,Elektronik,8174 TL,2.0,,Kredi Kartı,1.0,4.0,Teslim Edildi,16348.0
+ORD100909,31/08/2025,40.0,Erkek,ankara,Oyuncak,621.0,3.0,10.0,Kredi Kartı,4.0,2.0,Teslim Edildi,1676.7
+ORD100584,2025-01-25,35.0,Kadın,Trabzon,Kitap,106.0,1.0,10.0,Kapıda Ödeme,,,Kargoda,95.4
+ORD100103,2025-05-08,28.0,Kadın,Samsun,kozmetik,424.0,1.0,5.0,Havale/EFT,2.0,1.0,Teslim Edildi,402.8
+ORD101419,11/08/2025,37.0,Kadın,Samsun,Spor,1371.0,1.0,5.0,Kapıda Ödeme,2.0,,İade,1302.45
+ORD101433,2025-11-29,36.0,Kadın,İstanbul,Kozmetik,510.0,1.0,15.0,Kredi Kartı,3.0,3.0,Teslim Edildi,433.5
+ORD100719,2025-10-17,,Erkek,Eskişehir,Giyim,"1085,00",2.0,10.0,Kapıda Ödeme,3.0,3.0,Teslim Edildi,1953.0
+ORD100884,04/06/2025,33.0,Kadın,İstanbul,Elektronik,"7200,00",1.0,-10.0,Havale/EFT,2.0,10.0,Teslim Edildi,7200.0
+ORD100776,2025-11-30,34.0,Erkek,Bursa,Ev & Yaşam,1301.0,2.0,10.0,Kredi Kartı,4.0,4.0,Teslim Edildi,2341.8
+ORD100849,2025-09-27,35.0,Erkek,Samsun,Elektronik,3658.0,1.0,20.0,Kapıda Ödeme,,2.0,Teslim Edildi,2926.4
+ORD100894,2025-01-02,36.0,Kadın,Adana,Kitap,126.0,1.0,20.0,Dijital Cüzdan,3.0,,Kargoda,100.8
+ORD100227,2025-10-21,31.0,Erkek,İzmir,Kozmetik,378.0,1.0,5.0,Kapıda Ödeme,3.0,2.0,Teslim Edildi,359.1
+ORD101444,2025-11-24,39.0,Kadın,İstanbul,Giyim,600.0,1.0,10.0,Kredi Kartı,4.0,4.0,Teslim Edildi,540.0
+ORD100126,2025-07-15,,Kadın,Ankara,Giyim,538 TL,1.0,5.0,Kredi Kartı,2.0,,Kargoda,511.1
+ORD100405,2025-07-26,,Kadın,Kayseri,Ev & Yaşam,805.0,1.0,15.0,Havale/EFT,8.0,4.0,Teslim Edildi,684.25
+ORD100775,2025-01-30,21.0,Kadın,Kayseri,elektronik,5923.0,1.0,0.0,Kredi Kartı,6.0,,İptal,5923.0
+ORD100821,2025-06-21,25.0,Kadın,Bursa,Elektronik,5627.0,1.0,10.0,Kredi Kartı,7.0,4.0,Teslim Edildi,5064.3
+ORD100711,2025-04-27,35.0,,Antalya,Ev & Yaşam,1304.0,1.0,0.0,Dijital Cüzdan,4.0,3.0,Teslim Edildi,1304.0
+ORD101448,2025-04-08,23.0,Erkek,Bursa,Oyuncak,627.0,1.0,5.0,Dijital Cüzdan,6.0,5.0,Teslim Edildi,595.65
+ORD101060,2025-10-06,27.0,Kadın,Eskişehir,Kitap,73.0,1.0,0.0,Kapıda Ödeme,2.0,4.0,Teslim Edildi,73.0
+ORD101163,31.03.2025,32.0,Kadın,,Giyim,904.0,3.0,5.0,Kredi Kartı,2.0,,İptal,2576.4
+ORD100303,2025-08-16,32.0,Kadın,İzmir,Kitap,212.0,3.0,20.0,Kredi Kartı,5.0,5.0,Teslim Edildi,508.8
+ORD100267,2025-12-25,33.0,Kadın,İstanbul,Elektronik,4572.0,3.0,0.0,Kredi Kartı,4.0,4.0,Teslim Edildi,13716.0
+ORD100545,2025-09-16,34.0,Kadın,İzmir,Elektronik,12767 TL,1.0,5.0,Kapıda Ödeme,6.0,,Kargoda,12128.65
+ORD100212,19/06/2025,36.0,Kadın,İstanbul,oyuncak,650.0,1.0,0.0,Dijital Cüzdan,5.0,5.0,Teslim Edildi,650.0
+ORD100896,2025-09-26,33.0,Erkek,İstanbul,Giyim,331.0,1.0,0.0,,1.0,1.0,Teslim Edildi,331.0
+ORD101222,2025-12-09,18.0,Erkek,Trabzon,Giyim,465.0,1.0,10.0,Kredi Kartı,7.0,5.0,Teslim Edildi,418.5
+ORD100916,02.02.2025,39.0,Kadın,İstanbul,Giyim,400.0,1.0,0.0,Kapıda Ödeme,2.0,5.0,Teslim Edildi,400.0
+ORD100675,2025-04-14,25.0,Kadın,,Ev & Yaşam,2465.0,5.0,5.0,Kredi Kartı,9.0,,Kargoda,11708.75
+ORD100814,2025-11-08,42.0,Erkek,İstanbul,Giyim,1115 TL,2.0,10.0,Kredi Kartı,2.0,4.0,Teslim Edildi,2007.0
+ORD100342,04.12.2025,51.0,Kadın,Gaziantep,Elektronik,"3270,00",1.0,15.0,Havale/EFT,4.0,4.0,Teslim Edildi,2779.5
+ORD100549,2025-11-05,20.0,Kadın,Ankara,Giyim,1167.0,2.0,10.0,Kredi Kartı,1.0,,Kargoda,2100.6
+ORD101214,2025-09-26,40.0,Kadın,İstanbul,Kozmetik,1291.0,1.0,5.0,Kapıda Ödeme,1.0,5.0,Teslim Edildi,1226.45
+ORD100966,2025-01-24,29.0,Erkek,Eskişehir,Kozmetik,"473,00",2.0,10.0,Dijital Cüzdan,2.0,5.0,Teslim Edildi,851.4
+ORD101230,18/08/2025,40.0,Erkek,İstanbul,Elektronik,2877.0,2.0,0.0,Kredi Kartı,2.0,5.0,Teslim Edildi,5754.0
+ORD100295,2025-03-14,18.0,Kadın,Trabzon,Giyim,940.0,2.0,10.0,Kredi Kartı,1.0,5.0,Teslim Edildi,
+ORD100695,2025-03-05,29.0,Kadın,İzmir,Kozmetik,814.0,1.0,25.0,KREDİ KARTI,5.0,4.0,Teslim Edildi,610.5
+ORD100073,2025-03-08,22.0,Erkek,İstanbul,Kozmetik,119.0,3.0,0.0,Havale/EFT,3.0,3.0,Teslim Edildi ,357.0
+ORD100605,2025-09-18,26.0,Erkek,Adana,Spor,2182 TL,1.0,10.0,Kapida Odeme,6.0,4.0,Teslim Edildi,1963.8
+ORD100104,2025-01-13,,Kadın,Adana,Giyim,614.0,1.0,0.0,KREDİ KARTI,2.0,,İade,614.0
+ORD100645,2025-06-22,40.0,Erkek,Kayseri,Oyuncak,727.0,1.0,10.0,Havale/EFT,1.0,1.0,Teslim Edildi,654.3
+ORD100774,2025-04-05,38.0,Erkek,İstanbul,Kozmetik,558.0,1.0,10.0,Kredi Kartı,5.0,4.0,Teslim Edildi,502.2
+ORD101040,13/09/2025,36.0,Erkek,İstanbul,Ev & Yaşam,4266.0,2.0,5.0,Kredi Kartı,3.0,4.0,Teslim Edildi,8105.4
+ORD100439,2025-08-26,49.0,Kadın,Antalya,Elektronik,2658 TL,1.0,5.0,Kredi Kartı,6.0,5.0,Teslim Edildi,2525.1
+ORD101019,2025-01-13,30.0,Kadın,İzmir,Giyim,625.0,1.0,5.0,Kredi Kartı,4.0,3.0,Teslim Edildi,593.75
+ORD100091,2025-07-29,46.0,Erkek,Antalya,Elektronik,5823.0,1.0,15.0,Havale/EFT,5.0,4.0,Teslim Edildi,4949.55
+ORD101112,2025-04-23,33.0,Erkek,Bursa,Ev & Yaşam,1406.0,1.0,15.0,Kredi Kartı,3.0,4.0,Teslim Edildi,1195.1
+ORD101345,27/02/2025,48.0,Kadın,Bursa,Kitap,88.0,2.0,20.0,Kapıda Ödeme,5.0,,Kargoda,140.8
+ORD100908,2025-08-27,38.0,Kadın,İstanbul,Giyim,"617,00",1.0,25.0,Kredi Kartı,2.0,5.0,Teslim Edildi,462.75
+ORD100102,2025-11-07,45.0,Kadın,İstanbul,Kitap,147.0,1.0,15.0,Dijital Cüzdan,1.0,,İptal ,124.95
+ORD100238,2025-07-20,50.0,Kadın,İstanbul,Ev & Yaşam,2324.0,1.0,5.0,Kredi Kartı,2.0,5.0,Teslim Edildi,2207.8
+ORD101308,2025-10-10,26.0,Erkek,,elektronik,3877.0,3.0,20.0,Dijital Cüzdan,1.0,3.0,Teslim Edildi,9304.8
+ORD100942,2025-09-06,28.0,Erkek,İstanbul,Giyim,827.0,5.0,0.0,,1.0,4.0,Teslim Edildi,4135.0
+ORD101270,2025-08-22,40.0,Erkek,Samsun,Elektronik,23015.0,3.0,0.0,Havale/EFT,4.0,5.0,Teslim Edildi,69045.0
+ORD100938,25.11.2025,49.0,Kadın,Trabzon,Ev & Yaşam,831.0,1.0,0.0,Kredi Kartı,3.0,5.0,Teslim Edildi,
+ORD101181,01.08.2025,40.0,Kadın, İstanbul ,Kozmetik,240.0,1.0,0.0,Kredi Kartı,2.0,,Kargoda,240.0
+ORD100005,2025-06-05,,Erkek,Samsun,Ev & Yaşam,1209.0,5.0,20.0,Kapıda Ödeme,2.0,5.0,Teslim Edildi,4836.0
+ORD101393,2025-10-18,35.0,Erkek,İstanbul,Kitap,206.0,5.0,0.0,Kredi Kartı,7.0,1.0,Teslim Edildi,1030.0
+ORD100965,2025-04-21,45.0,Kadın,,Spor,887.0,1.0,5.0,,2.0,5.0,Teslim Edildi,842.65
+ORD100018,29/10/2025,,Erkek,Gaziantep,elektronik,"10145,00",2.0,0.0,Dijital Cüzdan,8.0,5.0,Teslim Edildi,20290.0
+ORD100121,2025-07-16,20.0,,Antalya ,Ev & Yaşam,1173.0,1.0,0.0,Kredi Kartı,2.0,4.0,Teslim Edildi,1173.0
+ORD100661,2025-03-17,25.0,Erkek,Kayseri,Giyim,519.0,2.0,5.0,Kredi Kartı,5.0,3.0,Teslim Edildi,986.1
+ORD101296,2025-04-27,29.0,K,İstanbul,Kitap,189.0,2.0,5.0,,5.0,3.0,Teslim Edildi,359.1
+ORD100274,2025-10-14,,Kadın,Antalya,Kitap,133.0,2.0,5.0,Kredi Kartı,5.0,,İptal,252.7
+ORD100433,2025-05-11,39.0,Kadın,Gaziantep,Kozmetik,397 TL,2.0,25.0,Kapıda Ödeme,1.0,4.0,Teslim Edildi,595.5
+ORD100811,02/11/2025,27.0,Erkek,İstanbul,Elektronik,25000.0,2.0,10.0,Kredi Kartı,8.0,3.0,Teslim Edildi,45000.0
+ORD101434,25/06/2025,40.0,Erkek,İstanbul,kitap,99.0,1.0,15.0,Havale/EFT,3.0,4.0,Teslim Edildi,84.15
+ORD101449,2025-08-04,40.0,Erkek,İstanbul,Kozmetik,519.0,1.0,0.0,Kredi Kartı,1.0,,İade,519.0
+ORD100181,2025-01-02,29.0,Erkek,Trabzon,Kozmetik,463.0,1.0,5.0,Kredi Kartı,5.0,,İptal,439.85
+ORD100184,14/01/2025,40.0,Kadın,Adana,Elektronik,5883.0,1.0,15.0,Kredi Kartı,2.0,5.0,Teslim Edildi,5000.55
+ORD100406,2025-12-19,49.0,Erkek,Ankara,Ev & Yaşam,579.0,5.0,0.0,Dijital Cüzdan,3.0,5.0,Teslim Edildi,2895.0
+ORD100865,2025-11-13,30.0,Kadın,Trabzon,kitap,182.0,1.0,5.0,Kapıda Ödeme,120.0,5.0,Teslim Edildi,172.9
+ORD100520,2025-12-08,38.0,Kadın,Kayseri,Kitap,170.0,1.0,0.0,Kredi Kartı,1.0,3.0,Teslim Edildi,170.0
+ORD101003,2025-07-04,32.0,Kadın,İstanbul,Kozmetik,"801,00",5.0,10.0,Dijital Cüzdan,2.0,4.0,Teslim Edildi,3604.5
+ORD100380,2025-02-26,39.0,Erkek,İzmir,Ev & Yaşam,9999999,2.0,25.0,Kredi Kartı,7.0,4.0,Teslim Edildi,2505.0
+ORD100427,2025-11-01,40.0,Kadın,Gaziantep,Spor,1257 TL,1.0,0.0,Kredi Kartı,7.0,,İade,1257.0
+ORD100078,2025-09-15,29.0,Kadın,İzmir,Oyuncak,421.0,1.0,10.0,Kredi Kartı,5.0,4.0,Teslim Edildi,378.9
+ORD101009,2025-04-01,32.0,Erkek,İzmir,Kitap,67.0,5.0,10.0,Kredi Kartı,3.0,5.0,Teslim Edildi,301.5
+ORD100101,30/03/2025,49.0,Kadın,Antalya,Elektronik,12417.0,1.0,15.0,Kredi Kartı,5.0,3.0,Teslim Edildi,10554.45
+ORD100607,2025-11-15,21.0,Kadın,İstanbul,Oyuncak,578 TL,1.0,0.0,Havale/EFT,4.0,4.0,Teslim Edildi ,578.0
+ORD101366,2025-11-03,35.0,Kadın,İstanbul,Giyim,581.0,2.0,20.0,Kredi Kartı,2.0,5.0,Teslim Edildi,929.6
+ORD101297,09.05.2025,27.0,Kadın,,Giyim,1306.0,1.0,0.0,Kapıda Ödeme,2.0,5.0,Teslim Edildi,1306.0
+ORD101399,2025-01-06,50.0,Erkek,Ankara,Ev & Yaşam,3847.0,1.0,0.0,Kapıda Ödeme,4.0,4.0,Teslim Edildi,3847.0
+ORD101057,2025-09-09,32.0,Erkek,İstanbul,Giyim,770 TL,1.0,20.0,Kredi Kartı,,1.0,Teslim Edildi,616.0
+ORD101091,01.10.2025,28.0,Kadın,Antalya,Kozmetik,229.0,1.0,0.0,Kredi Kartı,3.0,3.0,Teslim Edildi,229.0
+ORD101101,19/12/2025,21.0,Erkek,Ankara,Kitap,71.0,1.0,10.0,Dijital Cüzdan,3.0,,İptal,63.9
+ORD101129,11.02.2025,21.0,Kadın,Samsun,Giyim,440 TL,1.0,10.0,Dijital Cüzdan,1.0,,İptal,396.0
+ORD101235,2025-07-10,30.0,Kadın,İstanbul,Ev & Yaşam,1453.0,1.0,5.0,Kredi Kartı,1.0,5.0,Teslim Edildi,1380.35
+ORD101352,2025-01-30,39.0,Erkek,Ankara,Kozmetik,1077.0,1.0,15.0,Dijital Cüzdan,3.0,3.0,Teslim Edildi,915.45
+ORD100958,2025-08-21,34.0,Kadın,İzmir,Giyim,278.0,1.0,25.0,Dijital Cüzdan,2.0,3.0,Teslim Edildi,208.5
+ORD100559,2025-07-13,40.0,Kadın,İzmir,Elektronik,5446.0,2.0,10.0,Kredi Kartı,4.0,5.0,Teslim Edildi,9802.8
+ORD100846,2025-12-03,,Erkek,,Kozmetik,126.0,1.0,5.0,Dijital Cüzdan,3.0,4.0,Teslim Edildi,119.7
+ORD100690,2025-05-14,31.0,Erkek,Ankara,Elektronik,12126 TL,1.0,0.0,Havale/EFT,8.0,3.0,Teslim Edildi,12126.0
+ORD101165,2025-04-08,23.0,Erkek,Kayseri,Kozmetik,507.0,1.0,15.0,Kredi Kartı,3.0,5.0,Teslim Edildi,430.95
+ORD101432,07.08.2025,43.0,Kadın,İstanbul,Ev & Yaşam,2749.0,2.0,10.0,Havale/EFT,9.0,2.0,Teslim Edildi,4948.2
+ORD100436,2025-07-31,18.0,Kadın,İstanbul,Ev & Yaşam,"1657,00",3.0,10.0,,3.0,4.0,Teslim Edildi,4473.9
+ORD100490,2025-10-04,40.0,Erkek,Konya,Elektronik,3586.0,1.0,5.0,Kapıda Ödeme,6.0,,İade,3406.7
+ORD101199,2025-02-14,39.0,,Konya,Kozmetik,481 TL,2.0,20.0,,11.0,5.0,Teslim Edildi,
+ORD101410,2025-04-22,35.0,Erkek,Gaziantep,spor,972.0,2.0,5.0,Dijital Cüzdan,5.0,5.0,Teslim Edildi,1846.8
+ORD100069,2025-01-19,49.0,Kadın, Ankara,Ev & Yaşam,5002 TL,3.0,0.0,Havale/EFT,2.0,4.0,Teslim Edildi,15006.0
+ORD100808,2025-09-13,-5.0,Kadın,İzmir,Kitap,70.0,1.0,10.0,Havale/EFT,2.0,5.0,Teslim Edildi,63.0
+ORD101184,2025-05-18,20.0,Kadın,Istanbul,Giyim,1167.0,1.0,20.0,Havale/EFT,1.0,4.0,Teslim Edildi,933.6
+ORD100011,2025-10-12,37.0,Erkek,Eskişehir,Elektronik,5959.0,2.0,0.0,Kredi Kartı,,4.0,Teslim Edildi,11918.0
+ORD100144,2025-12-08,48.0,Kadın,İzmir,Elektronik,2291.0,1.0,15.0,Kapıda Ödeme,1.0,2.0,Teslim Edildi,1947.35
+ORD100917,2025-01-05,65.0,Erkek,İstanbul,Ev & Yaşam,2192.0,4.0,,Kapıda Ödeme,2.0,5.0,Teslim Edildi,8768.0
+ORD100639,2025-04-30,48.0,M,Kayseri,Kozmetik,485.0,1.0,20.0,Havale/EFT,2.0,5.0,Teslim Edildi,388.0
+ORD100176,01/04/2025,53.0,Kadın,Ankra,Spor,798.0,4.0,25.0,Kredi Kartı,1.0,4.0,Teslim Edildi,2394.0
+ORD100994,2025-07-02,29.0,Erkek,Eskişehir,Kozmetik,166.0,3.0,10.0,Kredi Kartı,4.0,,İptal,
+ORD100440,29.10.2025,34.0,Kadın,Kayseri,Giyim,458.0,1.0,10.0,Kapıda Ödeme,2.0,2.0,Teslim Edildi,412.2
+ORD100521,2025-08-24,20.0,Kadın,Ankara,Elektronik,15505.0,2.0,5.0,Kredi Kartı,4.0,,İade,29459.5
+ORD100414,22/02/2025,30.0,Kadın,İstanbul,Elektronik,7175 TL,2.0,20.0,Kredi Kartı,4.0,,Kargoda,11480.0
+ORD101004,2025-12-05,37.0,Kadın,Antalya,Giyim,862.0,1.0,10.0,Kredi Kartı,9.0,5.0,Teslim Edildi,775.8
+ORD101255,2025-04-04,34.0,Kadın,Kayseri,Spor,840.0,1.0,20.0,Havale/EFT,4.0,,Kargoda,672.0
+ORD101234,17/04/2025,18.0,Erkek,İstanbul,giyim,352.0,3.0,0.0,Havale/EFT,11.0,4.0,Teslim Edildi,1056.0
+ORD100143,2025-05-15,31.0,Erkek,Bursa,Giyim,647.0,4.0,5.0,,3.0,3.0,Teslim Edildi,2458.6
+ORD100753,2025-12-12,20.0,Kadın,İzmir,Kitap,53.0,1.0,5.0,Dijital Cüzdan,7.0,4.0,Teslim Edildi,50.35
+ORD100519,2025-10-21,67.0,Erkek,Gaziantep,Giyim,2083 TL,1.0,20.0,Dijital Cüzdan,2.0,5.0,Teslim Edildi,1666.4
+ORD101322,2025-07-01,39.0,Erkek,istanbul,elektronik,11620.0,1.0,0.0,Kapıda Ödeme,3.0,5.0,Teslim Edildi,11620.0
+ORD100822,04/01/2025,30.0,Kadın,Ankara,Giyim,482.0,3.0,0.0,Dijital Cüzdan,2.0,,İptal,1446.0
+ORD100428,09.03.2025,41.0,Erkek,İstanbul,Elektronik,1663.0,1.0,0.0,Dijital Cüzdan,3.0,2.0,Teslim Edildi,1663.0
+ORD100612,02.05.2025,45.0,Erkek,Samsun,Elektronik,4369.0,1.0,10.0,Kredi Kartı,8.0,1.0,Teslim Edildi,3932.1
+ORD101032,2025-12-04,19.0,Kadın,İzmir,Kitap,68.0,3.0,5.0,Kredi Kartı,2.0,5.0,Teslim Edildi,193.8
+ORD100156,2025-01-27,45.0,Erkek,Ankara,Giyim,1163.0,3.0,10.0,Kredi Kartı,2.0,5.0,Teslim Edildi,3140.1
+ORD100539,2025-09-10,35.0,Kadın,Gaziantep,Spor,2508.0,1.0,10.0,Havale/EFT,2.0,5.0,Teslim Edildi,2257.2
+ORD101290,2025-06-30,18.0,Erkek,İzmr,Kozmetik,191 TL,50.0,,Kredi Kartı,2.0,5.0,Teslim Edildi,191.0
+ORD100461,2025-10-20,46.0,,İstanbul,Giyim,923.0,1.0,0.0,Havale/EFT,4.0,,Kargoda,
+ORD100576,17/05/2025,47.0,Kadın,Trabzon,Oyuncak,279.0,4.0,0.0,Kredi Kartı,1.0,4.0,Teslim Edildi,1116.0
+ORD100255,22.11.2025,22.0,Kadın,Konya,ev & yaşam,1241.0,1.0,10.0,Havale/EFT,5.0,4.0,Teslim Edildi,1116.9
+ORD100979,2025-04-21,30.0,Erkek,İstanbul,Oyuncak,391.0,1.0,0.0,Kapıda Ödeme,2.0,5.0,Teslim Edildi,391.0
+ORD101185,2025-09-13,20.0,Erkek,Gaziantep,Spor,851.0,1.0,5.0,Kredi Kartı,7.0,5.0,Teslim Edildi,808.45
+ORD101006,2025-04-10,34.0,Erkek,Eskişehir,oyuncak,1264.0,1.0,20.0,Dijital Cüzdan,4.0,,Kargoda,1011.2
+ORD100560,2025-05-08,35.0,Kadın,İstanbul,Oyuncak,601.0,2.0,20.0,Kapıda Ödeme,5.0,5.0,Teslim Edildi,961.6
+ORD100208,2025-10-02,18.0,Erkek,İstanbul,Kozmetik,1500.0,1.0,10.0,Dijital Cüzdan,3.0,1.0,Teslim Edildi,1350.0
+ORD100910,2025-05-02,51.0,Kadın,Adana,Kitap,334.0,1.0,20.0,Kredi Kartı,1.0,2.0,Teslim Edildi,267.2
+ORD101311,2025-11-22,29.0,Kadın,Eskişehir,Kozmetik,446.0,1.0,15.0,Kredi Kartı,4.0,5.0,Teslim Edildi,379.1
+ORD100001,2025-04-14,33.0,Kadın,Ankara,Oyuncak,331.0,1.0,15.0,Havale/EFT,3.0,3.0,Teslim Edildi,281.35
+ORD100269,2025-06-05,34.0,Erkek,İstanbul,Kozmetik,325.0,1.0,10.0,Kredi Kartı,6.0,4.0,Teslim Edildi,292.5
+ORD100265,2025-09-12,32.0,Kadın,İstanbul,Elektronik,11929.0,1.0,,Dijital Cüzdan,3.0,,İptal,11929.0
+ORD100914,2025-04-29,50.0,Erkek,Samsun,Ev & Yaşam,6000.0,,0.0,Kredi Kartı,1.0,4.0,Teslim Edildi,6000.0
+ORD100230,2025-03-14,47.0,Erkek,İstanbul,Oyuncak,780 TL,1.0,5.0,Dijital Cüzdan,1.0,2.0,Teslim Edildi,741.0
+ORD100169,2025-05-14,19.0,Erkek,Eskişehir,Kozmetik,623.0,1.0,,Kapıda Ödeme,1.0,5.0,Teslim Edildi,623.0
+ORD101119,2025-03-31,34.0,E,Kayseri,Kozmetik,496.0,4.0,0.0,Kredi Kartı,9.0,,İptal,1984.0
+ORD100181,2025-01-02,29.0,Erkek,Trabzon,Kozmetik,463.0,1.0,5.0,Kredi Kartı,5.0,,İptal,439.85
+ORD100864,2025-10-13,18.0,Kadın,İstanbul,Kitap,58.0,1.0,0.0,Kredi Kartı,4.0,3.0,Teslim Edildi,58.0
+ORD101066,2025-04-18,19.0,Kadın,Ankara,Elektronik,3041.0,4.0,5.0,Kredi Kartı,1.0,3.0,Teslim Edildi,11555.8
+ORD100873,2025-07-27,21.0,Kadın,Ankara,Giyim,395.0,1.0,15.0,Kapıda Ödeme,90.0,5.0,Teslim Edildi,335.75
+ORD101376,2025-01-11,29.0,Erkek,Antalya,Giyim,156.0,1.0,5.0,Kredi Kartı,2.0,1.0,Teslim Edildi,148.2
+ORD100398,2025-08-16,39.0,Erkek,İzmir,Elektronik,6317.0,1.0,10.0,Dijital Cüzdan,4.0,4.0,Teslim Edildi,5685.3
+ORD101402,21/03/2025,19.0,Erkek,Samsun,elektronik,3862.0,3.0,0.0,Kredi Kartı,4.0,4.0,Teslim Edildi,11586.0
+ORD100045,2025-11-20,,Erkek,Gaziantep,Giyim,451.0,3.0,5.0,Havale/EFT,6.0,,İptal,1285.35
+ORD100161,2025-02-18,46.0,Erkek,Trabzon,Kitap,329.0,1.0,0.0,Dijital Cüzdan,7.0,2.0,Teslim Edildi,329.0
+ORD100991,2025-09-15,33.0,Erkek,Adana,Giyim,655.0,4.0,25.0,Havale/EFT,10.0,,İade,1965.0
+ORD100727,28/02/2025,,,İstanbul,Elektronik,6508.0,1.0,,Kredi Kartı,6.0,,İptal,6508.0
+ORD100629,2025-12-02,43.0,Erkek,Gaziantep,Elektronik,3036.0,1.0,0.0,Kredi Kartı,11.0,3.0,Teslim Edildi,3036.0
+ORD100288,2025-12-22,34.0,Kadın,İzmir,Kozmetik,410.0,1.0,,Kredi Kartı,5.0,4.0,Teslim Edildi,389.5
+ORD101059,2025-07-29,30.0,Erkek,Konya,Elektronik,5372 TL,4.0,10.0,Dijital Cüzdan,2.0,,İade,19339.2
+ORD101499,2025-06-15,20.0,erkek,Antalya,Elektronik,8858 TL,4.0,15.0,Kredi Kartı,5.0,4.0,Teslim Edildi,30117.2
+ORD100575,2025-08-07,27.0,Kadın,İzmir,Ev & Yaşam,2133.0,2.0,0.0,Kredi Kartı,1.0,,Kargoda,4266.0
+ORD100850,2025-05-02,42.0,Erkek,İstanbul,Elektronik,14514.0,1.0,0.0,Kredi Kartı,1.0,5.0,Teslim Edildi,14514.0
+ORD101339,2025-03-02,41.0,Kadın,Ankara,Elektronik,8173.0,2.0,5.0,Kredi Kartı,3.0,4.0,Teslim Edildi,15528.7
+ORD100911,2025-11-06,31.0,Erkek,Kayseri,Oyuncak,548.0,1.0,0.0,Kapıda Ödeme,3.0,3.0,Teslim Edildi,548.0
+ORD101254,08/12/2025,28.0,Erkek,,Kozmetik,313.0,2.0,15.0,Kredi Kartı,5.0,4.0,Teslim Edildi,532.1
+ORD101395,2025-02-05,26.0,Erkek,İstanbul,Elektronik,9071.0,1.0,10.0,Kredi Kartı,2.0,3.0,Teslim Edildi,8163.9
+ORD100932,14/07/2025,41.0,Kadın,Ankara,Kitap,57.0,1.0,5.0,Dijital Cüzdan,,5.0,Teslim Edildi,54.15
+ORD101100,12/01/2025,20.0,Kadın,İstanbul,Giyim,929.0,2.0,10.0,Kredi Kartı,3.0,3.0,Teslim Edildi,1672.2
+ORD101207,2025-01-09,41.0,Kadın,İzmir,Giyim,595.0,2.0,0.0,Havale/EFT,3.0,5.0,Teslim Edildi,1190.0
+ORD100247,2025-09-09,28.0,Kadın,Ankara,Ev & Yaşam,850.0,5.0,10.0,Kredi Kartı,2.0,5.0,Teslim Edildi,3825.0
+ORD100476,2025-05-24,46.0,Erkek,Ankara,Ev & Yaşam,1501.0,2.0,10.0,Havale/EFT,5.0,3.0,Teslim Edildi,2701.8
+ORD100085,2025-11-09,24.0,Erkek,İstanbul,Oyuncak,653 TL,2.0,10.0,Kredi Kartı,3.0,4.0,Teslim Edildi,1175.4
+ORD100469,2025-03-22,42.0,Erkek,İzmir,Ev & Yaşam,1002.0,2.0,20.0,Havale/EFT,6.0,,Kargoda,1603.2
+ORD100225,25/09/2025,31.0,Kadın,Eskişehir,Elektronik,2691.0,4.0,5.0,Havale/EFT,5.0,3.0,Teslim Edildi,10225.8
+ORD100774,2025-04-05,38.0,Erkek,İstanbul,Kozmetik,558.0,1.0,10.0,Kredi Kartı,5.0,4.0,Teslim Edildi,502.2
+ORD100331,2025-07-23,51.0,Erkek,İstanbul,Oyuncak,387.0,1.0,15.0,Kapıda Ödeme,3.0,5.0,Teslim Edildi,328.95
+ORD100233,2025-04-14,34.0,Erkek,BURSA,Giyim,"384,00",2.0,10.0,Kapıda Ödeme,,3.0,Teslim Edildi,691.2
+ORD100588,2025-01-30,42.0,Erkek,İstanbul,Spor,1332.0,1.0,0.0,,4.0,1.0,Teslim Edildi,1332.0
+ORD100475,2025-01-13,37.0,Erkek,Ankara,Giyim,874.0,1.0,0.0,Kredi Kartı,2.0,4.0,Teslim Edildi,874.0
+ORD101284,2025-02-06,29.0,Erkek,Eskişehir,Giyim,866.0,3.0,0.0,Havale/EFT,2.0,5.0,Teslim Edildi,2598.0
+ORD100599,06/06/2025,33.0,Kadın,Bursa,Giyim,"1424,00",1.0,15.0,Kredi Kartı,3.0,,Kargoda,1210.4
+ORD100421,2025-12-18,35.0,Kadın,İstanbul,Giyim,528.0,1.0,0.0,KREDİ KARTI,1.0,4.0,Teslim Edildi,528.0
+ORD100182,13/12/2025,45.0,Erkek,İzmir,Spor,2037.0,1.0,25.0,Havale/EFT,2.0,4.0,Teslim Edildi ,1527.75
+ORD100988,04/06/2025,,Kadın,Ankara,Elektronik,5336.0,4.0,5.0,Dijital Cüzdan,1.0,4.0,Teslim Edildi ,20276.8
+ORD101000,2025-12-12,48.0,Erkek,istanbul,Elektronik,12473.0,2.0,15.0,Kredi Kartı,6.0,,İptal,21204.1
+ORD101356,2025-05-20,33.0,Kadın,IZMIR,Kitap,141 TL,3.0,15.0,Kredi Kartı,,,Kargoda,359.55
+ORD100049,28/05/2025,33.0,F,İstanbul,Giyim,578.0,1.0,0.0,Kapıda Ödeme,6.0,4.0,Teslim Edildi,578.0
+ORD101469,2025-08-01,39.0,Erkek,İstanbul,Elektronik,4275.0,2.0,10.0,Kredi Kartı,5.0,4.0,Teslim Edildi,7695.0
+ORD101029,2025-03-29,33.0,Erkek,Ankara,Kitap,150.0,2.0,,Havale/EFT,5.0,3.0,Teslim Edildi,255.0
+ORD100529,02/07/2025,44.0,Kadın,Ankara,Kitap,50.0,2.0,15.0,Dijital Cüzdan,5.0,5.0,Teslim Edildi,85.0
+ORD101258,2025-10-16,39.0,Kadın,Izmir,Kitap,180.0,2.0,0.0,Dijital Cüzdan,1.0,3.0,Teslim Edildi,360.0
+ORD100486,23/05/2025,33.0,Erkek,İzmir,Giyim,1358 TL,2.0,0.0,Kredi Kartı,1.0,1.0,Teslim Edildi,2716.0
+ORD101497,2025-07-04,39.0,Erkek,Antalya ,Giyim,630.0,5.0,15.0,Kredi Kartı,2.0,3.0,Teslim Edildi,2677.5
+ORD100497,2025-07-24,36.0,Kadın,Bursa,Giyim,248.0,2.0,20.0,Havale/EFT,4.0,,İptal,396.8
+ORD100106,2025-09-07,18.0,Kadın,Izmir,Oyuncak,498.0,1.0,10.0,Kredi Kartı,7.0,5.0,Teslim Edildi,448.2
+ORD100443,2025-06-26,40.0,Kadın,İstanbul,Elektronik,9386.0,4.0,0.0,Dijital Cüzdan,5.0,-1.0,Teslim Edildi,37544.0
+ORD100646,2025-07-26,38.0,Kadın,İstanbul,Elektronik,2891.0,2.0,5.0,Kredi Kartı,2.0,4.0,Teslim Edildi,5492.9
+ORD101036,2025-02-20,29.0,Kadın,Ankara,Spor,699.0,3.0,0.0,Dijital Cüzdan,5.0,3.0,Teslim Edildi,2097.0
+ORD100726,2025-11-17,18.0,Erkek,İstanbul,Spor,1303.0,3.0,5.0,Dijital Cüzdan,3.0,,Kargoda,3713.55
+ORD100190,2025-04-24,,Kadın,Eskişehir,Spor,1804.0,1.0,15.0,Kredi Kartı,6.0,,İptal,1533.4
+ORD100282,2025-12-21,48.0,Kadın,İstanbul,Giyim,860.0,1.0,10.0,Kredi Kartı,7.0,4.0,Teslim Edildi,774.0
+ORD100029,18.07.2025,24.0,Erkek,Antalya,Giyim,780.0,2.0,20.0,Kapıda Ödeme,2.0,4.0,Teslim Edildi,1248.0
+ORD100169,2025-05-14,19.0,Erkek,Eskişehir,Kozmetik,623.0,1.0,,Kapıda Ödeme,1.0,5.0,Teslim Edildi,623.0
+ORD101001,03.08.2025,41.0,,İzmir,Kitap,140.0,1.0,0.0,Kredi Kartı,7.0,,İade,140.0
+ORD101204,2025-01-20,50.0,Erkek,İstanbul,Spor,1467.0,2.0,0.0,Dijital Cüzdan,6.0,4.0,Teslim Edildi,2934.0
+ORD100100,2025-02-09,34.0,Kadın,Trabzon,Kozmetik,483.0,2.0,15.0,Havale/EFT,2.0,4.0,Teslim Edildi,821.1
+ORD100197,2025-04-01,29.0,Erkek,Kayseri,Spor,1941.0,99.0,0.0,Kapıda Ödeme,4.0,4.0,Teslim Edildi,7764.0
+ORD100495,2025-11-03,19.0,Erkek,İzmir,spor,4009.0,1.0,20.0,,5.0,5.0,Teslim Edildi,3207.2
+ORD100647,2025-05-08,29.0,Kadın,izmir,Oyuncak,766.0,1.0,,Kredi Kartı,5.0,3.0,Teslim Edildi ,727.7
+ORD100987,2025-04-11,32.0,Erkek,İstanbul,Kozmetik,473.0,1.0,10.0,Kredi Kartı,3.0,1.0,Teslim Edildi,425.7
+ORD100044,2025-02-09,33.0,Kadın,Gaziantep,ev & yaşam,1426.0,2.0,0.0,Kredi Kartı,3.0,4.0,Teslim Edildi,2852.0
+ORD100710,26/12/2025,45.0,Kadın,Samsun,Oyuncak,353.0,1.0,0.0,Kredi Kartı,6.0,5.0,Teslim Edildi,353.0
+ORD100373,2025-02-23,31.0,Kadın, Ankara,Oyuncak,695.0,1.0,20.0,Dijital Cüzdan,2.0,5.0,Teslim Edildi,556.0
+ORD100678,2025-05-13,32.0,Kadın,İstanbul,Giyim,411.0,1.0,0.0,Havale/EFT,3.0,5.0,Teslim Edildi,411.0
+ORD100566,2025-12-26,40.0,Kadın,Adana,Ev & Yaşam,2197.0,2.0,10.0,,9.0,,İptal,3954.6
+ORD100847,2025-03-24,30.0,Kadın,Antalya,Kozmetik,488 TL,1.0,15.0,Kredi Kartı,4.0,4.0,Teslim Edildi,414.8
+ORD100460,2025-02-27,37.0,Erkek,Bursa,Kitap,59.0,1.0,10.0,Kredi Kartı,3.0,3.0,Teslim Edildi,
+ORD101437,2025-01-30,28.0,Erkek,İzmir,Elektronik,2538.0,5.0,0.0,Havale/EFT,3.0,4.0,Teslim Edildi,12690.0
+ORD101155,2025-12-26,33.0,Kadın,İstanbul,Oyuncak,399.0,1.0,5.0,Kredi Kartı,1.0,,Kargoda,379.05
+ORD100039,18/02/2025,45.0,Kadın,Antalya,Ev & Yaşam,1509.0,3.0,0.0,havale/eft,2.0,5.0,Teslim Edildi,4527.0
+ORD100434,18/04/2025,54.0,Erkek,Istanbul,Spor,1097 TL,1.0,15.0,Havale/EFT,1.0,3.0,Teslim Edildi,932.45
+ORD100973,2025-03-22,35.0,Erkek,Trabzon,Ev & Yaşam,591.0,1.0,0.0,Kredi Kartı,4.0,,Kargoda,591.0
+ORD101239,2025-08-07,32.0,Kadın,İstanbul,Ev & Yaşam,1607.0,2.0,20.0,Dijital Cüzdan,4.0,5.0,Teslim Edildi,
+ORD101007,22.11.2025,,,,Oyuncak,557.0,1.0,10.0,Havale/EFT,4.0,4.0,Teslim Edildi,501.3
+ORD100456,2025-05-16,18.0,Erkek,Samsun,Ev & Yaşam,1132.0,1.0,0.0,Kapıda Ödeme,3.0,4.0,Teslim Edildi,1132.0
+ORD100260,2025-09-26,35.0,Kadın,ISTANBUL,Giyim,320.0,1.0,5.0,Havale/EFT,1.0,4.0,Teslim Edildi,304.0
+ORD100035,2025-01-11,38.0,Erkek,İstanbul,Ev & Yaşam,5202.0,1.0,10.0,Kredi Kartı,2.0,5.0,Teslim Edildi,4681.8
+ORD100827,2025-04-18,36.0,Kadın,İstanbul,Elektronik,4941.0,3.0,10.0,Kapıda Ödeme,3.0,5.0,Teslim Edildi,13340.7
+ORD100309,2025-02-19,26.0,Kadın,İstanbul,Elektronik,7537.0,1.0,10.0,Kapıda Ödeme,4.0,4.0,Teslim Edildi,6783.3
+ORD100276,24/03/2025,25.0,Kadın,Ankara,Spor,936.0,4.0,0.0,Kredi Kartı,7.0,4.0,Teslim Edildi,3744.0
+ORD100636,2025-11-19,31.0,Erkek,Antalya,Giyim,1083 TL,1.0,5.0,Kapıda Ödeme,2.0,2.0,Teslim Edildi,1028.85
+ORD100654,2025-12-11,39.0,Erkek,Kayseri,Kitap,124.0,2.0,0.0,Kredi Kartı,,4.0,Teslim Edildi,248.0
+ORD100622,2025-07-03,25.0,Kadın,Samsun,Giyim,559.0,1.0,25.0,Kredi Kartı,,3.0,Teslim Edildi,419.25
+ORD100844,2025-02-03,26.0,Erkek,,Spor,1713.0,,15.0,Dijital Cüzdan,2.0,3.0,Teslim Edildi,2912.1
+ORD100393,2025-03-24,30.0,Erkek,Antalya,elektronik,9164.0,2.0,5.0,Kredi Kartı,3.0,,İptal,17411.6
+ORD100107,2025-01-25,45.0,Kadın,İstanbul,Giyim,1384.0,1.0,5.0,Havale/EFT,3.0,4.0,Teslim Edildi,1314.8
+ORD100349,2025-10-01,58.0,Erkek,İstanbul,Spor,931.0,1.0,15.0,Havale/EFT,9.0,4.0,Teslim Edildi,791.35
+ORD100524,08.06.2025,43.0,Kadın,İstanbul,Ev & Yaşam,873.0,1.0,20.0,Kapıda Ödeme,3.0,,İptal,698.4
+ORD100784,2025-12-05,25.0,Kadın,Samsun,giyim,849.0,2.0,10.0,Kredi Kartı,3.0,3.0,Teslim Edildi,1528.2
+ORD100047,2025-08-20,30.0,Erkek,Ankara,Spor,1232.0,2.0,0.0,Kredi Kartı,8.0,3.0,Teslim Edildi,2464.0
+ORD100203,2025-03-08,57.0,Kadın,istanbul,Kitap,235.0,1.0,15.0,Havale/EFT,1.0,5.0,Teslim Edildi,199.75
+ORD100021,2025-02-05,40.0,Kadın,Ankara,Ev & Yaşam,429.0,1.0,,Havale/EFT,8.0,5.0,Teslim Edildi,429.0
+ORD100402,2025-02-01,46.0,Kadın,Adana,kozmetik,329.0,1.0,10.0,Kredi Kartı,,2.0,Teslim Edildi,296.1
+ORD101107,2025-04-03,32.0,Kadın,Ankara,Giyim,687.0,2.0,10.0,Havale/EFT,6.0,2.0,Teslim Edildi,1236.6
+ORD101154,2025-03-08,45.0,Erkek,İzmir,Ev ve Yaşam,549.0,1.0,20.0,Havale/EFT,2.0,5.0,Teslim Edildi,439.2
+ORD101439,2025-10-19,49.0,Kadın,Samsun,Elektronik,3262.0,2.0,0.0,Kapıda Ödeme,3.0,1.0,Teslim Edildi,6524.0
+ORD100989,2025-12-29,,Erkek,Adana,Kitap,57.0,1.0,25.0,Kredi Kartı,5.0,5.0,Teslim Edildi,
+ORD100741,2025-03-18,28.0,Erkek, İstanbul ,Elektronik,2850.0,1.0,0.0,Dijital Cüzdan,4.0,4.0,Teslim Edildi,2850.0
+ORD101310,12/03/2025,51.0,Kadın,Ankara,elektronik,4108.0,1.0,0.0,Kapıda Ödeme,,1.0,Teslim Edildi,4108.0
+ORD101147,2025-09-19,40.0,Erkek,Gaziantep,Spor,2527.0,1.0,10.0,,1.0,5.0,Teslim Edildi,2274.3
+ORD100033,2025-03-24,26.0,Erkek,Ankara,Spor,3029.0,1.0,10.0,Kredi Kartı,5.0,4.0,Teslim Edildi,2726.1
+ORD100787,2025-05-31,18.0,Erkek,Ankara,Spor,1337 TL,1.0,20.0,Kredi Kartı,2.0,5.0,Teslim Edildi,1069.6
+ORD100923,2025-05-17,30.0,Erkek,İzmir,Elektronik,3237.0,2.0,0.0,Dijital Cüzdan,2.0,,İptal,6474.0
+ORD101043,2025-11-16,28.0,Kadın,Antalya,Giyim,784.0,2.0,10.0,Havale/EFT,3.0,,Kargoda,1411.2
+ORD101481,19.07.2025,46.0,Erkek,İstanbul,Giyim,589.0,2.0,0.0,Kredi Kartı,3.0,5.0,Teslim Edildi,1178.0
+ORD101243,2025-10-15,24.0,Kadın,İstanbul,Spor,1663 TL,5.0,20.0,Kredi Kartı,7.0,4.0,Teslim Edildi,6652.0
+ORD100579,2025-11-05,24.0,Kadın,Ankara,Elektronik,4431.0,2.0,,Kredi Kartı,4.0,3.0,Teslim Edildi,8862.0
+ORD100481,2025-08-28,46.0,Erkek,İstanbul,Giyim,335.0,2.0,5.0,Havale/EFT,2.0,5.0,Teslim Edildi,636.5
+ORD100931,2025-07-31,37.0,Erkek,Ankara,Spor,464.0,1.0,10.0,Kredi Kartı,1.0,5.0,Teslim Edildi,417.6
+ORD100356,2025-04-11,18.0,Kadın,Adana,Giyim,351.0,1.0,0.0,Dijital Cüzdan,1.0,5.0,Teslim Edildi,351.0
+ORD101248,19/09/2025,26.0,Kadın,Kayseri,Ev & Yaşam,1612.0,2.0,15.0,Kredi Kartı,3.0,4.0,Teslim Edildi,2740.4
+ORD100759,2025-06-14,21.0,Kadın,İzmir,Ev & Yaşam,"480,00",5.0,5.0,Kredi Kartı,3.0,4.0,Teslim Edildi,2280.0
+ORD100092,2025-08-30,30.0,Erkek,İzmir,Oyuncak,524.0,1.0,25.0,Kredi Kartı,6.0,5.0,Teslim Edildi,393.0
+ORD101175,2025-01-05,46.0,Kadın,Adana,Ev & Yaşam,3711.0,5.0,10.0,Dijital Cüzdan,7.0,4.0,Teslim Edildi,16699.5
+ORD101415,2025-02-04,42.0,Erkek,Adana,Elektronik,8235.0,1.0,10.0,Kredi Kartı,5.0,3.0,Teslim Edildi,7411.5
+ORD101341,2025-07-14,18.0,Kadın,Gaziantep,Ev ve Yaşam,1947.0,2.0,0.0,Havale/EFT,2.0,,İptal,3894.0
+ORD101472,29/11/2025,70.0,Kadın, İstanbul ,Elektronik,13820.0,3.0,10.0,Kredi Kartı,,4.0,Teslim Edildi,37314.0
+ORD100803,2025-11-08,,Erkek,Bursa,Ev & Yaşam,1147.0,1.0,0.0,Dijital Cüzdan,3.0,5.0,Teslim Edildi,1147.0
+ORD100745,2025-03-19,34.0,Kadın,İzmir,Elektronik,4271.0,5.0,20.0,Havale/EFT,1.0,6.0,Teslim Edildi,17084.0
+ORD100279,2025-09-15,24.0,Erkek,Kayseri,Ev ve Yaşam,2346.0,1.0,20.0,Kapıda Ödeme,2.0,5.0,Teslim Edildi,1876.8
+ORD100764,13/08/2025,30.0,Kadın,Trabzon,Ev & Yaşam,1392.0,2.0,0.0,Kredi Kartı,5.0,,Kargoda,2784.0
+ORD100604,02/08/2025,32.0,Kadın,Samsun,Kitap,90.0,1.0,10.0,Dijital Cüzdan,6.0,4.0,Teslim Edildi,81.0
+ORD101399,2025-01-06,50.0,Erkek,Ankara,Ev & Yaşam,3847.0,1.0,0.0,Kapıda Ödeme,4.0,4.0,Teslim Edildi,3847.0
+ORD101373,2025-02-17,61.0,Erkek,Gaziantep,giyim,760 TL,5.0,0.0,Kredi Kartı,3.0,,İptal,3800.0
+ORD101398,2025-02-21,45.0,Erkek,Bursa,Kitap,54.0,1.0,5.0,Kredi Kartı,4.0,,İade,51.3
+ORD100400,2025-10-29,35.0,Kadın,Ankara,Kitap,87.0,2.0,5.0,Dijital Cüzdan,4.0,3.0,Teslim Edildi,165.3
+ORD100257,2025-08-27,25.0,Erkek,İstanbul,Oyuncak,222.0,1.0,200.0,Kredi Kartı,2.0,4.0,Teslim Edildi,177.6
+ORD100944,2025-11-21,30.0,Kadın,İzmir,Ev & Yaşam,1862.0,1.0,0.0,Kredi Kartı,3.0,3.0,Teslim Edildi,1862.0
+ORD101096,29.09.2025,22.0,Erkek,İstanbul,Elektronik,7257.0,1.0,5.0,Dijital Cüzdan,3.0,5.0,Teslim Edildi,6894.15
+ORD101219,2025-01-27,37.0,Kadın,İstanbul,Ev & Yaşam,1927.0,1.0,10.0,Kredi Kartı,2.0,4.0,Teslim Edildi,1734.3
+ORD101161,2025-11-07,37.0,Kadın,Antalya,Giyim,905 TL,3.0,5.0,Kredi Kartı,2.0,4.0,Teslim Edildi,2579.25
+ORD100494,2025-12-30,36.0,Erkek,Adana,Ev & Yaşam,2107.0,3.0,10.0,Havale/EFT,2.0,4.0,Teslim Edildi,5688.9
+ORD100772,2025-05-31,33.0,Kadın,bursa,Spor,1131.0,1.0,20.0,Kredi Kartı,1.0,3.0,Teslim Edildi,904.8
+ORD100550,2025-01-16,52.0,Kadın,İzmir,Oyuncak,1141.0,1.0,0.0,Kapıda Ödeme,3.0,5.0,Teslim Edildi,1141.0
+ORD101486,2025-04-12,18.0,,Samsun,Elektronik,14570.0,3.0,5.0,Kapıda Ödeme,1.0,5.0,Teslim Edildi,41524.5
+ORD100201,2025-03-11,33.0,Kadın,Samsun,Oyuncak,379.0,1.0,10.0,Kredi Kartı,2.0,,Kargoda,341.1
+ORD100312,2025-07-15,42.0,Kadın,İstanbu,Spor,1591.0,2.0,15.0,Kredi Kartı,3.0,,Kargoda,2704.7
+ORD100290,2025-05-22,57.0,Kadın,Gaziantep,Spor,430.0,1.0,25.0,Kredi Kartı,2.0,2.0,Teslim Edildi,322.5
+ORD101213,2025-05-04,0.0,Kadın,Ankara,elektronik,"6826,00",1.0,0.0,Kredi Kartı,8.0,,İptal,
+ORD100763,2025-11-17,35.0,Kadın,İstanbul,Elektronik,"4240,00",1.0,10.0,Kredi Kartı,2.0,5.0,Teslim Edildi,3816.0
+ORD101136,2025-01-29,31.0,Kadın,İzmir,Ev & Yaşam,407.0,1.0,0.0,Kapıda Ödeme,9.0,4.0,Teslim Edildi,407.0
+ORD100949,24.02.2025,47.0,Erkek,Ankara,Kitap,134.0,3.0,,Havale/EFT,3.0,3.0,Teslim Edildi,381.9
+ORD100183,15/07/2025,33.0,Erkek,Ankara,Giyim,436.0,1.0,5.0,Kapıda Ödeme,2.0,,Kargoda,414.2
+ORD101176,15.03.2025,22.0,Kadın,İzmir,Ev & Yaşam,1565.0,2.0,0.0,Dijital Cüzdan,7.0,5.0,Teslim Edildi ,3130.0
+ORD101349,2025-11-09,26.0,Kadın,İstanbul,Giyim,1049.0,1.0,20.0,Havale/EFT,1.0,,İptal,839.2
+ORD101068,2025-01-12,39.0,Erkek,İstanbul,Kitap,188.0,1.0,,Havale/EFT,9.0,,İade,169.2
+ORD101468,2025-02-02,40.0,,Konya,Ev & Yaşam,1163.0,1.0,0.0,havale/eft,3.0,5.0,Teslim Edildi ,1163.0
+ORD101030,2025-01-31,18.0,Erkek,Bursa,Kitap,84.0,1.0,5.0,Kredi Kartı,3.0,3.0,Teslim Edildi,79.8
+ORD100250,2025-12-03,45.0,Erkek,Antalya,Kitap,154.0,2.0,0.0,Kapıda Ödeme,2.0,2.0,Teslim Edildi,308.0
+ORD100823,2025-09-07,39.0,kadin,Antalya,Elektronik,5725.0,2.0,0.0,Kapıda Ödeme,5.0,1.0,Teslim Edildi,11450.0
+ORD101099,2025-01-02,33.0,Kadın,İstanbul,Oyuncak,740.0,1.0,0.0,Kredi Kartı,3.0,5.0,Teslim Edildi,740.0
+ORD100940,2025-04-02,38.0,Erkek,İstanbul,Oyuncak,251 TL,1.0,0.0,Kredi Kartı,1.0,4.0,Teslim Edildi,251.0
+ORD100391,26/10/2025,19.0,Kadın,İstanbul,Spor,2244.0,2.0,10.0,Havale/EFT,3.0,5.0,Teslim Edildi,4039.2
+ORD101456,2025-10-22,25.0,Kadın,İstanbul,Elektronik,"16815,00",4.0,5.0,Havale/EFT,6.0,4.0,Teslim Edildi,63897.0
+ORD101092,2025-03-29,44.0,Erkek,Ankara,Kitap,62 TL,1.0,10.0,Kredi Kartı,,4.0,Teslim Edildi,55.8
+ORD101191,2025-11-18,39.0,Kadın,Ankara,Giyim,1017.0,4.0,5.0,Kredi Kartı,2.0,5.0,Teslim Edildi,3864.6
+ORD100904,09/04/2025,39.0,Kadın,Eskişehir,Kozmetik,"359,00",3.0,25.0,Kredi Kartı,3.0,4.0,Teslim Edildi,807.75
+ORD100730,2025-02-08,40.0,Kadın,Ankara,Giyim,785.0,3.0,,Dijital Cüzdan,3.0,4.0,Teslim Edildi,2119.5
+ORD100554,2025-02-20,29.0,Erkek,Istanbul,Giyim,762.0,2.0,5.0,Kredi Kartı,2.0,,İade,1447.8
+ORD100366,28.05.2025,38.0,E,Adana,Oyuncak,569 TL,3.0,5.0,Kredi Kartı,,4.0,Teslim Edildi,1621.65
+ORD100345,2025-11-05,49.0,Erkek,Adana,Kitap,69.0,2.0,25.0,Kredi Kartı,,,İptal,103.5
+ORD100535,2025-09-21,52.0,Kadın,İstanbul,Spor,3050.0,1.0,5.0,Kredi Kartı,2.0,3.0,Teslim Edildi,2897.5
+ORD101422,09.10.2025,35.0,Kadın,İzmir,Elektronik,4111.0,1.0,20.0,Kredi Kartı,5.0,4.0,Teslim Edildi,3288.8
+ORD101209,2025-10-26,46.0,Kadın,Ankara,Kitap,131.0,1.0,0.0,Kredi Kartı,3.0,1.0,Teslim Edildi ,131.0
+ORD101372,2025-01-26,28.0,F,Ankara,Elektronik,6451.0,1.0,0.0,Kapıda Ödeme,4.0,4.0,Teslim Edildi,6451.0
+ORD100919,2025-06-11,21.0,Erkek,İzmir,Oyuncak,231.0,1.0,5.0,Dijital Cüzdan,,4.0,Teslim Edildi,219.45
+ORD100211,04.02.2025,32.0,erkek,Bursa,Giyim,512.0,3.0,10.0,Havale/EFT,1.0,5.0,Teslim Edildi,
+ORD100502,09.04.2025,36.0,Kadın,Eskişehir,oyuncak,713.0,2.0,5.0,Dijital Cüzdan,8.0,,İptal,1354.7
+ORD100537,2025-02-02,36.0,,İstanbul,Elektronik,2552.0,5.0,15.0,Kapıda Ödeme,2.0,4.0,Teslim Edildi,10846.0
+ORD101220,20/04/2025,,Erkek,İstanbul,Ev & Yaşam,929.0,,0.0,Dijital Cüzdan,3.0,2.0,Teslim Edildi,929.0
+ORD100175,2025-01-25,35.0,Kadın,Istanbul,Oyuncak,239.0,2.0,10.0,Havale/EFT,5.0,4.0,Teslim Edildi,430.2
